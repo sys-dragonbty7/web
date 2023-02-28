@@ -1,5 +1,5 @@
 {
-  "supports log in via an imported Native wallet": {
+  "supports log in via an imported ShapeShift wallet": {
     "routes": [
       {
         "url": "https://raw.githubusercontent.com/yearn/yearn-assets/master/icons/aliases.json",
@@ -408,7 +408,7 @@
       }
     ]
   },
-  "cannot login natively when no local Native wallets": {
+  "cannot login natively when no local ShapeShift wallets": {
     "routes": [
       {
         "url": "https://mainnet.infura.io/v3/71acfee9f8544347a4676bd8affa26b8",
@@ -768,7 +768,7 @@
       }
     ]
   },
-  "supports login via locally stored Native wallet": {
+  "supports login via locally stored ShapeShift wallet": {
     "routes": [
       {
         "url": "https://assets.coincap.io/assets/icons/256/fox.png",
