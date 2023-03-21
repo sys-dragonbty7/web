@@ -3,15 +3,18 @@ import { useCallback } from 'react'
 import { useTranslate } from 'react-polyglot'
 import { Card } from 'components/Card/Card'
 import { Text } from 'components/Text'
+import { useFeatureFlag } from 'hooks/useFeatureFlag/useFeatureFlag'
 import { getMixPanel } from 'lib/mixpanel/mixPanelSingleton'
 import { MixPanelEvents } from 'lib/mixpanel/types'
 
 export const DappBack = () => {
   const translate = useTranslate()
+  const isFoxBondCTAEnabled = useFeatureFlag('FoxBondCTA')
 
   const handleClick = useCallback(() => {
     getMixPanel()?.track(MixPanelEvents.Click, { element: 'Dappback Button' })
   }, [])
+  if (!isFoxBondCTAEnabled) return null
   return (
     <Card>
       <Card.Header>
