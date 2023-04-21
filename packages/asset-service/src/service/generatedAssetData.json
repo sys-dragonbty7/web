@@ -66,7 +66,7 @@
     "name": "JunoSwap on Osmosis",
     "precision": 6,
     "color": "#F07C92",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/raw.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/raw.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -78,7 +78,7 @@
     "name": "Medas Digital on Osmosis",
     "precision": 6,
     "color": "#147CCC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/medasdigital/images/medas.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/medasdigital/images/medas.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -90,7 +90,7 @@
     "name": "Secret Network on Osmosis",
     "precision": 6,
     "color": "#040404",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/secretnetwork/images/scrt.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/secretnetwork/images/scrt.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -102,7 +102,7 @@
     "name": "JoeDAO on Osmosis",
     "precision": 6,
     "color": "#F4BBB0",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/joe.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/joe.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -114,7 +114,7 @@
     "name": "Dai Stablecoin on Osmosis",
     "precision": 18,
     "color": "#F3AC35",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/axelar/images/dai.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/axelar/images/dai.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -126,7 +126,7 @@
     "name": "O9W on Osmosis",
     "precision": 6,
     "color": "#040404",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/odin/images/o9w.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/odin/images/o9w.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -138,7 +138,7 @@
     "name": "Frax on Osmosis",
     "precision": 18,
     "color": "#040404",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/axelar/images/frax.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/axelar/images/frax.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -150,7 +150,7 @@
     "name": "Celestims on Osmosis",
     "precision": 6,
     "color": "#0B1D33",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/celestims.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/celestims.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -162,7 +162,7 @@
     "name": "Luna Classic on Osmosis",
     "precision": 6,
     "color": "#FCDB5B",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/terra/images/luna.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/terra/images/luna.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -174,7 +174,7 @@
     "name": "Arkh on Osmosis",
     "precision": 6,
     "color": "#BCBA83",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/arkh/images/arkh.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/arkh/images/arkh.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -186,7 +186,7 @@
     "name": "Akash Network on Osmosis",
     "precision": 6,
     "color": "#BC342C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/akash/images/akt.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/akash/images/akt.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -198,7 +198,7 @@
     "name": "Oraichain on Osmosis",
     "precision": 6,
     "color": "#FFFFFF",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/oraichain/images/orai-white.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/oraichain/images/orai-white.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -210,7 +210,7 @@
     "name": "Amber on Osmosis",
     "precision": 6,
     "color": "#F2B853",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/secretnetwork/images/amber.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/secretnetwork/images/amber.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -222,7 +222,7 @@
     "name": "StakeEasy SEASY on Osmosis",
     "precision": 6,
     "color": "#2D2D2D",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/seasy.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/seasy.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -234,7 +234,7 @@
     "name": "Shiba Inu on Osmosis",
     "precision": 18,
     "color": "#DC3C24",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/ethereum/images/shib.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/ethereum/images/shib.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -246,7 +246,7 @@
     "name": "e-Money on Osmosis",
     "precision": 6,
     "color": "#052D34",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/emoney/images/ngm.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/emoney/images/ngm.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -258,7 +258,7 @@
     "name": "Regen Network on Osmosis",
     "precision": 6,
     "color": "#4CB474",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/regen/images/regen.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/regen/images/regen.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -270,7 +270,7 @@
     "name": "Tgrade on Osmosis",
     "precision": 6,
     "color": "#A7248A",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/tgrade/images/tgrade-symbol-gradient.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/tgrade/images/tgrade-symbol-gradient.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -282,7 +282,7 @@
     "name": "Wrapped Moonbeam on Osmosis",
     "precision": 18,
     "color": "#E4147C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/moonbeam/images/glmr.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/moonbeam/images/glmr.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -294,7 +294,7 @@
     "name": "Apemos on Osmosis",
     "precision": 6,
     "color": "#4D5264",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/apemos.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/apemos.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -306,7 +306,7 @@
     "name": "Button on Osmosis",
     "precision": 6,
     "color": "#7B04EB",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/secretnetwork/images/butt.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/secretnetwork/images/butt.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -318,7 +318,7 @@
     "name": "TerraClassicKRW on Osmosis",
     "precision": 6,
     "color": "#4B83E0",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/terra/images/krt.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/terra/images/krt.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -330,7 +330,7 @@
     "name": "USD Coin from Polygon on Osmosis",
     "precision": 6,
     "color": "#2474CC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/osmosis/images/polygon.usdc.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/osmosis/images/polygon.usdc.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -342,7 +342,7 @@
     "name": "CMST on Osmosis",
     "precision": 6,
     "color": "#040404",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/comdex/images/cmst.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/comdex/images/cmst.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -354,7 +354,7 @@
     "name": "Rizon Chain on Osmosis",
     "precision": 6,
     "color": "#2B1C54",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/rizon/images/atolo.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/rizon/images/atolo.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -366,7 +366,7 @@
     "name": "Cosmos Hub Atom on Osmosis",
     "precision": 6,
     "color": "#272D45",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/cosmoshub/images/atom.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/cosmoshub/images/atom.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -378,7 +378,7 @@
     "name": "Neta on Osmosis",
     "precision": 6,
     "color": "#F77A7A",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/neta.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/neta.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -390,7 +390,7 @@
     "name": "Agoric on Osmosis",
     "precision": 6,
     "color": "#EB2C53",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/agoric/images/bld.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/agoric/images/bld.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -402,7 +402,7 @@
     "name": "Wynd DAO Governance Token on Osmosis",
     "precision": 6,
     "color": "#6BCC95",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/wynd.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/wynd.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -414,7 +414,7 @@
     "name": "Dig Chain on Osmosis",
     "precision": 6,
     "color": "#1B1433",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/dig/images/dig.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/dig/images/dig.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -426,7 +426,7 @@
     "name": "DARC on Osmosis",
     "precision": 6,
     "color": "#042961",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/konstellation/images/darc.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/konstellation/images/darc.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -438,7 +438,7 @@
     "name": "Aave on Osmosis",
     "precision": 18,
     "color": "#A4DC24",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/ethereum/images/aave.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/ethereum/images/aave.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -450,7 +450,7 @@
     "name": "MediBloc on Osmosis",
     "precision": 6,
     "color": "#2474EC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/panacea/images/med.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/panacea/images/med.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -462,7 +462,7 @@
     "name": "Invaders on Osmosis",
     "precision": 6,
     "color": "#FFFFFF",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/invdrs.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/invdrs.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -474,7 +474,7 @@
     "name": "Wrapped Polkadot on Osmosis",
     "precision": 10,
     "color": "#E4047C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/polkadot/images/dot.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/polkadot/images/dot.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -486,7 +486,7 @@
     "name": "Cerberus on Osmosis",
     "precision": 6,
     "color": "#EAB628",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/cerberus/images/crbrus.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/cerberus/images/crbrus.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -498,7 +498,7 @@
     "name": "Quicksilver Liquid Staked OSMO on Osmosis",
     "precision": 6,
     "color": "#BDADCD",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/quicksilver/images/qosmo.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/quicksilver/images/qosmo.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -510,7 +510,7 @@
     "name": "USK on Osmosis",
     "precision": 6,
     "color": "#4BD5D4",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/kujira/images/usk.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/kujira/images/usk.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -522,7 +522,7 @@
     "name": "ShibaCosmos on Osmosis",
     "precision": 6,
     "color": "#EEA95D",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/shibacosmos.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/shibacosmos.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -534,7 +534,7 @@
     "name": "Juno on Osmosis",
     "precision": 6,
     "color": "#040404",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/juno.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/juno.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -546,7 +546,7 @@
     "name": "Quicksilver Liquid Staked STARS on Osmosis",
     "precision": 6,
     "color": "#1F2118",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/quicksilver/images/qstars.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/quicksilver/images/qstars.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -558,7 +558,7 @@
     "name": "Canto on Osmosis",
     "precision": 18,
     "color": "#242424",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/canto/images/canto.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/canto/images/canto.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -570,7 +570,7 @@
     "name": "Echelon on Osmosis",
     "precision": 18,
     "color": "#B0F49A",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/echelon/images/ech.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/echelon/images/ech.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -582,7 +582,7 @@
     "name": "BitSong on Osmosis",
     "precision": 6,
     "color": "#BA3C88",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/bitsong/images/btsg.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/bitsong/images/btsg.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -594,7 +594,7 @@
     "name": "Juno Fox on Osmosis",
     "precision": 6,
     "color": "#EE5F06",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/fox.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/fox.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -606,7 +606,7 @@
     "name": "Starname on Osmosis",
     "precision": 6,
     "color": "#5C64B4",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/starname/images/iov.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/starname/images/iov.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -618,7 +618,7 @@
     "name": "Gelotto on Osmosis",
     "precision": 6,
     "color": "#D5A474",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/glto.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/glto.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -630,7 +630,7 @@
     "name": "DHK on Osmosis",
     "precision": 6,
     "color": "#F8E004",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/dhk.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/dhk.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -642,7 +642,7 @@
     "name": "Mars on Osmosis",
     "precision": 6,
     "color": "#D43C3F",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/mars/images/mars-token.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/mars/images/mars-token.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -654,7 +654,7 @@
     "name": "Kava on Osmosis",
     "precision": 6,
     "color": "#E64942",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/kava/images/kava.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/kava/images/kava.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -666,7 +666,7 @@
     "name": "e-Money EUR on Osmosis",
     "precision": 6,
     "color": "#0C3493",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/emoney/images/eeur.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/emoney/images/eeur.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -678,7 +678,7 @@
     "name": "Crescent on Osmosis",
     "precision": 6,
     "color": "#3C2832",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/crescent/images/cre.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/crescent/images/cre.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -690,7 +690,7 @@
     "name": "fetch-ai on Osmosis",
     "precision": 18,
     "color": "#1C2444",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/fetchhub/images/fet.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/fetchhub/images/fet.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -702,7 +702,7 @@
     "name": "Arable USD on Osmosis",
     "precision": 18,
     "color": "#77B64F",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/acrechain/images/arusd.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/acrechain/images/arusd.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -714,7 +714,7 @@
     "name": "stSTARS on Osmosis",
     "precision": 6,
     "color": "#E40474",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/stride/images/ststars.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/stride/images/ststars.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -726,7 +726,7 @@
     "name": "Wrapped FTM on Osmosis",
     "precision": 18,
     "color": "#146CFC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/fantom/images/ftm.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/fantom/images/ftm.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -738,7 +738,7 @@
     "name": "Unification Network on Osmosis",
     "precision": 9,
     "color": "#1774BE",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/unification/images/fund.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/unification/images/fund.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -750,7 +750,7 @@
     "name": "Binance USD on Osmosis",
     "precision": 18,
     "color": "#F4BC0C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/ethereum/images/busd.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/ethereum/images/busd.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -762,7 +762,7 @@
     "name": "Quicksilver on Osmosis",
     "precision": 6,
     "color": "#B3B3B3",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/quicksilver/images/qck.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/quicksilver/images/qck.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -774,7 +774,7 @@
     "name": "Injective on Osmosis",
     "precision": 18,
     "color": "#04A2FC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/injective/images/inj.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/injective/images/inj.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -786,7 +786,7 @@
     "name": "Wrapped Ethereum on Osmosis",
     "precision": 18,
     "color": "#2F3A6F",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/osmosis/images/weth.grv.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/osmosis/images/weth.grv.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -798,7 +798,7 @@
     "name": "Microtick on Osmosis",
     "precision": 6,
     "color": "#6CAC14",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/microtick/images/tick.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/microtick/images/tick.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -810,7 +810,7 @@
     "name": "Umee on Osmosis",
     "precision": 6,
     "color": "#C7B0F4",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/umee/images/umee.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/umee/images/umee.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -822,7 +822,7 @@
     "name": "MEME on Osmosis",
     "precision": 6,
     "color": "#050405",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/meme/images/meme.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/meme/images/meme.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -834,7 +834,7 @@
     "name": "Evmos on Osmosis",
     "precision": 18,
     "color": "#EC4C34",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/evmos/images/evmos.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/evmos/images/evmos.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -846,7 +846,7 @@
     "name": "MuseDAO on Osmosis",
     "precision": 6,
     "color": "#32255F",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/muse.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/muse.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -858,7 +858,7 @@
     "name": "Racoon on Osmosis",
     "precision": 6,
     "color": "#070F0E",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/rac.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/rac.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -870,7 +870,7 @@
     "name": "Axie Infinity Shard on Osmosis",
     "precision": 18,
     "color": "#DC2454",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/ethereum/images/axs.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/ethereum/images/axs.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -882,7 +882,7 @@
     "name": "Wrapped AVAX on Osmosis",
     "precision": 18,
     "color": "#EB4444",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/avalanche/images/avax.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/avalanche/images/avax.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -894,7 +894,7 @@
     "name": "Swap on Osmosis",
     "precision": 6,
     "color": "#544CFC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/kava/images/swp.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/kava/images/swp.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -906,7 +906,7 @@
     "name": "Shade (old) on Osmosis",
     "precision": 8,
     "color": "#332C51",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/secretnetwork/images/shdold.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/secretnetwork/images/shdold.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -918,7 +918,7 @@
     "name": "Sikoba Token on Osmosis",
     "precision": 6,
     "color": "#FBFBFB",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/sikoba.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/sikoba.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -930,7 +930,7 @@
     "name": "Tether USD on Osmosis",
     "precision": 6,
     "color": "#55AC95",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/osmosis/images/usdt.grv.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/osmosis/images/usdt.grv.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -942,7 +942,7 @@
     "name": "Luna on Osmosis",
     "precision": 6,
     "color": "#F4DE6F",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/terra2/images/luna.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/terra2/images/luna.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -954,7 +954,7 @@
     "name": "Quicksilver Liquid Staked Regen on Osmosis",
     "precision": 6,
     "color": "#50B275",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/quicksilver/images/qregen.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/quicksilver/images/qregen.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -966,7 +966,7 @@
     "name": "cheqd on Osmosis",
     "precision": 9,
     "color": "#B35524",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/cheqd/images/cheq.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/cheqd/images/cheq.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -978,7 +978,7 @@
     "name": "IRISnet on Osmosis",
     "precision": 6,
     "color": "#5664AD",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/irisnet/images/iris.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/irisnet/images/iris.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -990,7 +990,7 @@
     "name": "GKey on Osmosis",
     "precision": 6,
     "color": "#521CAF",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/gkey.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/gkey.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1002,7 +1002,7 @@
     "name": "Fanfury on Osmosis",
     "precision": 6,
     "color": "#14045C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/fanfury.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/fanfury.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1014,7 +1014,7 @@
     "name": "Shentu on Osmosis",
     "precision": 6,
     "color": "#E4AC4C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/shentu/images/ctk.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/shentu/images/ctk.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1026,7 +1026,7 @@
     "name": "Frienzies on Osmosis",
     "precision": 6,
     "color": "#04041C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/noble/images/frnz.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/noble/images/frnz.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1038,7 +1038,7 @@
     "name": "pSTAKE Finance on Osmosis",
     "precision": 18,
     "color": "#050505",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/persistence/images/pstake.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/persistence/images/pstake.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1050,7 +1050,7 @@
     "name": "Lambda on Osmosis",
     "precision": 18,
     "color": "#E41C54",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/lambda/images/lambda.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/lambda/images/lambda.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1062,7 +1062,7 @@
     "name": "Tether USD on Osmosis",
     "precision": 6,
     "color": "#54AB93",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/axelar/images/usdt.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/axelar/images/usdt.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1074,7 +1074,7 @@
     "name": "Sifchain Rowan on Osmosis",
     "precision": 18,
     "color": "#BE9926",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/sifchain/images/rowan.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/sifchain/images/rowan.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1086,7 +1086,7 @@
     "name": "Astroport on Osmosis",
     "precision": 6,
     "color": "#3555F1",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/terra/images/astro.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/terra/images/astro.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1098,7 +1098,7 @@
     "name": "stJUNO on Osmosis",
     "precision": 6,
     "color": "#E40474",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/stride/images/stjuno.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/stride/images/stjuno.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1110,7 +1110,7 @@
     "name": "Lum on Osmosis",
     "precision": 6,
     "color": "#080808",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/lumnetwork/images/lum.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/lumnetwork/images/lum.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1122,7 +1122,7 @@
     "name": "Osmosis Doge on Osmosis",
     "precision": 6,
     "color": "#F49C4C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/osdoge.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/osdoge.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1134,7 +1134,7 @@
     "name": "8ball on Osmosis",
     "precision": 6,
     "color": "#DBDBDB",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/8ball/images/8ball.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/8ball/images/8ball.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1146,7 +1146,7 @@
     "name": "Jackal on Osmosis",
     "precision": 6,
     "color": "#041536",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/jackal/images/jkl.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/jackal/images/jkl.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1158,7 +1158,7 @@
     "name": "Carbon on Osmosis",
     "precision": 8,
     "color": "#A5EDF2",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/carbon/images/swth.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/carbon/images/swth.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1170,7 +1170,7 @@
     "name": "Axelar on Osmosis",
     "precision": 6,
     "color": "#050505",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/axelar/images/axl.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/axelar/images/axl.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1182,7 +1182,7 @@
     "name": "IMV on Osmosis",
     "precision": 18,
     "color": "#4C54E4",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/imversed/images/imversed.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/imversed/images/imversed.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1194,7 +1194,7 @@
     "name": "Inter Stable Token on Osmosis",
     "precision": 6,
     "color": "#D485E2",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/agoric/images/ist.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/agoric/images/ist.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1206,7 +1206,7 @@
     "name": "Sentinel on Osmosis",
     "precision": 6,
     "color": "#179BF0",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/sentinel/images/dvpn.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/sentinel/images/dvpn.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1218,7 +1218,7 @@
     "name": "Stargaze on Osmosis",
     "precision": 6,
     "color": "#BCC987",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/stargaze/images/stars.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/stargaze/images/stars.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1230,7 +1230,7 @@
     "name": "LikeCoin on Osmosis",
     "precision": 9,
     "color": "#2D656C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/likecoin/images/like.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/likecoin/images/like.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1242,7 +1242,7 @@
     "name": "SIENNA on Osmosis",
     "precision": 18,
     "color": "#2C2C2C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/secretnetwork/images/sienna.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/secretnetwork/images/sienna.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1254,7 +1254,7 @@
     "name": "GEO on Osmosis",
     "precision": 6,
     "color": "#C3EBF3",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/odin/images/geo.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/odin/images/geo.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1266,7 +1266,7 @@
     "name": "Somm on Osmosis",
     "precision": 6,
     "color": "#3E2040",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/sommelier/images/somm.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/sommelier/images/somm.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1278,7 +1278,7 @@
     "name": "Decentr on Osmosis",
     "precision": 6,
     "color": "#4678E9",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/decentr/images/dec.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/decentr/images/dec.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1290,7 +1290,7 @@
     "name": "USD Coin on Osmosis",
     "precision": 6,
     "color": "#2473CB",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/osmosis/images/usdc.grv.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/osmosis/images/usdc.grv.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1302,7 +1302,7 @@
     "name": "Persistence on Osmosis",
     "precision": 6,
     "color": "#242424",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/persistence/images/xprt.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/persistence/images/xprt.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1314,7 +1314,7 @@
     "name": "Rebus on Osmosis",
     "precision": 18,
     "color": "#E75486",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/rebus/images/rebus.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/rebus/images/rebus.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1326,7 +1326,7 @@
     "name": "Alter on Osmosis",
     "precision": 6,
     "color": "#694C90",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/secretnetwork/images/alter.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/secretnetwork/images/alter.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1338,7 +1338,7 @@
     "name": "Nature Carbon Ton on Osmosis",
     "precision": 6,
     "color": "#171C25",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/regen/images/nct.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/regen/images/nct.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1350,7 +1350,7 @@
     "name": "Stride on Osmosis",
     "precision": 6,
     "color": "#E40474",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/stride/images/strd.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/stride/images/strd.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1362,7 +1362,7 @@
     "name": "Another.Software Validator Token on Osmosis",
     "precision": 6,
     "color": "#402E5D",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/asvt.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/asvt.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1374,7 +1374,7 @@
     "name": "Wrapped Matic on Osmosis",
     "precision": 18,
     "color": "#2B96F5",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/polygon/images/matic-purple.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/polygon/images/matic-purple.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1386,7 +1386,7 @@
     "name": "LVN on Osmosis",
     "precision": 6,
     "color": "#683480",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/kichain/images/lvn.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/kichain/images/lvn.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1398,7 +1398,7 @@
     "name": "Harbor on Osmosis",
     "precision": 6,
     "color": "#645CA4",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/comdex/images/harbor.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/comdex/images/harbor.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1410,7 +1410,7 @@
     "name": "Uniswap on Osmosis",
     "precision": 18,
     "color": "#24CCDC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/ethereum/images/uni.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/ethereum/images/uni.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1422,7 +1422,7 @@
     "name": "Planq on Osmosis",
     "precision": 18,
     "color": "#D4F3FB",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/planq/images/planq.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/planq/images/planq.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1434,7 +1434,7 @@
     "name": "Ki on Osmosis",
     "precision": 6,
     "color": "#1C04FC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/kichain/images/xki.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/kichain/images/xki.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1446,7 +1446,7 @@
     "name": "Chain on Osmosis",
     "precision": 18,
     "color": "#74DC24",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/ethereum/images/xcn.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/ethereum/images/xcn.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1458,7 +1458,7 @@
     "name": "Nom on Osmosis",
     "precision": 18,
     "color": "#1C1C27",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/onomy/images/nom.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/onomy/images/nom.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1470,7 +1470,7 @@
     "name": "Chihuahua on Osmosis",
     "precision": 6,
     "color": "#343434",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/chihuahua/images/huahua.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/chihuahua/images/huahua.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1482,7 +1482,7 @@
     "name": "Guardian on Osmosis",
     "precision": 6,
     "color": "#07D6AA",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/guardian.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/guardian.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1494,7 +1494,7 @@
     "name": "Kuji on Osmosis",
     "precision": 6,
     "color": "#24242C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/kujira/images/kuji.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/kujira/images/kuji.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1506,7 +1506,7 @@
     "name": "Acre on Osmosis",
     "precision": 18,
     "color": "#4AA39E",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/acrechain/images/acre.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/acrechain/images/acre.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1518,7 +1518,7 @@
     "name": "Rai Reflex Index on Osmosis",
     "precision": 18,
     "color": "#DC2474",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/ethereum/images/rai.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/ethereum/images/rai.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1530,7 +1530,7 @@
     "name": "TerraClassicUSD on Osmosis",
     "precision": 6,
     "color": "#5492F2",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/terra/images/ust.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/terra/images/ust.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1542,7 +1542,7 @@
     "name": "stATOM on Osmosis",
     "precision": 6,
     "color": "#E40474",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/stride/images/statom.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/stride/images/statom.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1554,7 +1554,7 @@
     "name": "Hope Galaxy on Osmosis",
     "precision": 6,
     "color": "#E2877E",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/hope.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/hope.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1566,7 +1566,7 @@
     "name": "StakeEasy bJUNO on Osmosis",
     "precision": 6,
     "color": "#254454",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/bjuno.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/bjuno.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1578,7 +1578,7 @@
     "name": "ODIN on Osmosis",
     "precision": 6,
     "color": "#FFFFFF",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/odin/images/odin.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/odin/images/odin.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1590,7 +1590,7 @@
     "name": "Solarbank DAO on Osmosis",
     "precision": 6,
     "color": "#1C1C1B",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/solar.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/solar.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1602,7 +1602,7 @@
     "name": "stLUNA on Osmosis",
     "precision": 6,
     "color": "#E40474",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/stride/images/stluna.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/stride/images/stluna.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1614,7 +1614,7 @@
     "name": "stEVMOS on Osmosis",
     "precision": 18,
     "color": "#E40474",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/stride/images/stevmos.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/stride/images/stevmos.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1626,7 +1626,7 @@
     "name": "StakeEasy seJUNO on Osmosis",
     "precision": 6,
     "color": "#223240",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/sejuno.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/sejuno.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1638,7 +1638,7 @@
     "name": "USDX on Osmosis",
     "precision": 6,
     "color": "#04D4A3",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/kava/images/usdx.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/kava/images/usdx.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1650,7 +1650,7 @@
     "name": "BeeZee on Osmosis",
     "precision": 6,
     "color": "#079FD7",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/beezee/images/bze.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/beezee/images/bze.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1662,7 +1662,7 @@
     "name": "Wrapped Bitcoin on Osmosis",
     "precision": 8,
     "color": "#253375",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/osmosis/images/wbtc.grv.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/osmosis/images/wbtc.grv.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1674,7 +1674,7 @@
     "name": "PSTAKE staked ATOM on Osmosis",
     "precision": 6,
     "color": "#181E2A",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/persistence/images/stkatom.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/persistence/images/stkatom.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1686,7 +1686,7 @@
     "name": "AssetMantle on Osmosis",
     "precision": 6,
     "color": "#ECB448",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/assetmantle/images/mntl.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/assetmantle/images/mntl.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1698,7 +1698,7 @@
     "name": "Hash on Osmosis",
     "precision": 9,
     "color": "#3C84F4",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/provenance/images/prov.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/provenance/images/prov.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1710,7 +1710,7 @@
     "name": "SCRT Staking Derivatives on Osmosis",
     "precision": 6,
     "color": "#BC9EF0",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/secretnetwork/images/stkd-scrt.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/secretnetwork/images/stkd-scrt.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1722,7 +1722,7 @@
     "name": "Wrapped Bitcoin on Osmosis",
     "precision": 8,
     "color": "#2C2734",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/axelar/images/wbtc.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/axelar/images/wbtc.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1734,7 +1734,7 @@
     "name": "stOSMO on Osmosis",
     "precision": 6,
     "color": "#E40474",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/stride/images/stosmo.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/stride/images/stosmo.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1746,7 +1746,7 @@
     "name": "USD Coin on Osmosis",
     "precision": 6,
     "color": "#2473CB",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/axelar/images/usdc.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/axelar/images/usdc.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1758,7 +1758,7 @@
     "name": "Maker on Osmosis",
     "precision": 18,
     "color": "#246CDC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/ethereum/images/mkr.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/ethereum/images/mkr.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1770,7 +1770,7 @@
     "name": "Chainlink on Osmosis",
     "precision": 18,
     "color": "#2B5BDB",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/ethereum/images/link.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/ethereum/images/link.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1782,7 +1782,7 @@
     "name": "Ciento Token on Osmosis",
     "precision": 18,
     "color": "#EFC53B",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/acrechain/images/cnto.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/acrechain/images/cnto.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1794,7 +1794,7 @@
     "name": "Hopers on Osmosis",
     "precision": 6,
     "color": "#04E494",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/hopers.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/hopers.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1806,7 +1806,7 @@
     "name": "POSTHUMAN on Osmosis",
     "precision": 6,
     "color": "#BCC2C6",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/phmn.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/phmn.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1818,7 +1818,7 @@
     "name": "Hard on Osmosis",
     "precision": 6,
     "color": "#D7C5E9",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/kava/images/hard.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/kava/images/hard.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1830,7 +1830,7 @@
     "name": "BitCanna on Osmosis",
     "precision": 6,
     "color": "#3CC494",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/bitcanna/images/bcna.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/bitcanna/images/bcna.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1842,7 +1842,7 @@
     "name": "Block on Osmosis",
     "precision": 6,
     "color": "#040404",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/block.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/block.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1854,7 +1854,7 @@
     "name": "Mini Punks on Osmosis",
     "precision": 6,
     "color": "#DADBCE",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/mnpu.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/mnpu.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1866,7 +1866,7 @@
     "name": "Cudos on Osmosis",
     "precision": 18,
     "color": "#5D95EC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/cudos/images/cudos.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/cudos/images/cudos.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1878,7 +1878,7 @@
     "name": "Dys on Osmosis",
     "precision": 6,
     "color": "#040404",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/dyson/images/dys.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/dyson/images/dys.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1890,7 +1890,7 @@
     "name": "Cronos on Osmosis",
     "precision": 8,
     "color": "#143C6C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/cronos/images/cronos.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/cronos/images/cronos.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1902,7 +1902,7 @@
     "name": "nRide Token on Osmosis",
     "precision": 6,
     "color": "#050505",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/nride.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/nride.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1914,7 +1914,7 @@
     "name": "Vidulum on Osmosis",
     "precision": 6,
     "color": "#3454BC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/vidulum/images/vdl.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/vidulum/images/vdl.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1926,7 +1926,7 @@
     "name": "Graviton on Osmosis",
     "precision": 6,
     "color": "#042CA4",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/gravitybridge/images/grav.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/gravitybridge/images/grav.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1938,7 +1938,7 @@
     "name": "Wrapped Ether on Osmosis",
     "precision": 18,
     "color": "#2B2732",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/ethereum/images/eth-white.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/ethereum/images/eth-white.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1950,7 +1950,7 @@
     "name": "Comdex on Osmosis",
     "precision": 6,
     "color": "#E91C3C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/comdex/images/cmdx.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/comdex/images/cmdx.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1962,7 +1962,7 @@
     "name": "Desmos on Osmosis",
     "precision": 6,
     "color": "#FB804E",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/desmos/images/dsm.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/desmos/images/dsm.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1974,7 +1974,7 @@
     "name": "Teritori on Osmosis",
     "precision": 6,
     "color": "#42B9F3",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/teritori/images/utori.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/teritori/images/utori.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1986,7 +1986,7 @@
     "name": "Whale on Osmosis",
     "precision": 6,
     "color": "#1C1C1C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/migaloo/images/white-whale.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/migaloo/images/white-whale.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -1998,7 +1998,7 @@
     "name": "GenesisL1 on Osmosis",
     "precision": 18,
     "color": "#040404",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/genesisl1/images/l1.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/genesisl1/images/l1.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -2010,7 +2010,7 @@
     "name": "USD Coin from Avalanche on Osmosis",
     "precision": 6,
     "color": "#2474CC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/osmosis/images/avalanche.usdc.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/osmosis/images/avalanche.usdc.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -2022,7 +2022,7 @@
     "name": "Dai Stablecoin on Osmosis",
     "precision": 18,
     "color": "#F4AC36",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/osmosis/images/dai.grv.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/osmosis/images/dai.grv.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -2034,7 +2034,7 @@
     "name": "IXO on Osmosis",
     "precision": 6,
     "color": "#2C4484",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/impacthub/images/ixo.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/impacthub/images/ixo.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -2046,7 +2046,7 @@
     "name": "Galaxy on Osmosis",
     "precision": 6,
     "color": "#5E3BE6",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/galaxy/images/glx.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/galaxy/images/glx.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -2058,7 +2058,7 @@
     "name": "Wrapped BNB on Osmosis",
     "precision": 18,
     "color": "#F3BC0C",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/binancesmartchain/images/wbnb.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/binancesmartchain/images/wbnb.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -2070,7 +2070,7 @@
     "name": "Marble on Osmosis",
     "precision": 3,
     "color": "#040404",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/juno/images/marble.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/juno/images/marble.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -2082,7 +2082,7 @@
     "name": "ApeCoin on Osmosis",
     "precision": 18,
     "color": "#3C24DC",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/_non-cosmos/ethereum/images/ape.svg",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/_non-cosmos/ethereum/images/ape.svg",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -2094,7 +2094,7 @@
     "name": "Band Protocol on Osmosis",
     "precision": 6,
     "color": "#4424E4",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/bandchain/images/band.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/bandchain/images/band.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -2106,7 +2106,7 @@
     "name": "Quicksilver Liquid Staked ATOM on Osmosis",
     "precision": 6,
     "color": "#22294D",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/quicksilver/images/qatom.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/quicksilver/images/qatom.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -2118,7 +2118,7 @@
     "name": "Bostrom on Osmosis",
     "precision": 6,
     "color": "#06AB06",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/bostrom/images/boot.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/bostrom/images/boot.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -2130,7 +2130,7 @@
     "name": "LUMEN on Osmosis",
     "precision": 6,
     "color": "#D8AA77",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/lumenx/images/lumen.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/lumenx/images/lumen.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -3990,7 +3990,7 @@
     "name": "Ion",
     "precision": 6,
     "color": "#4453C7",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/osmosis/images/ion.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/osmosis/images/ion.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -4002,7 +4002,7 @@
     "name": "Osmosis",
     "precision": 6,
     "color": "#750BBB",
-    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/1436cfb9c9e15de566b00239ed5790c473948bfe/osmosis/images/osmo.png",
+    "icon": "https://rawcdn.githack.com/cosmos/chain-registry/ce3b3bc1517d58f8f0120b39f25d4233906efc86/osmosis/images/osmo.png",
     "explorer": "https://www.mintscan.io/osmosis",
     "explorerAddressLink": "https://www.mintscan.io/osmosis/account/",
     "explorerTxLink": "https://www.mintscan.io/osmosis/txs/"
@@ -5147,6 +5147,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x04b77a1be2981c1ca353aaf251b0f11398413bfa": {
+    "assetId": "eip155:1/erc20:0x04b77a1be2981c1ca353aaf251b0f11398413bfa",
+    "chainId": "eip155:1",
+    "name": "Doomer ai",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29918/thumb/doomer200x200.png?1682050698",
+    "symbol": "DOOMER",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x04c17b9d3b29a78f7bd062a57cf44fc633e71f85": {
     "assetId": "eip155:1/erc20:0x04c17b9d3b29a78f7bd062a57cf44fc633e71f85",
     "chainId": "eip155:1",
@@ -5406,7 +5418,7 @@
     "name": "XEN Crypto on Ethereum",
     "precision": 18,
     "color": "#C4C4C4",
-    "icon": "https://assets.coingecko.com/coins/images/27713/thumb/Xen.jpeg?1665453190",
+    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x06450dEe7FD2Fb8E39061434BAbCFC05599a6Fb8/logo.png",
     "symbol": "XEN",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -5780,6 +5792,18 @@
     "color": "#11D3C4",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x081F67aFA0cCF8c7B17540767BBe95DF2bA8D97F/logo.png",
     "symbol": "CET",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x082646b22a3960da69ef7a778c16dd6fb85dd999": {
+    "assetId": "eip155:1/erc20:0x082646b22a3960da69ef7a778c16dd6fb85dd999",
+    "chainId": "eip155:1",
+    "name": "Fuck Pepe",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29894/thumb/Screenshot_7.png?1681982267",
+    "symbol": "FKPEPE",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -9666,18 +9690,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x1b6c5864375b34af3ff5bd2e5f40bc425b4a8d79": {
-    "assetId": "eip155:1/erc20:0x1b6c5864375b34af3ff5bd2e5f40bc425b4a8d79",
-    "chainId": "eip155:1",
-    "name": "TopChain",
-    "precision": 6,
-    "color": "#43A4EC",
-    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x1b6C5864375b34aF3Ff5Bd2E5f40Bc425B4a8D79/logo.png",
-    "symbol": "TOPC",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x1b8568fbb47708e9e9d31ff303254f748805bf21": {
     "assetId": "eip155:1/erc20:0x1b8568fbb47708e9e9d31ff303254f748805bf21",
     "chainId": "eip155:1",
@@ -10478,7 +10490,7 @@
     "name": "ReapChain",
     "precision": 18,
     "color": "#E6EAEA",
-    "icon": "https://assets.coingecko.com/coins/images/13109/thumb/REAP.jpg?1605259422",
+    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x1fc5EF0337AEA85C5f9198853a6E3A579a7A6987/logo.png",
     "symbol": "REAP",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -13408,6 +13420,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x2f573070e6090b3264fe707e2c9f201716f123c7": {
+    "assetId": "eip155:1/erc20:0x2f573070e6090b3264fe707e2c9f201716f123c7",
+    "chainId": "eip155:1",
+    "name": "Mumu",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29921/thumb/Mumucoin-200x200.png?1682051838",
+    "symbol": "MUMU",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x2f57430a6ceda85a67121757785877b4a71b8e6d": {
     "assetId": "eip155:1/erc20:0x2f57430a6ceda85a67121757785877b4a71b8e6d",
     "chainId": "eip155:1",
@@ -13801,6 +13825,18 @@
     "color": "#C4340A",
     "icon": "https://assets.coingecko.com/coins/images/26829/thumb/W1sQNVWo_400x400.jpeg?1660294792",
     "symbol": "CRVFRAX",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x318ee488af8881f9945b6d3d69e8b395fb559bb1": {
+    "assetId": "eip155:1/erc20:0x318ee488af8881f9945b6d3d69e8b395fb559bb1",
+    "chainId": "eip155:1",
+    "name": "Monte",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29909/thumb/tPZ4SdnV_400x400.jpg?1681988471",
+    "symbol": "MONTE",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -14426,18 +14462,6 @@
     "color": "#040404",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0/logo.png",
     "symbol": "FXS",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x34364bee11607b1963d66bca665fde93fca666a8": {
-    "assetId": "eip155:1/erc20:0x34364bee11607b1963d66bca665fde93fca666a8",
-    "chainId": "eip155:1",
-    "name": "YOU Chain",
-    "precision": 18,
-    "color": "#5805D3",
-    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x34364BEe11607b1963d66BCA665FDE93fCA666a8/logo.png",
-    "symbol": "YOU",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -20007,18 +20031,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x4e0df4560cedfda5d793f607cefa30383bda7327": {
-    "assetId": "eip155:1/erc20:0x4e0df4560cedfda5d793f607cefa30383bda7327",
-    "chainId": "eip155:1",
-    "name": "Qatar Inu Token",
-    "precision": 18,
-    "color": "#5C0D26",
-    "icon": "https://assets.coingecko.com/coins/images/27894/thumb/2022-10-18_20.39.03.jpg?1666254735",
-    "symbol": "QATAR",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x4e114d405b9ba2f59524941733e505ae03fb1fb5": {
     "assetId": "eip155:1/erc20:0x4e114d405b9ba2f59524941733e505ae03fb1fb5",
     "chainId": "eip155:1",
@@ -21856,6 +21868,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x5888641e3e6cbea6d84ba81edb217bd691d3be38": {
+    "assetId": "eip155:1/erc20:0x5888641e3e6cbea6d84ba81edb217bd691d3be38",
+    "chainId": "eip155:1",
+    "name": "Bobo",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29875/thumb/BOBO_200.png?1681968700",
+    "symbol": "BOBO",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x5891599664ed15c6e88041b4f5bc08594f026f0e": {
     "assetId": "eip155:1/erc20:0x5891599664ed15c6e88041b4f5bc08594f026f0e",
     "chainId": "eip155:1",
@@ -22929,18 +22953,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x5ddafa0856f883a634051dcb4dd710863d85a0c1": {
-    "assetId": "eip155:1/erc20:0x5ddafa0856f883a634051dcb4dd710863d85a0c1",
-    "chainId": "eip155:1",
-    "name": "IlliquidDAO",
-    "precision": 18,
-    "color": "#D6D6D6",
-    "icon": "https://assets.coingecko.com/coins/images/22498/thumb/sXd3uwVJ_400x400.png?1641951772",
-    "symbol": "JPEGS",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x5de7cc4bcbca31c473f6d2f27825cfb09cc0bb16": {
     "assetId": "eip155:1/erc20:0x5de7cc4bcbca31c473f6d2f27825cfb09cc0bb16",
     "chainId": "eip155:1",
@@ -23106,6 +23118,18 @@
     "color": "#29BBE4",
     "icon": "https://assets.coingecko.com/coins/images/3386/thumb/vp-logo-200x200.png?1622068750",
     "symbol": "VPP",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x5efcea234f7547de4569aad1215fa5d2adaced38": {
+    "assetId": "eip155:1/erc20:0x5efcea234f7547de4569aad1215fa5d2adaced38",
+    "chainId": "eip155:1",
+    "name": "Clown Pepe",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29890/thumb/Honk.png?1681981583",
+    "symbol": "HONK",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -25071,18 +25095,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x67776f14e5e9e7845e33fb0c2a3c709d259d01eb": {
-    "assetId": "eip155:1/erc20:0x67776f14e5e9e7845e33fb0c2a3c709d259d01eb",
-    "chainId": "eip155:1",
-    "name": "Era",
-    "precision": 18,
-    "color": "#5BA2CF",
-    "icon": "https://assets.coingecko.com/coins/images/27718/thumb/ERA_logo.jpg?1665459246",
-    "symbol": "ERA",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x677ddbd918637e5f2c79e164d402454de7da8619": {
     "assetId": "eip155:1/erc20:0x677ddbd918637e5f2c79e164d402454de7da8619",
     "chainId": "eip155:1",
@@ -26046,6 +26058,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x6bc40d4099f9057b23af309c08d935b890d7adc0": {
+    "assetId": "eip155:1/erc20:0x6bc40d4099f9057b23af309c08d935b890d7adc0",
+    "chainId": "eip155:1",
+    "name": "SnailBrook",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29922/thumb/snailbrook.jpeg?1682054776",
+    "symbol": "SNAIL",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x6bd361e10c1afed0d95259e7c0115f3a60e4ea99": {
     "assetId": "eip155:1/erc20:0x6bd361e10c1afed0d95259e7c0115f3a60e4ea99",
     "chainId": "eip155:1",
@@ -26932,6 +26956,18 @@
     "color": "#EAF2F3",
     "icon": "https://assets.coingecko.com/coins/images/14680/thumb/TOTM.png?1617721704",
     "symbol": "TOTM",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x6ff2241756549b5816a177659e766eaf14b34429": {
+    "assetId": "eip155:1/erc20:0x6ff2241756549b5816a177659e766eaf14b34429",
+    "chainId": "eip155:1",
+    "name": "AQTIS",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29910/thumb/Screenshot_2023-04-14_at_17.23.46.png?1681990052",
+    "symbol": "AQTIS",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -29676,18 +29712,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x7dbdd9dafdc4c1c03d67925a4f85daa398af32b0": {
-    "assetId": "eip155:1/erc20:0x7dbdd9dafdc4c1c03d67925a4f85daa398af32b0",
-    "chainId": "eip155:1",
-    "name": "Anchor Neural World",
-    "precision": 18,
-    "color": "#63A64E",
-    "icon": "https://assets.coingecko.com/coins/images/11104/thumb/logo_scan.png?1588567155",
-    "symbol": "ANW",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x7dd9c5cba05e151c895fde1cf355c9a1d5da6429": {
     "assetId": "eip155:1/erc20:0x7dd9c5cba05e151c895fde1cf355c9a1d5da6429",
     "chainId": "eip155:1",
@@ -31000,18 +31024,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x85ca6710d0f1d511d130f6935edda88acbd921bd": {
-    "assetId": "eip155:1/erc20:0x85ca6710d0f1d511d130f6935edda88acbd921bd",
-    "chainId": "eip155:1",
-    "name": "Pledgecamp",
-    "precision": 18,
-    "color": "#CC5433",
-    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x85ca6710D0F1D511d130f6935eDDA88ACBD921bD/logo.png",
-    "symbol": "PLG",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x85eee30c52b0b379b046fb0f85f4f3dc3009afec": {
     "assetId": "eip155:1/erc20:0x85eee30c52b0b379b046fb0f85f4f3dc3009afec",
     "chainId": "eip155:1",
@@ -32111,7 +32123,7 @@
     "name": "BLOCKS",
     "precision": 18,
     "color": "#B2909C",
-    "icon": "https://assets.coingecko.com/coins/images/19666/thumb/logo_BLOCKS_.png?1680774260",
+    "icon": "https://assets.coingecko.com/coins/images/19666/thumb/blocks_logo_200200.png?1681972436",
     "symbol": "BLOCKS",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -32390,6 +32402,18 @@
     "color": "#D0C1BA",
     "icon": "https://assets.coingecko.com/coins/images/18262/thumb/apein.PNG?1631158082",
     "symbol": "APEIN",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x8bcbef61acd66537362f38167f11875134ffcd63": {
+    "assetId": "eip155:1/erc20:0x8bcbef61acd66537362f38167f11875134ffcd63",
+    "chainId": "eip155:1",
+    "name": "Pepe Girl",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29896/thumb/pepe_sad_reverse_200X200.png?1681982341",
+    "symbol": "PEPEG",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -33473,18 +33497,6 @@
     "color": "#0554FC",
     "icon": "https://assets.coingecko.com/coins/images/20223/thumb/0x92868A5255C628dA08F550a858A802f5351C5223.png?1636684446",
     "symbol": "BRIDGE",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x92925acf2771bc59143228499f9610fe5176eb9c": {
-    "assetId": "eip155:1/erc20:0x92925acf2771bc59143228499f9610fe5176eb9c",
-    "chainId": "eip155:1",
-    "name": "SYLTARE",
-    "precision": 18,
-    "color": "#F17C6C",
-    "icon": "https://assets.coingecko.com/coins/images/26962/thumb/syl_tokenlogo.png?1661078949",
-    "symbol": "SYL",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -36563,18 +36575,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xa0a9c16856c96d5e9d80a8696eea5e02b2dc3398": {
-    "assetId": "eip155:1/erc20:0xa0a9c16856c96d5e9d80a8696eea5e02b2dc3398",
-    "chainId": "eip155:1",
-    "name": "DumpBuster",
-    "precision": 9,
-    "color": "#A5D29A",
-    "icon": "https://assets.coingecko.com/coins/images/24344/thumb/logo2.png?1647412138",
-    "symbol": "GTFO",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b": {
     "assetId": "eip155:1/erc20:0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b",
     "chainId": "eip155:1",
@@ -39260,7 +39260,7 @@
     "name": "TemDAO",
     "precision": 18,
     "color": "#F9E8F9",
-    "icon": "https://assets.coingecko.com/coins/images/28617/thumb/77163809-BDA6-4C9C-8387-4DBB33F06265.jpeg?1672558764",
+    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xaE0585a259A3BCAB258D6EE02FB583f7B33C2a12/logo.png",
     "symbol": "TEM",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -41297,18 +41297,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xb8d313068891137952e7dff19d8afaa64dbc6fcb": {
-    "assetId": "eip155:1/erc20:0xb8d313068891137952e7dff19d8afaa64dbc6fcb",
-    "chainId": "eip155:1",
-    "name": "RedPill",
-    "precision": 18,
-    "color": "#F4C8CC",
-    "icon": "https://assets.coingecko.com/coins/images/27879/thumb/3177f501-401e-418d-a4bc-f72fdf9fe5d7.png?1666230108",
-    "symbol": "RPILL",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xb8db81b84d30e2387de0ff330420a4aaa6688134": {
     "assetId": "eip155:1/erc20:0xb8db81b84d30e2387de0ff330420a4aaa6688134",
     "chainId": "eip155:1",
@@ -42182,6 +42170,18 @@
     "color": "#F8C8C5",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xBD100d061E120b2c67A24453CF6368E63f1Be056/logo.png",
     "symbol": "IDYP",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0xbd15ad921e1b480209af549874a2fcb80dc312bf": {
+    "assetId": "eip155:1/erc20:0xbd15ad921e1b480209af549874a2fcb80dc312bf",
+    "chainId": "eip155:1",
+    "name": "Harpoon",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29889/thumb/Harpoon.jpeg?1681981394",
+    "symbol": "HRP",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -44916,18 +44916,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xcacc19c5ca77e06d6578decac80408cc036e0499": {
-    "assetId": "eip155:1/erc20:0xcacc19c5ca77e06d6578decac80408cc036e0499",
-    "chainId": "eip155:1",
-    "name": "Monfter",
-    "precision": 18,
-    "color": "#1C223A",
-    "icon": "https://assets.coingecko.com/coins/images/2546/thumb/monft.PNG?1641281398",
-    "symbol": "MON",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xcadc0acd4b445166f12d2c07eac6e2544fbe2eef": {
     "assetId": "eip155:1/erc20:0xcadc0acd4b445166f12d2c07eac6e2544fbe2eef",
     "chainId": "eip155:1",
@@ -45985,18 +45973,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xd0a2e008eb1f160fa6055a28d5224034d8f527f7": {
-    "assetId": "eip155:1/erc20:0xd0a2e008eb1f160fa6055a28d5224034d8f527f7",
-    "chainId": "eip155:1",
-    "name": "Marosca Inu",
-    "precision": 18,
-    "color": "#7A5540",
-    "icon": "https://assets.coingecko.com/coins/images/27881/thumb/Cr3sFSxf_400x400.jpg?1666233042",
-    "symbol": "MAROSCA",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xd0cd466b34a24fcb2f87676278af2005ca8a78c4": {
     "assetId": "eip155:1/erc20:0xd0cd466b34a24fcb2f87676278af2005ca8a78c4",
     "chainId": "eip155:1",
@@ -46099,7 +46075,7 @@
     "name": "Vaiot",
     "precision": 18,
     "color": "#041CCC",
-    "icon": "https://assets.coingecko.com/coins/images/13981/thumb/VAIOT_logo.png?1613456546",
+    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xD13cfD3133239a3c73a9E535A5c4DadEE36b395c/logo.png",
     "symbol": "VAI",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -47656,6 +47632,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0xd8e163967fed76806df0097b704ba721b9b37656": {
+    "assetId": "eip155:1/erc20:0xd8e163967fed76806df0097b704ba721b9b37656",
+    "chainId": "eip155:1",
+    "name": "Cope Coin",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29912/thumb/QxzD6QZa_400x400_1_200x200.jpg?1682048533",
+    "symbol": "COPE",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0xd8e3fb3b08eba982f2754988d70d57edc0055ae6": {
     "assetId": "eip155:1/erc20:0xd8e3fb3b08eba982f2754988d70d57edc0055ae6",
     "chainId": "eip155:1",
@@ -48953,6 +48941,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0xe0151763455a8a021e64880c238ba1cff3787ff0": {
+    "assetId": "eip155:1/erc20:0xe0151763455a8a021e64880c238ba1cff3787ff0",
+    "chainId": "eip155:1",
+    "name": "Aped",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29906/thumb/Aped.png?1681987144",
+    "symbol": "APED",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0xe03b2642a5111ad0efc0cbce766498c2dd562ae9": {
     "assetId": "eip155:1/erc20:0xe03b2642a5111ad0efc0cbce766498c2dd562ae9",
     "chainId": "eip155:1",
@@ -49226,18 +49226,6 @@
     "color": "#C63A82",
     "icon": "https://assets.coingecko.com/coins/images/14832/thumb/name.png?1618580733",
     "symbol": "NAME",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0xe1aee98495365fc179699c1bb3e761fa716bee62": {
-    "assetId": "eip155:1/erc20:0xe1aee98495365fc179699c1bb3e761fa716bee62",
-    "chainId": "eip155:1",
-    "name": "Bezant",
-    "precision": 18,
-    "color": "#D7A126",
-    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xE1Aee98495365fc179699C1bB3E761FA716beE62/logo.png",
-    "symbol": "BZNT",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -49581,23 +49569,11 @@
   "eip155:1/erc20:0xe41d2489571d322189246dafa5ebde1f4699f498": {
     "assetId": "eip155:1/erc20:0xe41d2489571d322189246dafa5ebde1f4699f498",
     "chainId": "eip155:1",
-    "name": "0x on Ethereum",
+    "name": "0x Protocol on Ethereum",
     "precision": 18,
     "color": "#1C1C1C",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xE41d2489571d322189246DaFA5ebDe1F4699F498/logo.png",
     "symbol": "ZRX",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0xe44d9f88c84af1765b48bab1d09c0d9c39b01056": {
-    "assetId": "eip155:1/erc20:0xe44d9f88c84af1765b48bab1d09c0d9c39b01056",
-    "chainId": "eip155:1",
-    "name": "Defun Gaming",
-    "precision": 18,
-    "color": "#F404FC",
-    "icon": "https://assets.coingecko.com/coins/images/27906/thumb/trans.png?1666335908",
-    "symbol": "DEFUN",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -51681,6 +51657,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0xee772cec929d8430b4fa7a01cd7fbd159a68aa83": {
+    "assetId": "eip155:1/erc20:0xee772cec929d8430b4fa7a01cd7fbd159a68aa83",
+    "chainId": "eip155:1",
+    "name": "Shanghai Inu",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29881/thumb/IMG_20230418_174523_393-removebg-preview.png?1681979222",
+    "symbol": "SHANG",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0xee9801669c6138e84bd50deb500827b776777d28": {
     "assetId": "eip155:1/erc20:0xee9801669c6138e84bd50deb500827b776777d28",
     "chainId": "eip155:1",
@@ -51977,18 +51965,6 @@
     "color": "#749CF4",
     "icon": "https://assets.coingecko.com/coins/images/13476/thumb/dmmx.png?1608934713",
     "symbol": "DMX",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0xf05e58fcea29ab4da01a495140b349f8410ba904": {
-    "assetId": "eip155:1/erc20:0xf05e58fcea29ab4da01a495140b349f8410ba904",
-    "chainId": "eip155:1",
-    "name": "CLever CVX",
-    "precision": 18,
-    "color": "#F0F0F2",
-    "icon": "https://assets.coingecko.com/coins/images/27902/thumb/%E6%88%AA%E5%B1%8F2022-10-21_%E4%B8%8A%E5%8D%8812.43.46.png?1666334411",
-    "symbol": "CLEVCVX",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -52349,6 +52325,18 @@
     "color": "#0C449C",
     "icon": "https://assets.coingecko.com/coins/images/12568/thumb/istardust.png?1600840530",
     "symbol": "ISDT",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0xf23a2bf7619ad93300499c3fc7d7145a06cca562": {
+    "assetId": "eip155:1/erc20:0xf23a2bf7619ad93300499c3fc7d7145a06cca562",
+    "chainId": "eip155:1",
+    "name": "noiseGPT",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29908/thumb/rm383-17-removebg-preview.png?1681987995",
+    "symbol": "NOISEGPT",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -53400,6 +53388,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0xf7790914dc335b20aa19d7c9c9171e14e278a134": {
+    "assetId": "eip155:1/erc20:0xf7790914dc335b20aa19d7c9c9171e14e278a134",
+    "chainId": "eip155:1",
+    "name": "Euro Coinvertible",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29903/thumb/Screenshot_2023-04-20_at_5.57.42_PM.png?1681985097",
+    "symbol": "EUR-C",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0xf7920b0768ecb20a123fac32311d07d193381d6f": {
     "assetId": "eip155:1/erc20:0xf7920b0768ecb20a123fac32311d07d193381d6f",
     "chainId": "eip155:1",
@@ -53673,6 +53673,18 @@
     "color": "#F5D4AC",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xf8E9F10c22840b613cdA05A0c5Fdb59A4d6cd7eF/logo.png",
     "symbol": "DOE",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0xf8ebf4849f1fa4faf0dff2106a173d3a6cb2eb3a": {
+    "assetId": "eip155:1/erc20:0xf8ebf4849f1fa4faf0dff2106a173d3a6cb2eb3a",
+    "chainId": "eip155:1",
+    "name": "Troll",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29897/thumb/TROLL.jpeg?1681983038",
+    "symbol": "TROLL",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -56332,18 +56344,6 @@
     "explorerAddressLink": "https://optimistic.etherscan.io/address/",
     "explorerTxLink": "https://optimistic.etherscan.io/tx/"
   },
-  "eip155:137/erc20:0x0000000000000000000000000000000000001010": {
-    "assetId": "eip155:137/erc20:0x0000000000000000000000000000000000001010",
-    "chainId": "eip155:137",
-    "name": "Polygon on Polygon",
-    "precision": 18,
-    "color": "#8445E4",
-    "icon": "https://assets.coingecko.com/coins/images/4713/thumb/matic-token-icon.png?1624446912",
-    "symbol": "MATIC",
-    "explorer": "https://polygonscan.com/",
-    "explorerAddressLink": "https://polygonscan.com/address/",
-    "explorerTxLink": "https://polygonscan.com/tx/"
-  },
   "eip155:137/erc20:0x000000ef379ee7f4c051f4b9af901a9219d9ec5c": {
     "assetId": "eip155:137/erc20:0x000000ef379ee7f4c051f4b9af901a9219d9ec5c",
     "chainId": "eip155:137",
@@ -57850,7 +57850,7 @@
     "name": "Kasta",
     "precision": 18,
     "color": "#C4A9FA",
-    "icon": "https://assets.coingecko.com/coins/images/22293/thumb/256d1307b1bc42f4a3f0a013dfde2e59.png?1673491627",
+    "icon": "https://assets.coingecko.com/coins/images/22293/thumb/Kasta.png?1681966650",
     "symbol": "KASTA",
     "explorer": "https://polygonscan.com/",
     "explorerAddressLink": "https://polygonscan.com/address/",
@@ -59400,6 +59400,18 @@
     "color": "#D51843",
     "icon": "https://assets.coingecko.com/coins/images/25495/thumb/Hive_Logo__200x200_.jpg?1652176902",
     "symbol": "PHIVE",
+    "explorer": "https://polygonscan.com/",
+    "explorerAddressLink": "https://polygonscan.com/address/",
+    "explorerTxLink": "https://polygonscan.com/tx/"
+  },
+  "eip155:137/erc20:0x4593b173439835ad8f4bb29210668e8fafb18f56": {
+    "assetId": "eip155:137/erc20:0x4593b173439835ad8f4bb29210668e8fafb18f56",
+    "chainId": "eip155:137",
+    "name": "Magic Oi  Money",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29899/thumb/200-1.png?1681983320",
+    "symbol": "MOM",
     "explorer": "https://polygonscan.com/",
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/"
@@ -67684,18 +67696,6 @@
     "explorerAddressLink": "https://snowtrace.io/address/",
     "explorerTxLink": "https://snowtrace.io/tx/"
   },
-  "eip155:43114/erc20:0x025ab35ff6abcca56d57475249baaeae08419039": {
-    "assetId": "eip155:43114/erc20:0x025ab35ff6abcca56d57475249baaeae08419039",
-    "chainId": "eip155:43114",
-    "name": "Arable USD",
-    "precision": 18,
-    "color": "#CEE7D3",
-    "icon": "https://assets.coingecko.com/coins/images/27792/thumb/ArUSD_125x125.png?1665819211",
-    "symbol": "ARUSD",
-    "explorer": "https://snowtrace.io",
-    "explorerAddressLink": "https://snowtrace.io/address/",
-    "explorerTxLink": "https://snowtrace.io/tx/"
-  },
   "eip155:43114/erc20:0x027dbca046ca156de9622cd1e2d907d375e53aa7": {
     "assetId": "eip155:43114/erc20:0x027dbca046ca156de9622cd1e2d907d375e53aa7",
     "chainId": "eip155:43114",
@@ -68836,18 +68836,6 @@
     "explorerAddressLink": "https://snowtrace.io/address/",
     "explorerTxLink": "https://snowtrace.io/tx/"
   },
-  "eip155:43114/erc20:0x4fa62300c7a499d088cbf9ff079ad5d105d8b46b": {
-    "assetId": "eip155:43114/erc20:0x4fa62300c7a499d088cbf9ff079ad5d105d8b46b",
-    "chainId": "eip155:43114",
-    "name": "Sparq",
-    "precision": 18,
-    "color": "#191A4A",
-    "icon": "https://assets.coingecko.com/coins/images/27893/thumb/sparq.jpeg?1666253180",
-    "symbol": "SPARQ",
-    "explorer": "https://snowtrace.io",
-    "explorerAddressLink": "https://snowtrace.io/address/",
-    "explorerTxLink": "https://snowtrace.io/tx/"
-  },
   "eip155:43114/erc20:0x4fbf0429599460d327bd5f55625e30e4fc066095": {
     "assetId": "eip155:43114/erc20:0x4fbf0429599460d327bd5f55625e30e4fc066095",
     "chainId": "eip155:43114",
@@ -69043,7 +69031,7 @@
   "eip155:43114/erc20:0x596fa47043f99a4e0f122243b841e55375cde0d2": {
     "assetId": "eip155:43114/erc20:0x596fa47043f99a4e0f122243b841e55375cde0d2",
     "chainId": "eip155:43114",
-    "name": "0x on Avalanche",
+    "name": "0x Protocol on Avalanche",
     "precision": 18,
     "color": "#1C2424",
     "icon": "https://assets.coingecko.com/coins/images/863/thumb/0x.png?1547034672",
@@ -71512,6 +71500,18 @@
     "explorerAddressLink": "https://snowtrace.io/address/",
     "explorerTxLink": "https://snowtrace.io/tx/"
   },
+  "eip155:43114/erc20:0xeeee99b35eb6af5e7d76dd846dbe4bcc0c60ca1d": {
+    "assetId": "eip155:43114/erc20:0xeeee99b35eb6af5e7d76dd846dbe4bcc0c60ca1d",
+    "chainId": "eip155:43114",
+    "name": "SoliSnek",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29877/thumb/SoliSnek2.png?1681973947",
+    "symbol": "SNEK",
+    "explorer": "https://snowtrace.io",
+    "explorerAddressLink": "https://snowtrace.io/address/",
+    "explorerTxLink": "https://snowtrace.io/tx/"
+  },
   "eip155:43114/erc20:0xeeeeeb57642040be42185f49c52f7e9b38f8eeee": {
     "assetId": "eip155:43114/erc20:0xeeeeeb57642040be42185f49c52f7e9b38f8eeee",
     "chainId": "eip155:43114",
@@ -71868,18 +71868,6 @@
     "color": "#D8E2EE",
     "icon": "https://assets.coingecko.com/coins/images/24654/thumb/Blue.png?1661408547",
     "symbol": "GYMNET",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0x0019450b0fb021ad2e9f7928101b171272cd537c": {
-    "assetId": "eip155:56/bep20:0x0019450b0fb021ad2e9f7928101b171272cd537c",
-    "chainId": "eip155:56",
-    "name": "Stelia",
-    "precision": 18,
-    "color": "#F5F0EB",
-    "icon": "https://assets.coingecko.com/coins/images/26041/thumb/X1oqqYf.jpg?1655364474",
-    "symbol": "STELIA",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -72252,6 +72240,18 @@
     "color": "#FFFFFF",
     "icon": "https://assets.coingecko.com/coins/images/27097/thumb/200x200logo.png?1661999646",
     "symbol": "LVM",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0x026db614f070cb4c7e421da22df84ea1021236eb": {
+    "assetId": "eip155:56/bep20:0x026db614f070cb4c7e421da22df84ea1021236eb",
+    "chainId": "eip155:56",
+    "name": "Rage On Wheels",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29905/thumb/row200.png?1681985945",
+    "symbol": "ROW",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -73980,6 +73980,18 @@
     "color": "#152535",
     "icon": "https://assets.coingecko.com/coins/images/22765/thumb/gm.png?1642574907",
     "symbol": "GM",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0x0b9bdcc696efa768cafe0e675525eaf42e32d108": {
+    "assetId": "eip155:56/bep20:0x0b9bdcc696efa768cafe0e675525eaf42e32d108",
+    "chainId": "eip155:56",
+    "name": "GoSleep ZZZ",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29901/thumb/ZZZ200_200.png?1681984063",
+    "symbol": "ZZZ",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -77848,18 +77860,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0x1f4105a5231e95bd087cc28cff30595346e1e07c": {
-    "assetId": "eip155:56/bep20:0x1f4105a5231e95bd087cc28cff30595346e1e07c",
-    "chainId": "eip155:56",
-    "name": "Hideous Finance",
-    "precision": 18,
-    "color": "#F6F7F7",
-    "icon": "https://assets.coingecko.com/coins/images/19999/thumb/nL_0yV_P_400x400.jpg?1636364127",
-    "symbol": "HIDEOUS",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0x1f534d2b1ee2933f1fdf8e4b63a44b2249d77eaf": {
     "assetId": "eip155:56/bep20:0x1f534d2b1ee2933f1fdf8e4b63a44b2249d77eaf",
     "chainId": "eip155:56",
@@ -77887,7 +77887,7 @@
   "eip155:56/bep20:0x1f88e9956c8f8f64c8d5fef5ed8a818e2237112c": {
     "assetId": "eip155:56/bep20:0x1f88e9956c8f8f64c8d5fef5ed8a818e2237112c",
     "chainId": "eip155:56",
-    "name": "UCON",
+    "name": "YouCoin",
     "precision": 18,
     "color": "#5EB496",
     "icon": "https://assets.coingecko.com/coins/images/29841/thumb/ucoin.jpg?1681719637",
@@ -79996,6 +79996,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0x2abdb5903171071ac29cc0779d7efdf0faf14228": {
+    "assetId": "eip155:56/bep20:0x2abdb5903171071ac29cc0779d7efdf0faf14228",
+    "chainId": "eip155:56",
+    "name": "TruthGPT  BSC ",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29885/thumb/LOGO.png?1681980561",
+    "symbol": "TRUTH",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0x2b13058002970071ceb1e682793d7096220eae11": {
     "assetId": "eip155:56/bep20:0x2b13058002970071ceb1e682793d7096220eae11",
     "chainId": "eip155:56",
@@ -81228,6 +81240,18 @@
     "color": "#5B44DB",
     "icon": "https://assets.coingecko.com/coins/images/20176/thumb/lockness_bubles.png?1636603769",
     "symbol": "LKN",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0x31b79e34b32239f0c3604db4a451ce9256b92919": {
+    "assetId": "eip155:56/bep20:0x31b79e34b32239f0c3604db4a451ce9256b92919",
+    "chainId": "eip155:56",
+    "name": "Baby Aptos",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29883/thumb/baptos_200.png?1681980176",
+    "symbol": "BAPTOS",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -83536,6 +83560,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0x3e89a5e7cf9dfcff5a9aedf19ab6246c6b506582": {
+    "assetId": "eip155:56/bep20:0x3e89a5e7cf9dfcff5a9aedf19ab6246c6b506582",
+    "chainId": "eip155:56",
+    "name": "SquadFund",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29904/thumb/squad_fund_3_copy_7.png?1681985815",
+    "symbol": "SQF",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0x3e900195b93423b8e7bddd63d1d51c02fd18ccdf": {
     "assetId": "eip155:56/bep20:0x3e900195b93423b8e7bddd63d1d51c02fd18ccdf",
     "chainId": "eip155:56",
@@ -84124,6 +84160,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0x419264d79b92b8de3c710ab0cd3406cd11990e02": {
+    "assetId": "eip155:56/bep20:0x419264d79b92b8de3c710ab0cd3406cd11990e02",
+    "chainId": "eip155:56",
+    "name": "Blockscape",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29914/thumb/BLC_logo.jpg?1682049146",
+    "symbol": "BLC",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0x4197c6ef3879a08cd51e5560da5064b773aa1d29": {
     "assetId": "eip155:56/bep20:0x4197c6ef3879a08cd51e5560da5064b773aa1d29",
     "chainId": "eip155:56",
@@ -84288,6 +84336,18 @@
     "color": "#2C78CD",
     "icon": "https://assets.coingecko.com/coins/images/26476/thumb/axlUSDC.png?1658207579",
     "symbol": "AXLUSDC",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0x426c1c971fb00caaf1883bd801323a8becb0c919": {
+    "assetId": "eip155:56/bep20:0x426c1c971fb00caaf1883bd801323a8becb0c919",
+    "chainId": "eip155:56",
+    "name": "Alaska Gold Rush",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29911/thumb/O5Z-nlcb_400x400.jpg?1682000321",
+    "symbol": "CARAT",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -85312,18 +85372,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0x48077400faf11183c043feb5184a13ea628bb0db": {
-    "assetId": "eip155:56/bep20:0x48077400faf11183c043feb5184a13ea628bb0db",
-    "chainId": "eip155:56",
-    "name": "Coinzix Token",
-    "precision": 18,
-    "color": "#24CC9C",
-    "icon": "https://assets.coingecko.com/coins/images/27886/thumb/logo_coinzix_200x200_transparent_png.png?1666239312",
-    "symbol": "ZIX",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0x4819c2e71ebdd5e3c91d8b735ccea8fd37f89be5": {
     "assetId": "eip155:56/bep20:0x4819c2e71ebdd5e3c91d8b735ccea8fd37f89be5",
     "chainId": "eip155:56",
@@ -85428,18 +85476,6 @@
     "color": "#1073FC",
     "icon": "https://assets.coingecko.com/coins/images/20894/thumb/radar.png?1640306268",
     "symbol": "RADAR",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0x48a9fdac66ad79483244957c37c0c37d3cb87f40": {
-    "assetId": "eip155:56/bep20:0x48a9fdac66ad79483244957c37c0c37d3cb87f40",
-    "chainId": "eip155:56",
-    "name": "Emirate Swap Token",
-    "precision": 18,
-    "color": "#69B7F8",
-    "icon": "https://assets.coingecko.com/coins/images/27888/thumb/02-59-48-22275.png?1666244503",
-    "symbol": "EMC",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -88552,18 +88588,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0x587c16b84c64751760f6e3e7e32f896634704352": {
-    "assetId": "eip155:56/bep20:0x587c16b84c64751760f6e3e7e32f896634704352",
-    "chainId": "eip155:56",
-    "name": "Whale Fall",
-    "precision": 9,
-    "color": "#D6D7DC",
-    "icon": "https://assets.coingecko.com/coins/images/16783/thumb/whale_fall.PNG?1624964847",
-    "symbol": "WHALE",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0x58b40ac5cbeeea651dc5512ea81a0bc8575f04a8": {
     "assetId": "eip155:56/bep20:0x58b40ac5cbeeea651dc5512ea81a0bc8575f04a8",
     "chainId": "eip155:56",
@@ -88980,18 +89004,6 @@
     "color": "#FC6F14",
     "icon": "https://assets.coingecko.com/coins/images/21746/thumb/EPA_logo_2.png?1639981528",
     "symbol": "ERON",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0x5b9861770cc78b6e4fad6c448c532e20cbb890c5": {
-    "assetId": "eip155:56/bep20:0x5b9861770cc78b6e4fad6c448c532e20cbb890c5",
-    "chainId": "eip155:56",
-    "name": "World Pay Coin",
-    "precision": 18,
-    "color": "#F1EEE0",
-    "icon": "https://assets.coingecko.com/coins/images/27908/thumb/%EC%9B%94%EB%93%9C%ED%8E%98%EC%9D%B4_%ED%86%A0%ED%81%B0_%EB%A1%9C%EA%B3%A0_200.jpg?1666339223",
-    "symbol": "WPC",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -91012,6 +91024,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0x66e1ecb238b2976fcbd1aeef0e9800b4f03c09f3": {
+    "assetId": "eip155:56/bep20:0x66e1ecb238b2976fcbd1aeef0e9800b4f03c09f3",
+    "chainId": "eip155:56",
+    "name": "Layer Network",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29920/thumb/Layer_Network_Logo.png?1682051447",
+    "symbol": "LAYER",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0x6710d8658094d1f02276b677345078f816bdb8f3": {
     "assetId": "eip155:56/bep20:0x6710d8658094d1f02276b677345078f816bdb8f3",
     "chainId": "eip155:56",
@@ -91716,6 +91740,18 @@
     "color": "#DFDBD3",
     "icon": "https://assets.coingecko.com/coins/images/22614/thumb/crystal.png?1642250414",
     "symbol": "CRYSTAL",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0x6ad9e9c098a45b2b41b519119c31c3dcb02accb2": {
+    "assetId": "eip155:56/bep20:0x6ad9e9c098a45b2b41b519119c31c3dcb02accb2",
+    "chainId": "eip155:56",
+    "name": "PlayZap",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/24727/thumb/Zjyt6Mqd_400x400.jpg?1648703086",
+    "symbol": "PZP",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -92488,6 +92524,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0x6ec7ad5a76dd866f07ddf293d4f5bc89c8bd2e09": {
+    "assetId": "eip155:56/bep20:0x6ec7ad5a76dd866f07ddf293d4f5bc89c8bd2e09",
+    "chainId": "eip155:56",
+    "name": "Nole Inu",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29913/thumb/200x200_%282%29_%281%29.jpg?1682048996",
+    "symbol": "N0LE",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0x6ec90334d89dbdc89e08a133271be3d104128edb": {
     "assetId": "eip155:56/bep20:0x6ec90334d89dbdc89e08a133271be3d104128edb",
     "chainId": "eip155:56",
@@ -92556,18 +92604,6 @@
     "color": "#145CE4",
     "icon": "https://assets.coingecko.com/coins/images/29688/thumb/CG.png?1680668398",
     "symbol": "GEURO",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0x6f373cd69c329b1da2e00b861ad950e59454aa18": {
-    "assetId": "eip155:56/bep20:0x6f373cd69c329b1da2e00b861ad950e59454aa18",
-    "chainId": "eip155:56",
-    "name": "Doge Yellow Coin",
-    "precision": 9,
-    "color": "#F4D806",
-    "icon": "https://assets.coingecko.com/coins/images/19966/thumb/dogeyellow.png?1636343629",
-    "symbol": "DOGEY",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -93084,18 +93120,6 @@
     "color": "#6C40A0",
     "icon": "https://assets.coingecko.com/coins/images/29534/thumb/logo_200x200-01.png?1679478703",
     "symbol": "SWS",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0x717926326fab42c12e7d6102e2cd6c43683aa1ae": {
-    "assetId": "eip155:56/bep20:0x717926326fab42c12e7d6102e2cd6c43683aa1ae",
-    "chainId": "eip155:56",
-    "name": "ADO Network",
-    "precision": 18,
-    "color": "#92884E",
-    "icon": "https://assets.coingecko.com/coins/images/27346/thumb/ado-200x200.png?1663654327",
-    "symbol": "ADO",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -96484,18 +96508,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0x82afb954fdeebd2370d575ac59ae4f119654be14": {
-    "assetId": "eip155:56/bep20:0x82afb954fdeebd2370d575ac59ae4f119654be14",
-    "chainId": "eip155:56",
-    "name": "MetaSportsToken",
-    "precision": 18,
-    "color": "#8483FA",
-    "icon": "https://assets.coingecko.com/coins/images/27877/thumb/200*200.png?1666228640",
-    "symbol": "MST",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0x82bec5483dbab4305f32b191d76dc6cb020ae76d": {
     "assetId": "eip155:56/bep20:0x82bec5483dbab4305f32b191d76dc6cb020ae76d",
     "chainId": "eip155:56",
@@ -99484,6 +99496,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0x9418fe4f3ef8dab095b806f21c479ce364fde285": {
+    "assetId": "eip155:56/bep20:0x9418fe4f3ef8dab095b806f21c479ce364fde285",
+    "chainId": "eip155:56",
+    "name": "Pepe the Frog",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29893/thumb/ee6a6fe1-7f3b-4613-9466-52bba0d94dad.png?1681981902",
+    "symbol": "PEPEBNB",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0x9428f4cd18896eda03633429c3f52e5244504d14": {
     "assetId": "eip155:56/bep20:0x9428f4cd18896eda03633429c3f52e5244504d14",
     "chainId": "eip155:56",
@@ -100032,18 +100056,6 @@
     "color": "#142329",
     "icon": "https://assets.coingecko.com/coins/images/15978/thumb/iotex-logo.png?1622527411",
     "symbol": "IOTX",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0x967da0d87a60e5fe7331156480c3f62ce4016b28": {
-    "assetId": "eip155:56/bep20:0x967da0d87a60e5fe7331156480c3f62ce4016b28",
-    "chainId": "eip155:56",
-    "name": "Baby Cheems Inu",
-    "precision": 9,
-    "color": "#D0A758",
-    "icon": "https://assets.coingecko.com/coins/images/21693/thumb/BCI.png?1639721369",
-    "symbol": "BCI",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -102352,18 +102364,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0xa30d02c5cdb6a76e47ea0d65f369fd39618541fe": {
-    "assetId": "eip155:56/bep20:0xa30d02c5cdb6a76e47ea0d65f369fd39618541fe",
-    "chainId": "eip155:56",
-    "name": "DogeGaySon",
-    "precision": 18,
-    "color": "#DFA474",
-    "icon": "https://assets.coingecko.com/coins/images/20631/thumb/14766.png?1637332567",
-    "symbol": "GOGE",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0xa325ad6d9c92b55a3fc5ad7e412b1518f96441c0": {
     "assetId": "eip155:56/bep20:0xa325ad6d9c92b55a3fc5ad7e412b1518f96441c0",
     "chainId": "eip155:56",
@@ -103600,6 +103600,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0xaa988635cdb9ca6dedb1d97ddc8e7de4285fe5f6": {
+    "assetId": "eip155:56/bep20:0xaa988635cdb9ca6dedb1d97ddc8e7de4285fe5f6",
+    "chainId": "eip155:56",
+    "name": "BlockChainGames",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29895/thumb/photo_2023-04-17_13.35.14.jpeg?1681982284",
+    "symbol": "BCG",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0xaa9e582e5751d703f85912903bacaddfed26484c": {
     "assetId": "eip155:56/bep20:0xaa9e582e5751d703f85912903bacaddfed26484c",
     "chainId": "eip155:56",
@@ -104764,18 +104776,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0xb04abb901a47a03a44533b80fa02434440fc4fc3": {
-    "assetId": "eip155:56/bep20:0xb04abb901a47a03a44533b80fa02434440fc4fc3",
-    "chainId": "eip155:56",
-    "name": "FlokiCoke",
-    "precision": 9,
-    "color": "#562E25",
-    "icon": "https://assets.coingecko.com/coins/images/21924/thumb/FlokiCoke_LOGO_Square_200.png?1640269171",
-    "symbol": "FLOKICOKE",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0xb04b8e2a10ce3147982242a8122cf3b61e2dfe7b": {
     "assetId": "eip155:56/bep20:0xb04b8e2a10ce3147982242a8122cf3b61e2dfe7b",
     "chainId": "eip155:56",
@@ -105892,6 +105892,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0xb695806cc5a3cd8623b92bbd221e3bec6e8e3bed": {
+    "assetId": "eip155:56/bep20:0xb695806cc5a3cd8623b92bbd221e3bec6e8e3bed",
+    "chainId": "eip155:56",
+    "name": "Neutrinos",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29886/thumb/QLDnycl.png?1681980796",
+    "symbol": "NEUTR",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0xb6adb74efb5801160ff749b1985fd3bd5000e938": {
     "assetId": "eip155:56/bep20:0xb6adb74efb5801160ff749b1985fd3bd5000e938",
     "chainId": "eip155:56",
@@ -106716,18 +106728,6 @@
     "color": "#F0E5D3",
     "icon": "https://assets.coingecko.com/coins/images/23906/thumb/15236.png?1645681595",
     "symbol": "CHEERS",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0xbbc915692c2f94af359dcf2bd1890d93e4e1639e": {
-    "assetId": "eip155:56/bep20:0xbbc915692c2f94af359dcf2bd1890d93e4e1639e",
-    "chainId": "eip155:56",
-    "name": "Fifa Inu",
-    "precision": 4,
-    "color": "#69322C",
-    "icon": "https://assets.coingecko.com/coins/images/27882/thumb/LOGO.png?1666234706",
-    "symbol": "FINU",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -107772,6 +107772,18 @@
     "color": "#F3F2EC",
     "icon": "https://assets.coingecko.com/coins/images/25291/thumb/WorYFccvCfc0SQzHHCSJyVHyE7StfNOVU9NajqXcKv3G7hvinJGlISSFBgjuamai1N6aZTUCuDQD8Lm2Nod2loHKAedAtagu-DNv_r7PlxyiAr8pP6TqPHRwmLMkYeVIMAXjUIZtDwS8B1WKLdM1qYfbZb6_9aMD9WMEh2g58Oa2tac0Y1HPSy_Q1ZGIFXSMntGbeRs2-fqMPLjeFztRR0_%281%29.jpg?1651132162",
     "symbol": "AMG",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0xc06e83828aaf80a2b4883f1e260b1896bfc5bca3": {
+    "assetId": "eip155:56/bep20:0xc06e83828aaf80a2b4883f1e260b1896bfc5bca3",
+    "chainId": "eip155:56",
+    "name": "Hudex",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29887/thumb/logo200x200.png?1681980966",
+    "symbol": "HU",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -109120,18 +109132,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0xc8fc7a009f7c017e098a9eff33513d7d43c226a1": {
-    "assetId": "eip155:56/bep20:0xc8fc7a009f7c017e098a9eff33513d7d43c226a1",
-    "chainId": "eip155:56",
-    "name": "MetaFishing  OLD ",
-    "precision": 18,
-    "color": "#D9A01F",
-    "icon": "https://assets.coingecko.com/coins/images/27904/thumb/DGC_200x200.png?1666430740",
-    "symbol": "DGC",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0xc91324601b20ea0e238b63c9fafca18d32600722": {
     "assetId": "eip155:56/bep20:0xc91324601b20ea0e238b63c9fafca18d32600722",
     "chainId": "eip155:56",
@@ -109212,18 +109212,6 @@
     "color": "#5D202D",
     "icon": "https://assets.coingecko.com/coins/images/27059/thumb/sce.png?1661519200",
     "symbol": "SCE",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0xc973d8615536a271f736b4d66fbe0efe81b2fdc6": {
-    "assetId": "eip155:56/bep20:0xc973d8615536a271f736b4d66fbe0efe81b2fdc6",
-    "chainId": "eip155:56",
-    "name": "TopG Coin",
-    "precision": 18,
-    "color": "#B79474",
-    "icon": "https://assets.coingecko.com/coins/images/26748/thumb/tate_logo.png?1660015412",
-    "symbol": "TOPG",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -112816,18 +112804,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0xdf727040d3997b5d95dee8c661fa96e3c13ee0c9": {
-    "assetId": "eip155:56/bep20:0xdf727040d3997b5d95dee8c661fa96e3c13ee0c9",
-    "chainId": "eip155:56",
-    "name": "Infomatix",
-    "precision": 18,
-    "color": "#CADFFC",
-    "icon": "https://assets.coingecko.com/coins/images/19800/thumb/Logo_transparent_256.png?1635909082",
-    "symbol": "INFO",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0xdf7434d15656809f56dd17371b2339baacd9b494": {
     "assetId": "eip155:56/bep20:0xdf7434d15656809f56dd17371b2339baacd9b494",
     "chainId": "eip155:56",
@@ -114172,18 +114148,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0xe6f3a6fdbd677e0f4915df16ce35daad1acd06d0": {
-    "assetId": "eip155:56/bep20:0xe6f3a6fdbd677e0f4915df16ce35daad1acd06d0",
-    "chainId": "eip155:56",
-    "name": "Magic of Universe",
-    "precision": 18,
-    "color": "#DBD2BA",
-    "icon": "https://assets.coingecko.com/coins/images/23736/thumb/jqfIMtiG_400x400.jpg?1645175075",
-    "symbol": "MGC",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0xe6ffa2e574a8bbeb5243d2109b6b11d4a459f88b": {
     "assetId": "eip155:56/bep20:0xe6ffa2e574a8bbeb5243d2109b6b11d4a459f88b",
     "chainId": "eip155:56",
@@ -114904,18 +114868,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0xeb5bb9d14d27f75c787cf7475e7ed00d21dc7279": {
-    "assetId": "eip155:56/bep20:0xeb5bb9d14d27f75c787cf7475e7ed00d21dc7279",
-    "chainId": "eip155:56",
-    "name": "MetFi  OLD ",
-    "precision": 18,
-    "color": "#64DFFC",
-    "icon": "https://assets.coingecko.com/coins/images/25760/thumb/favicon-32x32.png?1653547098",
-    "symbol": "MFI",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0xeb7b6491b21565f8fce9834526f43f7898ac3ac1": {
     "assetId": "eip155:56/bep20:0xeb7b6491b21565f8fce9834526f43f7898ac3ac1",
     "chainId": "eip155:56",
@@ -115584,18 +115536,6 @@
     "color": "#7D39FC",
     "icon": "https://assets.coingecko.com/coins/images/29562/thumb/Untitled_design_%282%29.png?1679735867",
     "symbol": "ALMR",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0xee923e118d1306b7e8358573c39499be0859cfcf": {
-    "assetId": "eip155:56/bep20:0xee923e118d1306b7e8358573c39499be0859cfcf",
-    "chainId": "eip155:56",
-    "name": "Project Babel",
-    "precision": 18,
-    "color": "#271412",
-    "icon": "https://assets.coingecko.com/coins/images/27875/thumb/y5dG2Zs4_400x400.jpeg?1666176273",
-    "symbol": "PBT",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
