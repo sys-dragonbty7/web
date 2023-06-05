@@ -42986,7 +42986,7 @@
   "eip155:1/erc20:0xc770eefad204b5180df6a14ee197d99d808ee52d": {
     "assetId": "eip155:1/erc20:0xc770eefad204b5180df6a14ee197d99d808ee52d",
     "chainId": "eip155:1",
-    "name": "Fox on Ethereum",
+    "name": "FOX on Ethereum",
     "precision": 18,
     "color": "#3761F9",
     "icon": "https://assets.coincap.io/assets/icons/256/fox.png",
@@ -54509,7 +54509,7 @@
   "eip155:100/erc20:0x21a42669643f45bc0e086b8fc2ed70c23d67509d": {
     "assetId": "eip155:100/erc20:0x21a42669643f45bc0e086b8fc2ed70c23d67509d",
     "chainId": "eip155:100",
-    "name": "Fox on Gnosis",
+    "name": "FOX on Gnosis",
     "precision": 18,
     "color": "#3761F9",
     "icon": "https://assets.coincap.io/assets/icons/256/fox.png",
@@ -59863,7 +59863,7 @@
   "eip155:137/erc20:0x65a05db8322701724c197af82c9cae41195b0aa8": {
     "assetId": "eip155:137/erc20:0x65a05db8322701724c197af82c9cae41195b0aa8",
     "chainId": "eip155:137",
-    "name": "Fox on Polygon",
+    "name": "FOX on Polygon",
     "precision": 18,
     "color": "#3761F9",
     "icon": "https://assets.coincap.io/assets/icons/256/fox.png",
