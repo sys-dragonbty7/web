@@ -16940,13 +16940,13 @@
     "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x3fe7940616e5bc47b0775a0dccf6237893353bb4": {
-    "assetId": "eip155:1/erc20:0x3fe7940616e5bc47b0775a0dccf6237893353bb4",
-    "chainId": "eip155:1",
-    "name": "IdleDAI  Best Yield ",
-    "precision": 18,
     "color": "#F9B02B",
-    "icon": "https://assets.coingecko.com/coins/images/11901/thumb/idledai_32.png?1595990312",
-    "symbol": "IDLEDAIYIELD",
+    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard/master/public/images/tokens/DAI.svg",
+    "name": "DAI Senior Best Yield",
+    "precision": 18,
+    "symbol": "idleDAIYield",
+    "chainId": "eip155:1",
+    "assetId": "eip155:1/erc20:0x3fe7940616e5bc47b0775a0dccf6237893353bb4",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -20420,13 +20420,13 @@
     "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x5274891bec421b39d23760c04a6755ecb444797c": {
-    "assetId": "eip155:1/erc20:0x5274891bec421b39d23760c04a6755ecb444797c",
-    "chainId": "eip155:1",
-    "name": "IdleUSDC  Yield ",
-    "precision": 18,
     "color": "#DCDBDC",
-    "icon": "https://assets.coingecko.com/coins/images/11932/thumb/idleusdcv3_32.png?1596263673",
-    "symbol": "IDLEUSDCYIELD",
+    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard/master/public/images/tokens/USDC.svg",
+    "name": "USDC Senior Best Yield",
+    "precision": 18,
+    "symbol": "idleUSDCYield",
+    "chainId": "eip155:1",
+    "assetId": "eip155:1/erc20:0x5274891bec421b39d23760c04a6755ecb444797c",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -23314,7 +23314,7 @@
   "eip155:1/erc20:0x62a0369c6bb00054e589d12aad7ad81ed789514b": {
     "color": "#FFFFFF",
     "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard/master/public/images/tokens/WETH.svg",
-    "name": "WETHJunior",
+    "name": "WETH Junior Best Yield",
     "precision": 18,
     "symbol": "idleWETHJunior",
     "chainId": "eip155:1",
@@ -42730,7 +42730,7 @@
   "eip155:1/erc20:0xc8e6ca6e96a326dc448307a5fde90a0b21fd7f80": {
     "color": "#FFFFFF",
     "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard/master/public/images/tokens/WETH.svg",
-    "name": "WETH on Ethereum",
+    "name": "WETH Senior Best Yield",
     "precision": 18,
     "symbol": "idleWETHYield",
     "chainId": "eip155:1",
@@ -46018,7 +46018,7 @@
   "eip155:1/erc20:0xdc7777c771a6e4b3a82830781bdde4dbc78f320e": {
     "color": "#FFFFFF",
     "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard/master/public/images/tokens/USDC.svg",
-    "name": "USDCJunior",
+    "name": "USDC Junior Best Yield",
     "precision": 18,
     "symbol": "idleUSDCJunior",
     "chainId": "eip155:1",
@@ -48922,7 +48922,7 @@
   "eip155:1/erc20:0xec9482040e6483b7459cc0db05d51dfa3d3068e1": {
     "color": "#FFFFFF",
     "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard/master/public/images/tokens/DAI.svg",
-    "name": "DAIJunior",
+    "name": "DAI Junior Best Yield",
     "precision": 18,
     "symbol": "idleDAIJunior",
     "chainId": "eip155:1",
@@ -50156,13 +50156,13 @@
     "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0xf34842d05a1c888ca02769a633df37177415c2f8": {
-    "assetId": "eip155:1/erc20:0xf34842d05a1c888ca02769a633df37177415c2f8",
-    "chainId": "eip155:1",
-    "name": "IdleUSDT  Yield ",
-    "precision": 18,
     "color": "#EAECE6",
-    "icon": "https://assets.coingecko.com/coins/images/11933/thumb/idleusdtv3maxyield_32.png?1596263688",
-    "symbol": "IDLEUSDTYIELD",
+    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard/master/public/images/tokens/USDT.svg",
+    "name": "USDT Senior Best Yield",
+    "precision": 18,
+    "symbol": "idleUSDTYield",
+    "chainId": "eip155:1",
+    "assetId": "eip155:1/erc20:0xf34842d05a1c888ca02769a633df37177415c2f8",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -51514,7 +51514,7 @@
   "eip155:1/erc20:0xfa3afc9a194babd56e743fa3b7aa2ccbed3eaaad": {
     "color": "#FFFFFF",
     "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard/master/public/images/tokens/USDT.svg",
-    "name": "USDTJunior",
+    "name": "USDT Junior Best Yield",
     "precision": 18,
     "symbol": "idleUSDTJunior",
     "chainId": "eip155:1",
