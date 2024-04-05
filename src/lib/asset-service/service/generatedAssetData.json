@@ -595,6 +595,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x00000000e88649dd6aab90088ca25d772d4607d0": {
+    "assetId": "eip155:1/erc20:0x00000000e88649dd6aab90088ca25d772d4607d0",
+    "chainId": "eip155:1",
+    "name": "Underworld",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36704/thumb/UDW-HR-Ticker.jpg?1712125179",
+    "symbol": "UDW",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x0000000de40dfa9b17854cbc7869d80f9f98d823": {
     "assetId": "eip155:1/erc20:0x0000000de40dfa9b17854cbc7869d80f9f98d823",
     "chainId": "eip155:1",
@@ -847,18 +859,6 @@
     "color": "#32D13C",
     "icon": "https://assets.coingecko.com/coins/images/33431/thumb/Z_hlFCgV_400x400.jpg?1701818031",
     "symbol": "MAIL",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x00b51fc6384a120eac68bea38b889ea92524ab93": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDC.svg",
-    "name": "Clearpool USDC Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_idle_cpWINC-USDC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x00b51fc6384a120eac68bea38b889ea92524ab93",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -1390,14 +1390,15 @@
   "eip155:1/erc20:0x02e7f808990638e9e67e1f00313037ede2362361": {
     "assetId": "eip155:1/erc20:0x02e7f808990638e9e67e1f00313037ede2362361",
     "chainId": "eip155:1",
-    "name": "KiboShib",
+    "name": "KiboShib on Ethereum",
     "precision": 18,
     "color": "#C69150",
     "icon": "https://assets.coingecko.com/coins/images/29335/thumb/foto_no_exif_%2811%29%282%29_%281%29.png?1696528285",
     "symbol": "KIBSHI",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x02e7f808990638e9e67e1f00313037ede2362361"
   },
   "eip155:1/erc20:0x02f92800f57bcd74066f5709f1daa1a4302df875": {
     "assetId": "eip155:1/erc20:0x02f92800f57bcd74066f5709f1daa1a4302df875",
@@ -2560,18 +2561,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x077212c69a66261cf7bd1fd3b5c5db7cffa948ee": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/MATIC.svg",
-    "name": "PoLido MATIC Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_stMATIC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x077212c69a66261cf7bd1fd3b5c5db7cffa948ee",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x0789dbae94fb18e5789b8e4489bcb7a1adb58622": {
     "assetId": "eip155:1/erc20:0x0789dbae94fb18e5789b8e4489bcb7a1adb58622",
     "chainId": "eip155:1",
@@ -3281,18 +3270,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x0a6f2449c09769950cfb76f905ad11c341541f70": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDT.svg",
-    "name": "Clearpool USDT Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_idle_cpFAS-USDT",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x0a6f2449c09769950cfb76f905ad11c341541f70",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x0a77ef9bf662d62fbf9ba4cf861eaa83f9cc4fec": {
     "assetId": "eip155:1/erc20:0x0a77ef9bf662d62fbf9ba4cf861eaa83f9cc4fec",
     "chainId": "eip155:1",
@@ -3415,6 +3392,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x0ab87046fbb341d058f17cbc4c1133f25a20a52f"
+  },
+  "eip155:1/erc20:0x0ab902bd4de7521a565f3058fb43d6d01d0d2670": {
+    "assetId": "eip155:1/erc20:0x0ab902bd4de7521a565f3058fb43d6d01d0d2670",
+    "chainId": "eip155:1",
+    "name": "CogniTechAI",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36672/thumb/dp.png?1712061998",
+    "symbol": "CTI",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x0abdace70d3790235af448c88547603b945604ea": {
     "assetId": "eip155:1/erc20:0x0abdace70d3790235af448c88547603b945604ea",
@@ -4822,18 +4811,6 @@
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:42161/erc20:0x10010078a54396f62c96df8532dc2b4847d47ed3"
   },
-  "eip155:1/erc20:0x10036c2e5c441cdef24a30134b6df5ebf116205e": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/WETH.svg",
-    "name": "Metamorpho WETH Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_bbETH",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x10036c2e5c441cdef24a30134b6df5ebf116205e",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x101cc05f4a51c0319f570d5e146a8c625198e636": {
     "assetId": "eip155:1/erc20:0x101cc05f4a51c0319f570d5e146a8c625198e636",
     "chainId": "eip155:1",
@@ -5008,14 +4985,15 @@
   "eip155:1/erc20:0x108a850856db3f85d0269a2693d896b394c80325": {
     "assetId": "eip155:1/erc20:0x108a850856db3f85d0269a2693d896b394c80325",
     "chainId": "eip155:1",
-    "name": "THORWallet DEX",
+    "name": "THORWallet DEX on Ethereum",
     "precision": 18,
     "color": "#040707",
     "icon": "https://assets.coingecko.com/coins/images/21843/thumb/tgt_logo.png?1696521198",
     "symbol": "TGT",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x108a850856db3f85d0269a2693d896b394c80325"
   },
   "eip155:1/erc20:0x109548dc14c0b8d7908a168202a4ab08bb449613": {
     "assetId": "eip155:1/erc20:0x109548dc14c0b8d7908a168202a4ab08bb449613",
@@ -5358,18 +5336,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x12b6893ce26ea6341919fe289212ef77e51688c8": {
-    "assetId": "eip155:1/erc20:0x12b6893ce26ea6341919fe289212ef77e51688c8",
-    "chainId": "eip155:1",
-    "name": "Tamadoge",
-    "precision": 18,
-    "color": "#FAF9E7",
-    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x12b6893cE26Ea6341919FE289212ef77e51688c8/logo.png",
-    "symbol": "TAMA",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x12bb890508c125661e03b09ec06e404bc9289040": {
     "assetId": "eip155:1/erc20:0x12bb890508c125661e03b09ec06e404bc9289040",
     "chainId": "eip155:1",
@@ -5617,7 +5583,7 @@
     "chainId": "eip155:1",
     "name": "Cloak",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#1E4C67",
     "icon": "https://assets.coingecko.com/coins/images/36657/thumb/Dextools_Icon.png?1712042390",
     "symbol": "CLOAK",
     "explorer": "https://etherscan.io",
@@ -5660,6 +5626,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x142a774e8b52550e88e196cedd7a5835acb646d0"
+  },
+  "eip155:1/erc20:0x142f4330ab3eda738cb373791c2e99cc325bed20": {
+    "assetId": "eip155:1/erc20:0x142f4330ab3eda738cb373791c2e99cc325bed20",
+    "chainId": "eip155:1",
+    "name": "Secured On Blockchain",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36725/thumb/sob.jpeg?1712143555",
+    "symbol": "SOB",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x144805be43c48ef85435c94e0da4cb4efb1ab4f3": {
     "assetId": "eip155:1/erc20:0x144805be43c48ef85435c94e0da4cb4efb1ab4f3",
@@ -7434,7 +7412,7 @@
     "chainId": "eip155:1",
     "name": "Cloudnet Ai",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#0B283C",
     "icon": "https://assets.coingecko.com/coins/images/36574/thumb/cloud.jpeg?1711943190",
     "symbol": "CNAI",
     "explorer": "https://etherscan.io",
@@ -7603,7 +7581,7 @@
     "chainId": "eip155:1",
     "name": "ENO on Ethereum",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#247A92",
     "icon": "https://assets.coingecko.com/coins/images/26501/thumb/Logo_%281%29.png?1709565574",
     "symbol": "ENO",
     "explorer": "https://etherscan.io",
@@ -7934,7 +7912,7 @@
     "chainId": "eip155:1",
     "name": "Neural Tensor Dynamics",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#040404",
     "icon": "https://assets.coingecko.com/coins/images/36532/thumb/Neural_Tensor_Dynamics.png?1711705100",
     "symbol": "NTD",
     "explorer": "https://etherscan.io",
@@ -8226,7 +8204,7 @@
     "chainId": "eip155:1",
     "name": "Cat Intelligence Agency",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#35323C",
     "icon": "https://assets.coingecko.com/coins/images/34728/thumb/cia.jpeg?1706632795",
     "symbol": "CIA",
     "explorer": "https://etherscan.io",
@@ -8350,7 +8328,7 @@
     "chainId": "eip155:1",
     "name": "Everscale",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#DCD4FC",
     "icon": "https://assets.coingecko.com/coins/images/12783/thumb/everscale_badge_main_round_1x.png?1696512578",
     "symbol": "EVER",
     "explorer": "https://etherscan.io",
@@ -8538,18 +8516,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x20a8cec5fffea65be7122bcab2ffe32ed4ebf03a"
-  },
-  "eip155:1/erc20:0x20aa3cd83044d2903181f7ef5c2b498a017d1c4a": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/WETH.svg",
-    "name": "Metamorpho WETH Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_Re7WETH",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x20aa3cd83044d2903181f7ef5c2b498a017d1c4a",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x20b3b07e9c0e37815e2892ab09496559f57c3603": {
     "assetId": "eip155:1/erc20:0x20b3b07e9c0e37815e2892ab09496559f57c3603",
@@ -9253,7 +9219,7 @@
     "chainId": "eip155:1",
     "name": "R4RE",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#FC3D3D",
     "icon": "https://assets.coingecko.com/coins/images/36559/thumb/R4RE.png?1711902279",
     "symbol": "R4RE",
     "explorer": "https://etherscan.io",
@@ -9696,6 +9662,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x253a5b4f0a210b8d33b702a938b1d56d06b5449e": {
+    "assetId": "eip155:1/erc20:0x253a5b4f0a210b8d33b702a938b1d56d06b5449e",
+    "chainId": "eip155:1",
+    "name": "Omni Foundation",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36675/thumb/Layer_1_%281%29_%282%29.png?1712062599",
+    "symbol": "OMN",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x2559813bbb508c4c79e9ccce4703bcb1f149edd7": {
     "assetId": "eip155:1/erc20:0x2559813bbb508c4c79e9ccce4703bcb1f149edd7",
     "chainId": "eip155:1",
@@ -10020,18 +9998,6 @@
     "color": "#32B6B7",
     "icon": "https://assets.coingecko.com/coins/images/31058/thumb/200x200.png?1696529892",
     "symbol": "TAI",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x2688fc68c4eac90d9e5e1b94776cf14eade8d877": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/STETH.svg",
-    "name": "Lido STETH Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_wstETH",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x2688fc68c4eac90d9e5e1b94776cf14eade8d877",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -10464,18 +10430,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x28d8a22c6689ac1e2ddc43ca6f85c520457351c1": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/WSTETH.svg",
-    "name": "Amphor WSTETH Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_ampr-LP-ETH",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x28d8a22c6689ac1e2ddc43ca6f85c520457351c1",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x28dee01d53fed0edf5f6e310bf8ef9311513ae40": {
     "assetId": "eip155:1/erc20:0x28dee01d53fed0edf5f6e310bf8ef9311513ae40",
     "chainId": "eip155:1",
@@ -10508,6 +10462,18 @@
     "color": "#942CE9",
     "icon": "https://assets.coingecko.com/coins/images/23716/thumb/uUMU6_Cr_400x400.jpg?1696522916",
     "symbol": "ARV",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x2903bd7db50f300b0884f7a15904baffc77f3ec7": {
+    "assetId": "eip155:1/erc20:0x2903bd7db50f300b0884f7a15904baffc77f3ec7",
+    "chainId": "eip155:1",
+    "name": "Arcade",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36682/thumb/Arcade_200_x_200.png?1712067926",
+    "symbol": "ARC",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -10556,6 +10522,18 @@
     "color": "#3ACE9A",
     "icon": "https://assets.coingecko.com/coins/images/20901/thumb/e51c6UaU_400x400.png?1696520292",
     "symbol": "MONO",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x292fcdd1b104de5a00250febba9bc6a5092a0076": {
+    "assetId": "eip155:1/erc20:0x292fcdd1b104de5a00250febba9bc6a5092a0076",
+    "chainId": "eip155:1",
+    "name": "HashAI",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36743/thumb/HashAI.png?1712212747",
+    "symbol": "HASHAI",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -10985,18 +10963,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x2b0e31b8ee653d2077db86dea3acf3f34ae9d5d2": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDC.svg",
-    "name": "Metamorpho USDC Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_steakUSDC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x2b0e31b8ee653d2077db86dea3acf3f34ae9d5d2",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x2b1d36f5b61addaf7da7ebbd11b35fd8cfb0de31": {
     "assetId": "eip155:1/erc20:0x2b1d36f5b61addaf7da7ebbd11b35fd8cfb0de31",
     "chainId": "eip155:1",
@@ -11078,18 +11044,6 @@
     "color": "#1C1C1C",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x2B89bF8ba858cd2FCee1faDa378D5cd6936968Be/logo.png",
     "symbol": "WSCRT",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x2b8ddaf520f38c23bb638766666c6f6952b2d064": {
-    "assetId": "eip155:1/erc20:0x2b8ddaf520f38c23bb638766666c6f6952b2d064",
-    "chainId": "eip155:1",
-    "name": "FriendX",
-    "precision": 18,
-    "color": "#A5E9F3",
-    "icon": "https://assets.coingecko.com/coins/images/32055/thumb/IMG_20230929_081942_771.jpg?1696530852",
-    "symbol": "FRIENDX",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -11977,7 +11931,7 @@
     "name": "Mumu",
     "precision": 18,
     "color": "#C15C11",
-    "icon": "https://assets.coingecko.com/coins/images/29921/thumb/Mumucoin-200x200.png?1696528850",
+    "icon": "https://assets.coingecko.com/coins/images/29921/thumb/mumuGreen.jpg?1712079227",
     "symbol": "MUMU",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -12040,6 +11994,18 @@
     "color": "#AFD5F2",
     "icon": "https://assets.coingecko.com/coins/images/24514/thumb/ATH-logo-round.png?1696523693",
     "symbol": "ATH",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x2fb652314c3d850e9049057bbe9813f1eee882d3": {
+    "assetId": "eip155:1/erc20:0x2fb652314c3d850e9049057bbe9813f1eee882d3",
+    "chainId": "eip155:1",
+    "name": "RocketX Exchange on Ethereum",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/14728/thumb/avatar-correct-size-official.png?1696514397",
+    "symbol": "RVF",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -12875,7 +12841,7 @@
     "chainId": "eip155:1",
     "name": "Hitmakr",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#89D9E4",
     "icon": "https://assets.coingecko.com/coins/images/36660/thumb/HITMAKR_logo.png?1712042884",
     "symbol": "HMKR",
     "explorer": "https://etherscan.io",
@@ -12940,18 +12906,6 @@
     "color": "#D4F9ED",
     "icon": "https://assets.coingecko.com/coins/images/12629/thumb/rubic.png?1696512437",
     "symbol": "RBC",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x3331b21abb39190a0426ca54d68f9e3e953eec8e": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/WETH.svg",
-    "name": "Metamorpho WETH Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_bbETH",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x3331b21abb39190a0426ca54d68f9e3e953eec8e",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -14140,18 +14094,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x376b2dcf9ebd3067bb89eb6d1020fbe604092212": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDC.svg",
-    "name": "MorphoAave USDC Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_maUSDC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x376b2dcf9ebd3067bb89eb6d1020fbe604092212",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x377de38159bf87111c1523055b4a8c3a1a971722": {
     "assetId": "eip155:1/erc20:0x377de38159bf87111c1523055b4a8c3a1a971722",
     "chainId": "eip155:1",
@@ -14558,7 +14500,7 @@
     "chainId": "eip155:1",
     "name": "Truflation",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#3C72DC",
     "icon": "https://assets.coingecko.com/coins/images/36642/thumb/TRUF_Token_Logo_Blue.png?1712034385",
     "symbol": "TRUF",
     "explorer": "https://etherscan.io",
@@ -14585,18 +14527,6 @@
     "color": "#2190DE",
     "icon": "https://assets.coingecko.com/coins/images/32716/thumb/0x38cf6cea814aefd01027a0bbf8a78b7aa95a698e.jpg?1699000988",
     "symbol": "BYPASS",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x38d36353d07cfb92650822d9c31fb4ada1c73d6e": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/DAI.svg",
-    "name": "Clearpool DAI Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_idle_cpPOR-USDC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x38d36353d07cfb92650822d9c31fb4ada1c73d6e",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -15008,18 +14938,6 @@
     "color": "#0B5CE6",
     "icon": "https://assets.coingecko.com/coins/images/20154/thumb/IMG-20220728-WA0004.jpg?1696519568",
     "symbol": "FTG",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x3a52fa30c33caf05faee0f9c5dfe5fd5fe8b3978": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/STETH.svg",
-    "name": "Lido STETH Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_wstETH",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x3a52fa30c33caf05faee0f9c5dfe5fd5fe8b3978",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -15856,7 +15774,7 @@
     "chainId": "eip155:1",
     "name": "IPVERSE",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#D8E4EB",
     "icon": "https://assets.coingecko.com/coins/images/25778/thumb/hhQtNx1X_400x400.jpeg?1696524865",
     "symbol": "IPV",
     "explorer": "https://etherscan.io",
@@ -15976,23 +15894,11 @@
   "eip155:1/erc20:0x3ea8ea4237344c9931214796d9417af1a1180770": {
     "assetId": "eip155:1/erc20:0x3ea8ea4237344c9931214796d9417af1a1180770",
     "chainId": "eip155:1",
-    "name": "SEDA Protocol",
+    "name": "Flux Protocol on Ethereum",
     "precision": 18,
     "color": "#E4E6F4",
-    "icon": "https://assets.coingecko.com/coins/images/21137/thumb/flx.png?1696520515",
+    "icon": "https://assets.coingecko.com/coins/images/21137/thumb/Flux_Logo.jpg?1712087060",
     "symbol": "FLX",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x3eb6318b8d9f362a0e1d99f6032edb1c4c602500": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDT.svg",
-    "name": "Clearpool USDT Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_idle_cpFAS-USDT",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x3eb6318b8d9f362a0e1d99f6032edb1c4c602500",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -16328,13 +16234,13 @@
     "relatedAssetKey": "eip155:1/erc20:0x3fe6a295459fae07df8a0cecc36f37160fe86aa9"
   },
   "eip155:1/erc20:0x3fe7940616e5bc47b0775a0dccf6237893353bb4": {
-    "color": "#F9B02B",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/DAI.svg",
-    "name": "DAI Senior Best Yield",
-    "precision": 18,
-    "symbol": "idleDAIYield",
-    "chainId": "eip155:1",
     "assetId": "eip155:1/erc20:0x3fe7940616e5bc47b0775a0dccf6237893353bb4",
+    "chainId": "eip155:1",
+    "name": "IdleDAI  Best Yield ",
+    "precision": 18,
+    "color": "#F9B02B",
+    "icon": "https://assets.coingecko.com/coins/images/11901/thumb/idledai_32.png?1696511767",
+    "symbol": "IDLEDAIYIELD",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -16368,7 +16274,7 @@
     "chainId": "eip155:1",
     "name": "Alice AI",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#394352",
     "icon": "https://assets.coingecko.com/coins/images/36605/thumb/Alice_AI.png?1711964052",
     "symbol": "ALICE",
     "explorer": "https://etherscan.io",
@@ -16990,7 +16896,7 @@
     "chainId": "eip155:1",
     "name": "BitSwap",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#125220",
     "icon": "https://assets.coingecko.com/coins/images/36633/thumb/BitSwapLogo_%282%29.png?1712022617",
     "symbol": "BITS",
     "explorer": "https://etherscan.io",
@@ -17489,18 +17395,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x43ed68703006add5f99ce36b5182392362369c1c": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/DAI.svg",
-    "name": "Clearpool DAI Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_idle_cpPOR-USDC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x43ed68703006add5f99ce36b5182392362369c1c",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x43fe2b0c5485c10e772a1843e32a7642ace5b88c": {
     "assetId": "eip155:1/erc20:0x43fe2b0c5485c10e772a1843e32a7642ace5b88c",
     "chainId": "eip155:1",
@@ -17599,6 +17493,18 @@
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:43114/erc20:0x444444444444c1a66f394025ac839a535246fcc8"
   },
+  "eip155:1/erc20:0x4447743d42680f7fbb56e87b3617463113ca649e": {
+    "assetId": "eip155:1/erc20:0x4447743d42680f7fbb56e87b3617463113ca649e",
+    "chainId": "eip155:1",
+    "name": "MeshWave",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36696/thumb/ava-1_%281%29.png?1712117270",
+    "symbol": "MWAVE",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x445bd590a01fe6709d4f13a8f579c1e4846921db": {
     "assetId": "eip155:1/erc20:0x445bd590a01fe6709d4f13a8f579c1e4846921db",
     "chainId": "eip155:1",
@@ -17666,7 +17572,7 @@
     "chainId": "eip155:1",
     "name": "BasedAI",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#0CA3A3",
     "icon": "https://assets.coingecko.com/coins/images/36607/thumb/1000004475.png?1711964332",
     "symbol": "BASEDAI",
     "explorer": "https://etherscan.io",
@@ -17840,18 +17746,6 @@
     "color": "#04A4FC",
     "icon": "https://assets.coingecko.com/coins/images/14229/thumb/71922199.png?1696513943",
     "symbol": "IDV",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x454bb3cb427b21e1c052a080e21a57753cd6969e": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/WETH.svg",
-    "name": "Metamorpho WETH Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_Re7WETH",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x454bb3cb427b21e1c052a080e21a57753cd6969e",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -18450,7 +18344,7 @@
     "chainId": "eip155:1",
     "name": " ",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#464646",
     "icon": "https://assets.coingecko.com/coins/images/36578/thumb/DP.png?1711944185",
     "symbol": "YAI",
     "explorer": "https://etherscan.io",
@@ -20598,7 +20492,7 @@
     "chainId": "eip155:1",
     "name": "CryptoGPT",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#C0AE7A",
     "icon": "https://assets.coingecko.com/coins/images/36590/thumb/1000036412.jpg?1711949110",
     "symbol": "CRGPT",
     "explorer": "https://etherscan.io",
@@ -20771,18 +20665,6 @@
     "color": "#C4C4C4",
     "icon": "https://assets.coingecko.com/coins/images/29000/thumb/gxe.png?1696527972",
     "symbol": "GXE",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x511686014f39f487e5cdd5c37b4b37606b795ae3": {
-    "assetId": "eip155:1/erc20:0x511686014f39f487e5cdd5c37b4b37606b795ae3",
-    "chainId": "eip155:1",
-    "name": "Loyalty Labs",
-    "precision": 18,
-    "color": "#E99328",
-    "icon": "https://assets.coingecko.com/coins/images/30605/thumb/loyalty_labs.jpg?1696529474",
-    "symbol": "LOYAL",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -21104,13 +20986,13 @@
     "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x5274891bec421b39d23760c04a6755ecb444797c": {
-    "color": "#DCDBDC",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDC.svg",
-    "name": "USDC Senior Best Yield",
-    "precision": 18,
-    "symbol": "idleUSDCYield",
-    "chainId": "eip155:1",
     "assetId": "eip155:1/erc20:0x5274891bec421b39d23760c04a6755ecb444797c",
+    "chainId": "eip155:1",
+    "name": "IdleUSDC  Yield ",
+    "precision": 18,
+    "color": "#DCDBDC",
+    "icon": "https://assets.coingecko.com/coins/images/11932/thumb/idleusdcv3_32.png?1696511793",
+    "symbol": "IDLEUSDCYIELD",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -21581,7 +21463,7 @@
   "eip155:1/erc20:0x54da724e13d64619a36e1ee6f4bf92d5a410da41": {
     "assetId": "eip155:1/erc20:0x54da724e13d64619a36e1ee6f4bf92d5a410da41",
     "chainId": "eip155:1",
-    "name": "Secured On Blockchain",
+    "name": "Secured On Blockchain  OLD ",
     "precision": 9,
     "color": "#8654A4",
     "icon": "https://assets.coingecko.com/coins/images/32511/thumb/IMG_20230914_104422_780_%281%29.png?1698399012",
@@ -21824,7 +21706,7 @@
     "chainId": "eip155:1",
     "name": "Aegis Ai",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#222222",
     "icon": "https://assets.coingecko.com/coins/images/33169/thumb/UXDa3TDq_400x400.jpg?1700909114",
     "symbol": "AEGIS",
     "explorer": "https://etherscan.io",
@@ -21897,7 +21779,7 @@
     "chainId": "eip155:1",
     "name": "Mineshield",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#4CBBAD",
     "icon": "https://assets.coingecko.com/coins/images/36625/thumb/MINESHIELD_200x200.png?1711982251",
     "symbol": "MNS",
     "explorer": "https://etherscan.io",
@@ -22314,8 +22196,8 @@
     "chainId": "eip155:1",
     "name": "Ethena",
     "precision": 18,
-    "color": "#FFFFFF",
-    "icon": "https://assets.coingecko.com/coins/images/36530/thumb/ethena.png?1711701436",
+    "color": "#232323",
+    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x57e114B691Db790C35207b2e685D4A43181e6061/logo.png",
     "symbol": "ENA",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -22761,18 +22643,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x59f7b6bb42cb9c47f16fb0fbb15f154f1046ec60": {
-    "assetId": "eip155:1/erc20:0x59f7b6bb42cb9c47f16fb0fbb15f154f1046ec60",
-    "chainId": "eip155:1",
-    "name": "ThunderBot",
-    "precision": 18,
-    "color": "#8D9030",
-    "icon": "https://assets.coingecko.com/coins/images/32045/thumb/0x59f7b6bb42cb9c47f16fb0fbb15f154f1046ec60.png?1696530842",
-    "symbol": "THUND",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x5a035e3f1551a15230d0cde3357fb1bf89369261": {
     "assetId": "eip155:1/erc20:0x5a035e3f1551a15230d0cde3357fb1bf89369261",
     "chainId": "eip155:1",
@@ -23113,18 +22983,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x5bbe36152d3cd3eb7183a82470b39b29eedf068b": {
-    "assetId": "eip155:1/erc20:0x5bbe36152d3cd3eb7183a82470b39b29eedf068b",
-    "chainId": "eip155:1",
-    "name": "Hord hETH",
-    "precision": 18,
-    "color": "#FFFFFF",
-    "icon": "https://assets.coingecko.com/coins/images/29624/thumb/hETH_TOKEN.png?1698343953",
-    "symbol": "HETH",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x5bdc32663ec75e85ff4abc2cae7ae8b606a2cfca": {
     "assetId": "eip155:1/erc20:0x5bdc32663ec75e85ff4abc2cae7ae8b606a2cfca",
     "chainId": "eip155:1",
@@ -23370,7 +23228,7 @@
   "eip155:1/erc20:0x5ca381bbfb58f0092df149bd3d243b08b9a8386e": {
     "assetId": "eip155:1/erc20:0x5ca381bbfb58f0092df149bd3d243b08b9a8386e",
     "chainId": "eip155:1",
-    "name": "MXC",
+    "name": "Moonchain",
     "precision": 18,
     "color": "#04EBD3",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x5Ca381bBfb58f0092df149bD3D243b08B9a8386e/logo.png",
@@ -24286,6 +24144,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x5fd82ad8a72252a7a449aded99efec7dd8efa690": {
+    "assetId": "eip155:1/erc20:0x5fd82ad8a72252a7a449aded99efec7dd8efa690",
+    "chainId": "eip155:1",
+    "name": "The GameHub",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36718/thumb/photo_2024-04-02_10.33.14.jpeg?1712128679",
+    "symbol": "GHUB",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x5fe72ed557d8a02fff49b3b826792c765d5ce162": {
     "assetId": "eip155:1/erc20:0x5fe72ed557d8a02fff49b3b826792c765d5ce162",
     "chainId": "eip155:1",
@@ -25066,18 +24936,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x62a0369c6bb00054e589d12aad7ad81ed789514b": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/WETH.svg",
-    "name": "WETH Junior Best Yield",
-    "precision": 18,
-    "symbol": "idleWETHJunior",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x62a0369c6bb00054e589d12aad7ad81ed789514b",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7": {
     "assetId": "eip155:1/erc20:0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7",
     "chainId": "eip155:1",
@@ -25313,18 +25171,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x63f88a2298a5c4aee3c216aa6d926b184a4b2437"
-  },
-  "eip155:1/erc20:0x6400b5522f8d448c0803e6245436dd1c81df09ce": {
-    "assetId": "eip155:1/erc20:0x6400b5522f8d448c0803e6245436dd1c81df09ce",
-    "chainId": "eip155:1",
-    "name": "Conscious Value Network",
-    "precision": 8,
-    "color": "#5C74EC",
-    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x6400B5522f8D448C0803e6245436DD1c81dF09ce/logo.png",
-    "symbol": "CVNT",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x641927e970222b10b2e8cdbc96b1b4f427316f16": {
     "assetId": "eip155:1/erc20:0x641927e970222b10b2e8cdbc96b1b4f427316f16",
@@ -25562,7 +25408,7 @@
     "chainId": "eip155:1",
     "name": "Asap Sniper Bot",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#EA7D1A",
     "icon": "https://assets.coingecko.com/coins/images/30707/thumb/LOGO_%281%29.jpeg?1696529578",
     "symbol": "ASAP",
     "explorer": "https://etherscan.io",
@@ -26111,6 +25957,18 @@
     "color": "#3D3D3D",
     "icon": "https://assets.coingecko.com/coins/images/35462/thumb/sVEC200.png?1709644177",
     "symbol": "SVEC",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x66e535e8d2ebf13f49f3d49e5c50395a97c137b1": {
+    "assetId": "eip155:1/erc20:0x66e535e8d2ebf13f49f3d49e5c50395a97c137b1",
+    "chainId": "eip155:1",
+    "name": "Molten on Ethereum",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36726/thumb/moltenmesh.png?1712147407",
+    "symbol": "MOLTEN",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -26920,18 +26778,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x69d87d0056256e3df7be9b4c8d6429b4b8207c5e": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/DAI.svg",
-    "name": "MorphoAave DAI Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_maDAI",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x69d87d0056256e3df7be9b4c8d6429b4b8207c5e",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x69d9905b2e5f6f5433212b7f3c954433f23c1572": {
     "assetId": "eip155:1/erc20:0x69d9905b2e5f6f5433212b7f3c954433f23c1572",
     "chainId": "eip155:1",
@@ -27190,7 +27036,7 @@
     "chainId": "eip155:1",
     "name": "RUNodE",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#050505",
     "icon": "https://assets.coingecko.com/coins/images/36500/thumb/200x200.png?1711872443",
     "symbol": "RUDES",
     "explorer": "https://etherscan.io",
@@ -27594,18 +27440,6 @@
     "color": "#ACB295",
     "icon": "https://assets.coingecko.com/coins/images/35139/thumb/mnrc.jpeg?1707449200",
     "symbol": "MNRCH",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x6c0c8708e2fd507b7057762739cb04cf01b98d7b": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/WETH.svg",
-    "name": "MorphoAave WETH Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_maWETH",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x6c0c8708e2fd507b7057762739cb04cf01b98d7b",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -28379,6 +28213,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x6eef75b8f067b5853a36da5561f52a8f22faa9af": {
+    "assetId": "eip155:1/erc20:0x6eef75b8f067b5853a36da5561f52a8f22faa9af",
+    "chainId": "eip155:1",
+    "name": "TaoStack",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36720/thumb/Logomark_Taostack.png?1712129260",
+    "symbol": "TST",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x6ef3d766dfe02dc4bf04aae9122eb9a0ded25615": {
     "assetId": "eip155:1/erc20:0x6ef3d766dfe02dc4bf04aae9122eb9a0ded25615",
     "chainId": "eip155:1",
@@ -28773,7 +28619,7 @@
     "chainId": "eip155:1",
     "name": "NeuralByte",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#C0C0C0",
     "icon": "https://assets.coingecko.com/coins/images/36528/thumb/photo_2024-03-27_10.53.01.jpeg?1711700775",
     "symbol": "NBT",
     "explorer": "https://etherscan.io",
@@ -29365,6 +29211,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x725024200cd4e1f259fcf2b7153d37fb477e139c": {
+    "assetId": "eip155:1/erc20:0x725024200cd4e1f259fcf2b7153d37fb477e139c",
+    "chainId": "eip155:1",
+    "name": "Flovi Inu",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36734/thumb/1000038565.jpg?1712171719",
+    "symbol": "FLOVI",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x725c263e32c72ddc3a19bea12c5a0479a81ee688": {
     "assetId": "eip155:1/erc20:0x725c263e32c72ddc3a19bea12c5a0479a81ee688",
     "chainId": "eip155:1",
@@ -29937,18 +29795,6 @@
     "color": "#071228",
     "icon": "https://assets.coingecko.com/coins/images/34007/thumb/0xOS_AI.png?1703621360",
     "symbol": "0XOS",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x745e005a5df03bde0e55be811350acd6316894e1": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDT.svg",
-    "name": "MorphoAave USDT Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_maUSDT",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x745e005a5df03bde0e55be811350acd6316894e1",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -31424,18 +31270,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x7a9b4f64712aac0cc4a0ae78b35f813c479ec46f": {
-    "assetId": "eip155:1/erc20:0x7a9b4f64712aac0cc4a0ae78b35f813c479ec46f",
-    "chainId": "eip155:1",
-    "name": "Monke",
-    "precision": 18,
-    "color": "#333328",
-    "icon": "https://assets.coingecko.com/coins/images/32054/thumb/monke.jpeg?1696530851",
-    "symbol": "MONKE",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x7aa2f174fbc4d0a17b34adfb9b3e1dc029b46d76": {
     "assetId": "eip155:1/erc20:0x7aa2f174fbc4d0a17b34adfb9b3e1dc029b46d76",
     "chainId": "eip155:1",
@@ -31554,18 +31388,6 @@
     "color": "#7C56C5",
     "icon": "https://assets.coingecko.com/coins/images/26828/thumb/dogechain.jpeg?1696525887",
     "symbol": "DC",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x7b713b1cb6eafd4061064581579ffccf7df21545": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDC.svg",
-    "name": "Metamorpho USDC Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_steakUSDC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x7b713b1cb6eafd4061064581579ffccf7df21545",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -33085,18 +32907,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x834e7fdc574cc0c95857da38190b453a3666387e": {
-    "assetId": "eip155:1/erc20:0x834e7fdc574cc0c95857da38190b453a3666387e",
-    "chainId": "eip155:1",
-    "name": "RUNNER",
-    "precision": 18,
-    "color": "#D4DDE4",
-    "icon": "https://assets.coingecko.com/coins/images/32047/thumb/runner.png?1696530844",
-    "symbol": "RUNNER",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x8353b92201f19b4812eee32efd325f7ede123718": {
     "assetId": "eip155:1/erc20:0x8353b92201f19b4812eee32efd325f7ede123718",
     "chainId": "eip155:1",
@@ -33811,18 +33621,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x86a40de6d77331788ba24a85221fb8dbfcbc9bf0": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDC.svg",
-    "name": "MorphoAave USDC Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_maUSDC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x86a40de6d77331788ba24a85221fb8dbfcbc9bf0",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x86b4dbe5d203e634a12364c0e428fa242a3fba98": {
     "assetId": "eip155:1/erc20:0x86b4dbe5d203e634a12364c0e428fa242a3fba98",
     "chainId": "eip155:1",
@@ -34082,7 +33880,7 @@
     "chainId": "eip155:1",
     "name": "Root Protocol",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#08EFAE",
     "icon": "https://assets.coingecko.com/coins/images/36564/thumb/root-0313_%282%29.jpg?1711906595",
     "symbol": "ISME",
     "explorer": "https://etherscan.io",
@@ -35171,7 +34969,7 @@
     "name": "Dongo AI",
     "precision": 9,
     "color": "#F1F6F6",
-    "icon": "https://assets.coingecko.com/coins/images/36058/thumb/983a295f-f391-404c-a77e-ce41dcbd1ab5.jpg?1710404588",
+    "icon": "https://assets.coingecko.com/coins/images/36058/thumb/pfp.png?1712164948",
     "symbol": "DONGO",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -37785,7 +37583,7 @@
     "chainId": "eip155:1",
     "name": "ZkLock",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#150F2A",
     "icon": "https://assets.coingecko.com/coins/images/36586/thumb/IMG_20240328_215725_691.jpg?1711947986",
     "symbol": "ZKLK",
     "explorer": "https://etherscan.io",
@@ -38111,19 +37909,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x97bbbc5d96875fb78d2f14b7ff8d7a3a74106f17": {
-    "assetId": "eip155:1/erc20:0x97bbbc5d96875fb78d2f14b7ff8d7a3a74106f17",
-    "chainId": "eip155:1",
-    "name": "Astrafer on Ethereum",
-    "precision": 18,
-    "color": "#D71261",
-    "icon": "https://assets.coingecko.com/coins/images/26246/thumb/ATSRA_Token.png?1696525331",
-    "symbol": "ASTRAFER",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/",
-    "relatedAssetKey": "eip155:137/erc20:0xdfce1e99a31c4597a3f8a8945cbfa9037655e335"
-  },
   "eip155:1/erc20:0x97bd0d0a3e9635325ec0b383cff62914a7d50642": {
     "assetId": "eip155:1/erc20:0x97bd0d0a3e9635325ec0b383cff62914a7d50642",
     "chainId": "eip155:1",
@@ -38342,18 +38127,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x990b3af34ddb502715e1070ce6778d8eb3c8ea82": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/STETH.svg",
-    "name": "Instadapp STETH Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_iETHv2",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x990b3af34ddb502715e1070ce6778d8eb3c8ea82",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x990e081a7b7d3ccba26a2f49746a68cc4ff73280": {
     "assetId": "eip155:1/erc20:0x990e081a7b7d3ccba26a2f49746a68cc4ff73280",
     "chainId": "eip155:1",
@@ -38500,6 +38273,19 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x99a01a4d6a4d621094983050d9a2f10b2912e53d": {
+    "assetId": "eip155:1/erc20:0x99a01a4d6a4d621094983050d9a2f10b2912e53d",
+    "chainId": "eip155:1",
+    "name": "VirtuSwap on Ethereum",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/30629/thumb/VirtuSwap_Logo_Red_200x200.png?1696529502",
+    "symbol": "VRSW",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x99a01a4d6a4d621094983050d9a2f10b2912e53d"
+  },
   "eip155:1/erc20:0x99b600d0a4abdbc4a6796225a160bcf3d5ce2a89": {
     "assetId": "eip155:1/erc20:0x99b600d0a4abdbc4a6796225a160bcf3d5ce2a89",
     "chainId": "eip155:1",
@@ -38641,7 +38427,7 @@
     "chainId": "eip155:1",
     "name": "NFTFN",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#492A4F",
     "icon": "https://assets.coingecko.com/coins/images/36624/thumb/NFTFN_TokenPng_%281%29.png?1711982088",
     "symbol": "NFTFN",
     "explorer": "https://etherscan.io",
@@ -39292,18 +39078,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x9cacd44cfdf22731bc99facf3531c809d56bd4a2": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDC.svg",
-    "name": "Clearpool USDC Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_idle_cpPOR-USDC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0x9cacd44cfdf22731bc99facf3531c809d56bd4a2",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x9cb1aeafcc8a9406632c5b084246ea72f62d37b6": {
     "assetId": "eip155:1/erc20:0x9cb1aeafcc8a9406632c5b084246ea72f62d37b6",
     "chainId": "eip155:1",
@@ -39577,7 +39351,7 @@
     "name": "Neutrino System Base",
     "precision": 6,
     "color": "#5B39DF",
-    "icon": "https://assets.coingecko.com/coins/images/13268/thumb/2023-02-16_19.47.32.jpg?1696513042",
+    "icon": "https://assets.coingecko.com/coins/images/13268/thumb/NSBT.png?1712107101",
     "symbol": "NSBT",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -41938,6 +41712,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0xa67d87058b2f4e958b38717909565b6daefb95fe": {
+    "assetId": "eip155:1/erc20:0xa67d87058b2f4e958b38717909565b6daefb95fe",
+    "chainId": "eip155:1",
+    "name": "Ionic Pocket Token",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36671/thumb/200x200_%282%29.png?1712061406",
+    "symbol": "INP",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0xa67e9f021b9d208f7e3365b2a155e3c55b27de71": {
     "assetId": "eip155:1/erc20:0xa67e9f021b9d208f7e3365b2a155e3c55b27de71",
     "chainId": "eip155:1",
@@ -43007,7 +42793,7 @@
   "eip155:1/erc20:0xab2a7b5876d707e0126b3a75ef7781c77c8877ee": {
     "assetId": "eip155:1/erc20:0xab2a7b5876d707e0126b3a75ef7781c77c8877ee",
     "chainId": "eip155:1",
-    "name": "Quadency",
+    "name": "Quadency Token",
     "precision": 18,
     "color": "#CACACA",
     "icon": "https://assets.coingecko.com/coins/images/21364/thumb/GkMXE_7A_400x400.png?1696520730",
@@ -43742,7 +43528,7 @@
     "name": "Credefi on Ethereum",
     "precision": 18,
     "color": "#234579",
-    "icon": "https://assets.coingecko.com/coins/images/21396/thumb/e1QbZ4qQ_400x400.jpg?1696520760",
+    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xaE6e307c3Fe9E922E5674DBD7F830Ed49c014c6B/logo.png",
     "symbol": "CREDI",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -43819,18 +43605,6 @@
     "color": "#242C44",
     "icon": "https://assets.coingecko.com/coins/images/30581/thumb/SF-Dark-Logomark.png?1696529445",
     "symbol": "STRDY",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0xaeba88c4df7e92af27fcaa7087c18dab4be9e607": {
-    "assetId": "eip155:1/erc20:0xaeba88c4df7e92af27fcaa7087c18dab4be9e607",
-    "chainId": "eip155:1",
-    "name": "Teat",
-    "precision": 9,
-    "color": "#DD7F84",
-    "icon": "https://assets.coingecko.com/coins/images/32064/thumb/Remove_background_project.png?1696530861",
-    "symbol": "TEAT",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -43931,18 +43705,6 @@
     "color": "#C7CCCA",
     "icon": "https://assets.coingecko.com/coins/images/30731/thumb/CGV.png?1698667079",
     "symbol": "CGV",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0xaef4fcc4e5f2dc270760063446d4116d24704ad1": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/MATIC.svg",
-    "name": "PoLido MATIC Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_stMATIC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xaef4fcc4e5f2dc270760063446d4116d24704ad1",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -44259,18 +44021,6 @@
     "color": "#1C1C1C",
     "icon": "https://assets.coingecko.com/coins/images/35622/thumb/hive.jpg?1709289785",
     "symbol": "HIVE",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0xb098af638af0c4fa3edb1a24f807e9c22da0fe73": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/DAI.svg",
-    "name": "MorphoAave DAI Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_maDAI",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xb098af638af0c4fa3edb1a24f807e9c22da0fe73",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -44758,7 +44508,7 @@
     "chainId": "eip155:1",
     "name": "Gaga  Pepe ",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#69814D",
     "icon": "https://assets.coingecko.com/coins/images/36546/thumb/gaga200x200.png?1711734371",
     "symbol": "GAGA",
     "explorer": "https://etherscan.io",
@@ -45369,6 +45119,19 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xb50721bcf8d664c30412cfbc6cf7a15145234ad1"
+  },
+  "eip155:1/erc20:0xb51b97dd5569fab69495316b5a065cccff4b829d": {
+    "assetId": "eip155:1/erc20:0xb51b97dd5569fab69495316b5a065cccff4b829d",
+    "chainId": "eip155:1",
+    "name": "Astrafer on Ethereum",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/26246/thumb/ATSRA_Token.png?1696525331",
+    "symbol": "ASTRAFER",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:137/erc20:0xdfce1e99a31c4597a3f8a8945cbfa9037655e335"
   },
   "eip155:1/erc20:0xb528edbef013aff855ac3c50b381f253af13b997": {
     "assetId": "eip155:1/erc20:0xb528edbef013aff855ac3c50b381f253af13b997",
@@ -46345,18 +46108,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xb8d0be502a8f12cc5213733285b430a43d07349d": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDE.svg",
-    "name": "Ethena USDE Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_sUSDe",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xb8d0be502a8f12cc5213733285b430a43d07349d",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xb8db81b84d30e2387de0ff330420a4aaa6688134": {
     "assetId": "eip155:1/erc20:0xb8db81b84d30e2387de0ff330420a4aaa6688134",
     "chainId": "eip155:1",
@@ -47053,22 +46804,10 @@
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xbbbbca6a901c926f240b89eacb641d8aec7aeafd"
   },
-  "eip155:1/erc20:0xbbc25e2a2948df4abf61a138f570ce6c4e729fb1": {
-    "assetId": "eip155:1/erc20:0xbbc25e2a2948df4abf61a138f570ce6c4e729fb1",
-    "chainId": "eip155:1",
-    "name": "Slurp",
-    "precision": 18,
-    "color": "#E8BA7D",
-    "icon": "https://assets.coingecko.com/coins/images/32065/thumb/photo_2023-09-24_17-31-55.jpg?1696530862",
-    "symbol": "SLURP",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xbbc2ae13b23d715c30720f079fcd9b4a74093505": {
     "assetId": "eip155:1/erc20:0xbbc2ae13b23d715c30720f079fcd9b4a74093505",
     "chainId": "eip155:1",
-    "name": "Ethernity Chain",
+    "name": "Ethernity Chain on Ethereum",
     "precision": 18,
     "color": "#04E4C4",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xBBc2AE13b23d715c30720F079fcd9B4a74093505/logo.png",
@@ -47254,7 +46993,7 @@
     "chainId": "eip155:1",
     "name": "SHOOT",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#452024",
     "icon": "https://assets.coingecko.com/coins/images/36553/thumb/icon.png?1711896644",
     "symbol": "SHOOT",
     "explorer": "https://etherscan.io",
@@ -47330,18 +47069,6 @@
     "color": "#1B1312",
     "icon": "https://assets.coingecko.com/coins/images/30020/thumb/20230425_212153_copy_200x200.jpg?1696528944",
     "symbol": "SLOCK",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0xbcc845bb731632ebe8ac0bfacde056170aaaaa06": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDC.svg",
-    "name": "Clearpool USDC Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_idle_cpFASA-USDC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xbcc845bb731632ebe8ac0bfacde056170aaaaa06",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -47923,7 +47650,7 @@
     "chainId": "eip155:1",
     "name": "BribeAI",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#1B1D34",
     "icon": "https://assets.coingecko.com/coins/images/36494/thumb/bribeai_logo.png?1711613014",
     "symbol": "BRAI",
     "explorer": "https://etherscan.io",
@@ -48078,7 +47805,7 @@
   "eip155:1/erc20:0xbf5495efe5db9ce00f80364c8b423567e58d2110": {
     "assetId": "eip155:1/erc20:0xbf5495efe5db9ce00f80364c8b423567e58d2110",
     "chainId": "eip155:1",
-    "name": "Renzo Restaked ETH",
+    "name": "Renzo Restaked ETH on Ethereum",
     "precision": 18,
     "color": "#94C42C",
     "icon": "https://assets.coingecko.com/coins/images/34753/thumb/eth_renzo_logo_%281%29.png?1705956747",
@@ -48601,18 +48328,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xc1534fe936be00369c7a827a6e731a233bd0ed34": {
-    "assetId": "eip155:1/erc20:0xc1534fe936be00369c7a827a6e731a233bd0ed34",
-    "chainId": "eip155:1",
-    "name": "Cavachon",
-    "precision": 18,
-    "color": "#C5A24F",
-    "icon": "https://assets.coingecko.com/coins/images/31939/thumb/CAVACHON_PROFILES_%281%29_%281%29.png?1696530746",
-    "symbol": "CAVA",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xc17c30e98541188614df99239cabd40280810ca3": {
     "assetId": "eip155:1/erc20:0xc17c30e98541188614df99239cabd40280810ca3",
     "chainId": "eip155:1",
@@ -48874,7 +48589,7 @@
     "chainId": "eip155:1",
     "name": "OPEN Ticketing Ecosystem on Ethereum",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#CC9CE4",
     "icon": "https://assets.coingecko.com/coins/images/36612/thumb/TOKEN.png?1711975511",
     "symbol": "OPN",
     "explorer": "https://etherscan.io",
@@ -49259,7 +48974,7 @@
     "chainId": "eip155:1",
     "name": "Steak",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#430F08",
     "icon": "https://assets.coingecko.com/coins/images/36597/thumb/Small_STEAK_Token_Logo_%28200_x_200_px%29.png?1711950525",
     "symbol": "STEAK",
     "explorer": "https://etherscan.io",
@@ -49578,7 +49293,7 @@
     "chainId": "eip155:1",
     "name": "Xero AI",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#070707",
     "icon": "https://assets.coingecko.com/coins/images/36539/thumb/Untitled_design_%285%29.png?1711708210",
     "symbol": "XEROAI",
     "explorer": "https://etherscan.io",
@@ -49726,7 +49441,7 @@
     "chainId": "eip155:1",
     "name": "Castle Of Blackwater",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#EEC545",
     "icon": "https://assets.coingecko.com/coins/images/36002/thumb/COBEcoinLOGO.png?1711118569",
     "symbol": "COBE",
     "explorer": "https://etherscan.io",
@@ -49738,7 +49453,7 @@
     "chainId": "eip155:1",
     "name": "Decentralized Cloud Infra",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#CCDBE6",
     "icon": "https://assets.coingecko.com/coins/images/36575/thumb/dci.jpeg?1711943349",
     "symbol": "DCI",
     "explorer": "https://etherscan.io",
@@ -50415,18 +50130,6 @@
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xc8dfb57d83bf561457b1a3f6ce22956bb554bcab"
   },
-  "eip155:1/erc20:0xc8e6ca6e96a326dc448307a5fde90a0b21fd7f80": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/WETH.svg",
-    "name": "WETH Senior Best Yield",
-    "precision": 18,
-    "symbol": "idleWETHYield",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xc8e6ca6e96a326dc448307a5fde90a0b21fd7f80",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xc8ef1460277ea47d179dec66d1c5f8b7f7ae5a28": {
     "assetId": "eip155:1/erc20:0xc8ef1460277ea47d179dec66d1c5f8b7f7ae5a28",
     "chainId": "eip155:1",
@@ -50786,7 +50489,7 @@
     "chainId": "eip155:1",
     "name": "BitDelta",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#145CF4",
     "icon": "https://assets.coingecko.com/coins/images/36609/thumb/200x200_BDT.png?1711973432",
     "symbol": "BDT",
     "explorer": "https://etherscan.io",
@@ -52444,18 +52147,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xd230c2c30f6b406f63f2826064034b2002478d1b": {
-    "assetId": "eip155:1/erc20:0xd230c2c30f6b406f63f2826064034b2002478d1b",
-    "chainId": "eip155:1",
-    "name": "Frogo",
-    "precision": 18,
-    "color": "#514C33",
-    "icon": "https://assets.coingecko.com/coins/images/32034/thumb/frogo_200x200.png?1696530831",
-    "symbol": "FROGO",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xd23ac27148af6a2f339bd82d0e3cff380b5093de": {
     "assetId": "eip155:1/erc20:0xd23ac27148af6a2f339bd82d0e3cff380b5093de",
     "chainId": "eip155:1",
@@ -53216,7 +52907,7 @@
     "chainId": "eip155:1",
     "name": "ZenoCard",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#248CF4",
     "icon": "https://assets.coingecko.com/coins/images/36529/thumb/IMG_20240324_220958_106_%281%29.png?1711700883",
     "symbol": "ZENO",
     "explorer": "https://etherscan.io",
@@ -53274,6 +52965,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0xd55210bb6898c021a19de1f58d27b71f095921ee": {
+    "assetId": "eip155:1/erc20:0xd55210bb6898c021a19de1f58d27b71f095921ee",
+    "chainId": "eip155:1",
+    "name": "Chickencoin",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xD55210Bb6898C021a19de1F58d27b71f095921Ee/logo.png",
+    "symbol": "CHKN",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0xd555498a524612c67f286df0e0a9a64a73a7cdc7": {
     "assetId": "eip155:1/erc20:0xd555498a524612c67f286df0e0a9a64a73a7cdc7",
     "chainId": "eip155:1",
@@ -53326,9 +53029,9 @@
   "eip155:1/erc20:0xd57187e56e5b31b4d7813d7ceea1e9f9b97ee82f": {
     "assetId": "eip155:1/erc20:0xd57187e56e5b31b4d7813d7ceea1e9f9b97ee82f",
     "chainId": "eip155:1",
-    "name": "zKInfra",
+    "name": "zkInfra",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#070822",
     "icon": "https://assets.coingecko.com/coins/images/36517/thumb/IMG_20240327_124751_784.jpg?1711694787",
     "symbol": "ZKIN",
     "explorer": "https://etherscan.io",
@@ -53512,18 +53215,6 @@
     "color": "#7C3408",
     "icon": "https://assets.coingecko.com/coins/images/33618/thumb/macke-icon.png?1702528445",
     "symbol": "MACKE",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0xd69c52e6af3ae708ee4b3d3e7c0c5b4cf4d6244b": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/WETH.svg",
-    "name": "MorphoAave WETH Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_maWETH",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xd69c52e6af3ae708ee4b3d3e7c0c5b4cf4d6244b",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -54906,18 +54597,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xdc7777c771a6e4b3a82830781bdde4dbc78f320e": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDC.svg",
-    "name": "USDC Junior Best Yield",
-    "precision": 18,
-    "symbol": "idleUSDCJunior",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xdc7777c771a6e4b3a82830781bdde4dbc78f320e",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xdc7d16b1e7c54f35a67af95d5a6eecaec27b2a62": {
     "assetId": "eip155:1/erc20:0xdc7d16b1e7c54f35a67af95d5a6eecaec27b2a62",
     "chainId": "eip155:1",
@@ -54943,19 +54622,6 @@
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:56/bep20:0xdc7da87115d4464e8aac99920a533d401bf72a50"
   },
-  "eip155:1/erc20:0xdc8af07a7861bedd104b8093ae3e9376fc8596d2": {
-    "assetId": "eip155:1/erc20:0xdc8af07a7861bedd104b8093ae3e9376fc8596d2",
-    "chainId": "eip155:1",
-    "name": "RocketX Exchange on Ethereum",
-    "precision": 18,
-    "color": "#3D2A24",
-    "icon": "https://assets.coingecko.com/coins/images/14728/thumb/avatar-correct-size-official.png?1696514397",
-    "symbol": "RVF",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xdc8af07a7861bedd104b8093ae3e9376fc8596d2"
-  },
   "eip155:1/erc20:0xdc9ac3c20d1ed0b540df9b1fedc10039df13f99c": {
     "assetId": "eip155:1/erc20:0xdc9ac3c20d1ed0b540df9b1fedc10039df13f99c",
     "chainId": "eip155:1",
@@ -54964,18 +54630,6 @@
     "color": "#6C34D4",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xdc9Ac3C20D1ed0B540dF9b1feDC10039Df13F99c/logo.png",
     "symbol": "UTK",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0xdca1dae87f5c733c84e0593984967ed756579bee": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDC.svg",
-    "name": "Clearpool USDC Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_idle_cpFASA-USDC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xdca1dae87f5c733c84e0593984967ed756579bee",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -55503,6 +55157,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0xde9804cc479164fa9e9cb59ad4e65012a12aa827": {
+    "assetId": "eip155:1/erc20:0xde9804cc479164fa9e9cb59ad4e65012a12aa827",
+    "chainId": "eip155:1",
+    "name": "GroceryFi",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36673/thumb/GfiPng200.png?1712062167",
+    "symbol": "GFI",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0xdeadface8503399df4b083ef42fa8e02fd39dead": {
     "assetId": "eip155:1/erc20:0xdeadface8503399df4b083ef42fa8e02fd39dead",
     "chainId": "eip155:1",
@@ -55598,18 +55264,6 @@
     "color": "#EEC464",
     "icon": "https://assets.coingecko.com/coins/images/30594/thumb/piggy_bank_logo_png.png?1696529462",
     "symbol": "PIGGY",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0xdf17c739b666b259da3416d01f0310a6e429f592": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/STETH.svg",
-    "name": "Instadapp STETH Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_iETHv2",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xdf17c739b666b259da3416d01f0310a6e429f592",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -57301,18 +56955,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xe6de3a77b4e71356f4e5e52fd695ead5e5dbcd27": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDC.svg",
-    "name": "Clearpool USDC Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_idle_cpWINC-USDC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xe6de3a77b4e71356f4e5e52fd695ead5e5dbcd27",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xe6f28389daf01ae12b33ee5e7f1e130c454e8494": {
     "assetId": "eip155:1/erc20:0xe6f28389daf01ae12b33ee5e7f1e130c454e8494",
     "chainId": "eip155:1",
@@ -57343,7 +56985,7 @@
     "chainId": "eip155:1",
     "name": "DeTensor",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#0E0E0E",
     "icon": "https://assets.coingecko.com/coins/images/36596/thumb/detensor.jpeg?1711950178",
     "symbol": "DETENSOR",
     "explorer": "https://etherscan.io",
@@ -58382,7 +58024,7 @@
     "chainId": "eip155:1",
     "name": "The Emerald Company",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#75ADA8",
     "icon": "https://assets.coingecko.com/coins/images/36554/thumb/emrld_logo_200x200px.png?1711898920",
     "symbol": "EMRLD",
     "explorer": "https://etherscan.io",
@@ -58621,18 +58263,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xec9482040e6483b7459cc0db05d51dfa3d3068e1": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/DAI.svg",
-    "name": "DAI Junior Best Yield",
-    "precision": 18,
-    "symbol": "idleDAIJunior",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xec9482040e6483b7459cc0db05d51dfa3d3068e1",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xeca82185adce47f39c684352b0439f030f860318": {
     "assetId": "eip155:1/erc20:0xeca82185adce47f39c684352b0439f030f860318",
     "chainId": "eip155:1",
@@ -58776,6 +58406,18 @@
     "color": "#0E0E0E",
     "icon": "https://assets.coingecko.com/coins/images/32418/thumb/IMG_20231017_174915_959.jpg?1698116981",
     "symbol": "IOC",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0xed2d13a70acbd61074fc56bd0d0845e35f793e5e": {
+    "assetId": "eip155:1/erc20:0xed2d13a70acbd61074fc56bd0d0845e35f793e5e",
+    "chainId": "eip155:1",
+    "name": "Planet Mojo on Ethereum",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36670/thumb/MOJOIcon.jpg?1712061269",
+    "symbol": "MOJO",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -59367,18 +59009,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xefc4f43737fd336fa8a8254454ced1e421804b16": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/WSTETH.svg",
-    "name": "Amphor WSTETH Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_ampr-LP-ETH",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xefc4f43737fd336fa8a8254454ced1e421804b16",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xefd113cea2f656fe7899a25a06243a6e40406e08": {
     "assetId": "eip155:1/erc20:0xefd113cea2f656fe7899a25a06243a6e40406e08",
     "chainId": "eip155:1",
@@ -59622,18 +59252,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xf0acf8949e705e0ebb6cb42c2164b0b986454223"
-  },
-  "eip155:1/erc20:0xf0c177229ae1cd41bf48df6241fae3e6a14a6967": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDT.svg",
-    "name": "MorphoAave USDT Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_maUSDT",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xf0c177229ae1cd41bf48df6241fae3e6a14a6967",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0xf0c5831ec3da15f3696b4dad8b21c7ce2f007f28": {
     "assetId": "eip155:1/erc20:0xf0c5831ec3da15f3696b4dad8b21c7ce2f007f28",
@@ -60267,18 +59885,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xf3188697bd35df73e4293d04a07ebaaf1ffc4018": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDE.svg",
-    "name": "Ethena USDE Senior Tranche",
-    "precision": 18,
-    "symbol": "AA_sUSDe",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xf3188697bd35df73e4293d04a07ebaaf1ffc4018",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xf32aa187d5bc16a2c02a6afb7df1459d0d107574": {
     "assetId": "eip155:1/erc20:0xf32aa187d5bc16a2c02a6afb7df1459d0d107574",
     "chainId": "eip155:1",
@@ -60304,13 +59910,13 @@
     "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0xf34842d05a1c888ca02769a633df37177415c2f8": {
-    "color": "#EAECE6",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDT.svg",
-    "name": "USDT Senior Best Yield",
-    "precision": 18,
-    "symbol": "idleUSDTYield",
-    "chainId": "eip155:1",
     "assetId": "eip155:1/erc20:0xf34842d05a1c888ca02769a633df37177415c2f8",
+    "chainId": "eip155:1",
+    "name": "IdleUSDT  Yield ",
+    "precision": 18,
+    "color": "#EAECE6",
+    "icon": "https://assets.coingecko.com/coins/images/11933/thumb/idleusdtv3maxyield_32.png?1696511794",
+    "symbol": "IDLEUSDTYIELD",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -60356,7 +59962,7 @@
     "chainId": "eip155:1",
     "name": "Kerosene",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#E4E4E4",
     "icon": "https://assets.coingecko.com/coins/images/36603/thumb/kerosene.jpeg?1711960633",
     "symbol": "KEROSENE",
     "explorer": "https://etherscan.io",
@@ -61157,6 +60763,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0xf6ce4be313ead51511215f1874c898239a331e37": {
+    "assetId": "eip155:1/erc20:0xf6ce4be313ead51511215f1874c898239a331e37",
+    "chainId": "eip155:1",
+    "name": "Bird Dog",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36707/thumb/200x.jpg?1712126632",
+    "symbol": "BIRDDOG",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0xf6d2224916ddfbbab6e6bd0d1b7034f4ae0cab18": {
     "assetId": "eip155:1/erc20:0xf6d2224916ddfbbab6e6bd0d1b7034f4ae0cab18",
     "chainId": "eip155:1",
@@ -61459,18 +61077,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xf85fd280b301c0a6232d515001da8b6c8503d714": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDC.svg",
-    "name": "Clearpool USDC Junior Tranche",
-    "precision": 18,
-    "symbol": "BB_idle_cpPOR-USDC",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xf85fd280b301c0a6232d515001da8b6c8503d714",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xf86cfce1e746456135d7face48c2916d7d3cb676": {
     "assetId": "eip155:1/erc20:0xf86cfce1e746456135d7face48c2916d7d3cb676",
     "chainId": "eip155:1",
@@ -61577,18 +61183,6 @@
     "color": "#C1C1C1",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xf8ebf4849F1Fa4FaF0DFF2106A173D3A6CB2eB3A/logo.png",
     "symbol": "TROLL",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0xf8f1f1d2eb683bfc3971f2901045893065d58af5": {
-    "assetId": "eip155:1/erc20:0xf8f1f1d2eb683bfc3971f2901045893065d58af5",
-    "chainId": "eip155:1",
-    "name": "ShibaWarp",
-    "precision": 18,
-    "color": "#040C0D",
-    "icon": "https://assets.coingecko.com/coins/images/32052/thumb/logo.jpg?1696530849",
-    "symbol": "SBWP",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -61936,18 +61530,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xfa3afc9a194babd56e743fa3b7aa2ccbed3eaaad": {
-    "color": "#FFFFFF",
-    "icon": "https://raw.githubusercontent.com/Idle-Labs/idle-dashboard-new/master/public/images/tokens/USDT.svg",
-    "name": "USDT Junior Best Yield",
-    "precision": 18,
-    "symbol": "idleUSDTJunior",
-    "chainId": "eip155:1",
-    "assetId": "eip155:1/erc20:0xfa3afc9a194babd56e743fa3b7aa2ccbed3eaaad",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xfa3e941d1f6b7b10ed84a0c211bfa8aee907965e": {
     "assetId": "eip155:1/erc20:0xfa3e941d1f6b7b10ed84a0c211bfa8aee907965e",
     "chainId": "eip155:1",
@@ -62132,15 +61714,14 @@
   "eip155:1/erc20:0xfb130d93e49dca13264344966a611dc79a456bc5": {
     "assetId": "eip155:1/erc20:0xfb130d93e49dca13264344966a611dc79a456bc5",
     "chainId": "eip155:1",
-    "name": "DogeGF on Ethereum",
+    "name": "DogeGF",
     "precision": 18,
     "color": "#E8D4D0",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xfb130d93E49DcA13264344966A611dc79a456Bc5/logo.png",
     "symbol": "DOGEGF",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xfb130d93e49dca13264344966a611dc79a456bc5"
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0xfb19075d77a0f111796fb259819830f4780f1429": {
     "assetId": "eip155:1/erc20:0xfb19075d77a0f111796fb259819830f4780f1429",
@@ -62295,7 +61876,7 @@
     "chainId": "eip155:1",
     "name": "The Next Gem AI",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#646464",
     "icon": "https://assets.coingecko.com/coins/images/36515/thumb/GemAI_Logo.png?1711693709",
     "symbol": "GEMAI",
     "explorer": "https://etherscan.io",
@@ -62492,6 +62073,18 @@
     "color": "#A81EFC",
     "icon": "https://assets.coingecko.com/coins/images/34483/thumb/White_Background.png?1705042967",
     "symbol": "SOLAV",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0xfc70cbb442d5c115ee1497d22b421b1f9bd9f3da": {
+    "assetId": "eip155:1/erc20:0xfc70cbb442d5c115ee1497d22b421b1f9bd9f3da",
+    "chainId": "eip155:1",
+    "name": "Biblical Truth",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36677/thumb/BTRU_Logo.png?1712062960",
+    "symbol": "BTRU",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -64061,7 +63654,7 @@
     "chainId": "eip155:10",
     "name": "OP Chads",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#B49534",
     "icon": "https://assets.coingecko.com/coins/images/36580/thumb/smol.png?1711944400",
     "symbol": "OPC",
     "explorer": "https://optimistic.etherscan.io",
@@ -64241,6 +63834,18 @@
     "explorerAddressLink": "https://optimistic.etherscan.io/address/",
     "explorerTxLink": "https://optimistic.etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c"
+  },
+  "eip155:10/erc20:0x66e535e8d2ebf13f49f3d49e5c50395a97c137b1": {
+    "assetId": "eip155:10/erc20:0x66e535e8d2ebf13f49f3d49e5c50395a97c137b1",
+    "chainId": "eip155:10",
+    "name": "Molten on Optimism",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36726/thumb/moltenmesh.png?1712147407",
+    "symbol": "MOLTEN",
+    "explorer": "https://optimistic.etherscan.io",
+    "explorerAddressLink": "https://optimistic.etherscan.io/address/",
+    "explorerTxLink": "https://optimistic.etherscan.io/tx/"
   },
   "eip155:10/erc20:0x66e8617d1df7ab523a316a6c01d16aa5bed93681": {
     "assetId": "eip155:10/erc20:0x66e8617d1df7ab523a316a6c01d16aa5bed93681",
@@ -66832,18 +66437,6 @@
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/"
   },
-  "eip155:137/erc20:0x00147f54f9a32608d0e0548a99fc8c7e594bcbfc": {
-    "assetId": "eip155:137/erc20:0x00147f54f9a32608d0e0548a99fc8c7e594bcbfc",
-    "chainId": "eip155:137",
-    "name": "Websea",
-    "precision": 18,
-    "color": "#A4EC14",
-    "icon": "https://assets.coingecko.com/coins/images/33272/thumb/WBS-logo-png.png?1701327451",
-    "symbol": "WBS",
-    "explorer": "https://polygonscan.com/",
-    "explorerAddressLink": "https://polygonscan.com/address/",
-    "explorerTxLink": "https://polygonscan.com/tx/"
-  },
   "eip155:137/erc20:0x0059ca765cc75a9b977293681a1b8add0424f5f8": {
     "assetId": "eip155:137/erc20:0x0059ca765cc75a9b977293681a1b8add0424f5f8",
     "chainId": "eip155:137",
@@ -67730,6 +67323,18 @@
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/"
   },
+  "eip155:137/erc20:0x0e50bea95fe001a370a4f1c220c49aedcb982dec": {
+    "assetId": "eip155:137/erc20:0x0e50bea95fe001a370a4f1c220c49aedcb982dec",
+    "chainId": "eip155:137",
+    "name": "Ethernity Chain on Polygon",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/14238/thumb/LOGO_HIGH_QUALITY.png?1696513952",
+    "symbol": "ERN",
+    "explorer": "https://polygonscan.com/",
+    "explorerAddressLink": "https://polygonscan.com/address/",
+    "explorerTxLink": "https://polygonscan.com/tx/"
+  },
   "eip155:137/erc20:0x0e62cadbaeec69b8b0f2e9d56510f925512837d2": {
     "assetId": "eip155:137/erc20:0x0e62cadbaeec69b8b0f2e9d56510f925512837d2",
     "chainId": "eip155:137",
@@ -67741,19 +67346,6 @@
     "explorer": "https://polygonscan.com/",
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/"
-  },
-  "eip155:137/erc20:0x0e7252706393470ffb0629da2caa39fc9340f2d4": {
-    "assetId": "eip155:137/erc20:0x0e7252706393470ffb0629da2caa39fc9340f2d4",
-    "chainId": "eip155:137",
-    "name": "DogeGF on Polygon",
-    "precision": 18,
-    "color": "#E8D2D2",
-    "icon": "https://assets.coingecko.com/coins/images/18651/thumb/dogf.png?1696518122",
-    "symbol": "DOGEGF",
-    "explorer": "https://polygonscan.com/",
-    "explorerAddressLink": "https://polygonscan.com/address/",
-    "explorerTxLink": "https://polygonscan.com/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xfb130d93e49dca13264344966a611dc79a456bc5"
   },
   "eip155:137/erc20:0x0e98c977b943f06075b2d795794238fbfb9b9a34": {
     "assetId": "eip155:137/erc20:0x0e98c977b943f06075b2d795794238fbfb9b9a34",
@@ -68580,7 +68172,7 @@
     "chainId": "eip155:137",
     "name": "Tamkin",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#2CACA4",
     "icon": "https://assets.coingecko.com/coins/images/35956/thumb/Tamkin_S_%282%29.png?1710253564",
     "symbol": "TSLT",
     "explorer": "https://polygonscan.com/",
@@ -69474,19 +69066,6 @@
     "explorer": "https://polygonscan.com/",
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/"
-  },
-  "eip155:137/erc20:0x2ce13e4199443fdfff531abb30c9b6594446bbc7": {
-    "assetId": "eip155:137/erc20:0x2ce13e4199443fdfff531abb30c9b6594446bbc7",
-    "chainId": "eip155:137",
-    "name": "RocketX Exchange on Polygon",
-    "precision": 18,
-    "color": "#861FDD",
-    "icon": "https://assets.coingecko.com/coins/images/14728/thumb/avatar-correct-size-official.png?1696514397",
-    "symbol": "RVF",
-    "explorer": "https://polygonscan.com/",
-    "explorerAddressLink": "https://polygonscan.com/address/",
-    "explorerTxLink": "https://polygonscan.com/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xdc8af07a7861bedd104b8093ae3e9376fc8596d2"
   },
   "eip155:137/erc20:0x2d027e55b85429e9f205930a8aff6d8e6c8c3021": {
     "assetId": "eip155:137/erc20:0x2d027e55b85429e9f205930a8aff6d8e6c8c3021",
@@ -72677,10 +72256,10 @@
   "eip155:137/erc20:0x655304e9cc103b47f0afa0825767d6cce426717c": {
     "assetId": "eip155:137/erc20:0x655304e9cc103b47f0afa0825767d6cce426717c",
     "chainId": "eip155:137",
-    "name": "OSSChain",
+    "name": "OSSChain on Polygon",
     "precision": 18,
     "color": "#74DC24",
-    "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAADAFBMVEUtN0h12Cb///8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABtCf2vAAABAHRSTlP/////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf6K/dgAAQItJREFUeNoBgEB/vwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAACAgICAgICAQMDAwMDAwMDAwMDAwMDAwMDAwMDAgICAgICAgAAAAAAAAACAgICAgICAAMDAwMDAwMDAwMDAwMDAwMDAwMDAgICAgICAgAAAAAAAAACAgICAgICAQMDAwMDAwMDAwMDAwMDAwMDAwMDAgICAgICAgAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAMDAwMDAwMAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAAMDAwMDAwMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAwMDAwMDAgICAgICAgICAgICAgICAgICAgICAAAAAAAAAAAAAAAAAAAAAwMDAwMDAgICAgICAgICAgICAgICAgICAgICAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAAAAAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAAAAAAMDAwMDAwMDAwMDAwMDAwMDAwMDAgICAgICAgAAAAAAAAAAAAAAAAEBAQMDAwMDAwMDAwMDAwMDAwMDAwMDAgICAgICAgAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAQEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAAAAAAAAwMDAwMDAgICAgICAgICAgICAgICAgICAgICAQMDAwMDAwMBAQEBAQEBAwMDAwMDAgICAgICAgICAgICAgICAgICAgICAQMDAwMDAwMBAQEBAQEBAwMDAwMDAgICAgICAgICAgICAgICAgICAgICAAMDAwMDAwMAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQMDAwMDAwMDAwMDAwMDAwMDAwMDAwEBAQEBAQEBAQEBAQEBAQEBAQAAAAMDAwMDAwMDAwMDAwMDAwMDAwMDAwEBAQEBAQEBAQEBAQEBAQEBAQEBAQMDAwMDAwMDAwMDAwMDAwMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALUULXFZjoSjAAAAAElFTkSuQmCC",
+    "icon": "https://assets.coingecko.com/coins/images/34301/thumb/OSS.png?1712105500",
     "symbol": "OSS",
     "explorer": "https://polygonscan.com/",
     "explorerAddressLink": "https://polygonscan.com/address/",
@@ -72769,18 +72348,6 @@
     "color": "#250E45",
     "icon": "https://assets.coingecko.com/coins/images/25770/thumb/SPICE.png?1696524857",
     "symbol": "SPICE",
-    "explorer": "https://polygonscan.com/",
-    "explorerAddressLink": "https://polygonscan.com/address/",
-    "explorerTxLink": "https://polygonscan.com/tx/"
-  },
-  "eip155:137/erc20:0x672688c6ee3e750dfaa4874743ef693a6f2538ed": {
-    "assetId": "eip155:137/erc20:0x672688c6ee3e750dfaa4874743ef693a6f2538ed",
-    "chainId": "eip155:137",
-    "name": "CRISP Scored Cookstoves",
-    "precision": 18,
-    "color": "#C484D4",
-    "icon": "https://assets.coingecko.com/coins/images/32033/thumb/CRISP-C.png?1696530830",
-    "symbol": "CRISP-C",
     "explorer": "https://polygonscan.com/",
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/"
@@ -73731,7 +73298,7 @@
     "chainId": "eip155:137",
     "name": "OPEN Ticketing Ecosystem on Polygon",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#CC9CE4",
     "icon": "https://assets.coingecko.com/coins/images/36612/thumb/TOKEN.png?1711975511",
     "symbol": "OPN",
     "explorer": "https://polygonscan.com/",
@@ -74569,6 +74136,18 @@
     "color": "#FAF8F6",
     "icon": "https://assets.coingecko.com/coins/images/29099/thumb/VcJQzCWT_400x400.jpg?1696528062",
     "symbol": "FNCT",
+    "explorer": "https://polygonscan.com/",
+    "explorerAddressLink": "https://polygonscan.com/address/",
+    "explorerTxLink": "https://polygonscan.com/tx/"
+  },
+  "eip155:137/erc20:0x8b78927048de67b9e8c8f834359f15c3822ed871": {
+    "assetId": "eip155:137/erc20:0x8b78927048de67b9e8c8f834359f15c3822ed871",
+    "chainId": "eip155:137",
+    "name": "Legends of Elysium",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/27247/thumb/loe.png?1696526297",
+    "symbol": "LOE",
     "explorer": "https://polygonscan.com/",
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/"
@@ -77518,6 +77097,18 @@
     "explorerTxLink": "https://polygonscan.com/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xd0cd466b34a24fcb2f87676278af2005ca8a78c4"
   },
+  "eip155:137/erc20:0xc61f39418cd27820b5d4e9ba4a7197eefaeb8b05": {
+    "assetId": "eip155:137/erc20:0xc61f39418cd27820b5d4e9ba4a7197eefaeb8b05",
+    "chainId": "eip155:137",
+    "name": "Tamadoge",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/27501/thumb/CaltNDWu_400x400.jpeg?1696526541",
+    "symbol": "TAMA",
+    "explorer": "https://polygonscan.com/",
+    "explorerAddressLink": "https://polygonscan.com/address/",
+    "explorerTxLink": "https://polygonscan.com/tx/"
+  },
   "eip155:137/erc20:0xc6c855ad634dcdad23e64da71ba85b8c51e5ad7c": {
     "assetId": "eip155:137/erc20:0xc6c855ad634dcdad23e64da71ba85b8c51e5ad7c",
     "chainId": "eip155:137",
@@ -79433,6 +79024,18 @@
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/"
   },
+  "eip155:137/erc20:0xe9e7c09e82328c3107d367f6c617cf9977e63ed0": {
+    "assetId": "eip155:137/erc20:0xe9e7c09e82328c3107d367f6c617cf9977e63ed0",
+    "chainId": "eip155:137",
+    "name": "A51 Finance",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36723/thumb/a51.png?1712141364",
+    "symbol": "A51",
+    "explorer": "https://polygonscan.com/",
+    "explorerAddressLink": "https://polygonscan.com/address/",
+    "explorerTxLink": "https://polygonscan.com/tx/"
+  },
   "eip155:137/erc20:0xea1132120ddcdda2f119e99fa7a27a0d036f7ac9": {
     "assetId": "eip155:137/erc20:0xea1132120ddcdda2f119e99fa7a27a0d036f7ac9",
     "chainId": "eip155:137",
@@ -79501,7 +79104,7 @@
     "chainId": "eip155:137",
     "name": "Origin LGNS",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#651009",
     "icon": "https://assets.coingecko.com/coins/images/36514/thumb/1000000998.jpg?1711693105",
     "symbol": "LGNS",
     "explorer": "https://polygonscan.com/",
@@ -79570,6 +79173,18 @@
     "explorerTxLink": "https://polygonscan.com/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x63b4f3e3fa4e438698ce330e365e831f7ccd1ef4"
   },
+  "eip155:137/erc20:0xed2d13a70acbd61074fc56bd0d0845e35f793e5e": {
+    "assetId": "eip155:137/erc20:0xed2d13a70acbd61074fc56bd0d0845e35f793e5e",
+    "chainId": "eip155:137",
+    "name": "Planet Mojo on Polygon",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36670/thumb/MOJOIcon.jpg?1712061269",
+    "symbol": "MOJO",
+    "explorer": "https://polygonscan.com/",
+    "explorerAddressLink": "https://polygonscan.com/address/",
+    "explorerTxLink": "https://polygonscan.com/tx/"
+  },
   "eip155:137/erc20:0xed88227296943857409a8e0f15ad7134e70d0f73": {
     "assetId": "eip155:137/erc20:0xed88227296943857409a8e0f15ad7134e70d0f73",
     "chainId": "eip155:137",
@@ -79602,6 +79217,18 @@
     "color": "#B3B3B3",
     "icon": "https://assets.coingecko.com/coins/images/28284/thumb/frxETH_icon.png?1696527284",
     "symbol": "FRXETH",
+    "explorer": "https://polygonscan.com/",
+    "explorerAddressLink": "https://polygonscan.com/address/",
+    "explorerTxLink": "https://polygonscan.com/tx/"
+  },
+  "eip155:137/erc20:0xee5bb31fdf28b5d64f5a5605085cc4e3649aa624": {
+    "assetId": "eip155:137/erc20:0xee5bb31fdf28b5d64f5a5605085cc4e3649aa624",
+    "chainId": "eip155:137",
+    "name": "Websea",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/33272/thumb/WBS-logo-png.png?1701327451",
+    "symbol": "WBS",
     "explorer": "https://polygonscan.com/",
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/"
@@ -80185,7 +79812,7 @@
     "chainId": "eip155:137",
     "name": "Cleo Tech",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#E4E4E4",
     "icon": "https://assets.coingecko.com/coins/images/33662/thumb/cleotechlogo.jpeg?1702601297",
     "symbol": "CLEO",
     "explorer": "https://polygonscan.com/",
@@ -80457,7 +80084,7 @@
     "chainId": "eip155:137",
     "name": "Rubber Ducky",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#DCAB31",
     "icon": "https://assets.coingecko.com/coins/images/36540/thumb/RubberDuckyLogo.png?1711708773",
     "symbol": "RUBBER",
     "explorer": "https://polygonscan.com/",
@@ -81274,7 +80901,7 @@
     "chainId": "eip155:42161",
     "name": "Parifi WETH",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#ACAAB2",
     "icon": "https://assets.coingecko.com/coins/images/36644/thumb/pfeth.dc16c71b_1.png?1712035898",
     "symbol": "PFWETH",
     "explorer": "https://arbiscan.io",
@@ -81751,7 +81378,7 @@
     "chainId": "eip155:42161",
     "name": "Lumin",
     "precision": 12,
-    "color": "#FFFFFF",
+    "color": "#060604",
     "icon": "https://assets.coingecko.com/coins/images/36594/thumb/Lumin_Logo_Circle_-_Balancer.png?1711949756",
     "symbol": "LUMIN",
     "explorer": "https://arbiscan.io",
@@ -81843,6 +81470,18 @@
     "explorerAddressLink": "https://arbiscan.io/address/",
     "explorerTxLink": "https://arbiscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x467719ad09025fcc6cf6f8311755809d45a5e5f3"
+  },
+  "eip155:42161/erc20:0x2416092f143378750bb29b79ed961ab195cceea5": {
+    "assetId": "eip155:42161/erc20:0x2416092f143378750bb29b79ed961ab195cceea5",
+    "chainId": "eip155:42161",
+    "name": "Renzo Restaked ETH on Arbitrum One",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/34753/thumb/eth_renzo_logo_%281%29.png?1705956747",
+    "symbol": "EZETH",
+    "explorer": "https://arbiscan.io",
+    "explorerAddressLink": "https://arbiscan.io/address/",
+    "explorerTxLink": "https://arbiscan.io/tx/"
   },
   "eip155:42161/erc20:0x24404dc041d74cd03cfe28855f555559390c931b": {
     "assetId": "eip155:42161/erc20:0x24404dc041d74cd03cfe28855f555559390c931b",
@@ -82567,6 +82206,18 @@
     "explorerAddressLink": "https://arbiscan.io/address/",
     "explorerTxLink": "https://arbiscan.io/tx/"
   },
+  "eip155:42161/erc20:0x375da692c2743e3aa18c51fdce139d08490bfa42": {
+    "assetId": "eip155:42161/erc20:0x375da692c2743e3aa18c51fdce139d08490bfa42",
+    "chainId": "eip155:42161",
+    "name": "Bitbama",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36686/thumb/photo_2024-03-31_14-20-41.jpg?1712073912",
+    "symbol": "BAMA",
+    "explorer": "https://arbiscan.io",
+    "explorerAddressLink": "https://arbiscan.io/address/",
+    "explorerTxLink": "https://arbiscan.io/tx/"
+  },
   "eip155:42161/erc20:0x377c6e37633e390aef9afb4f5e0b16689351eed4": {
     "assetId": "eip155:42161/erc20:0x377c6e37633e390aef9afb4f5e0b16689351eed4",
     "chainId": "eip155:42161",
@@ -82826,6 +82477,19 @@
     "explorer": "https://arbiscan.io",
     "explorerAddressLink": "https://arbiscan.io/address/",
     "explorerTxLink": "https://arbiscan.io/tx/"
+  },
+  "eip155:42161/erc20:0x429fed88f10285e61b12bdf00848315fbdfcc341": {
+    "assetId": "eip155:42161/erc20:0x429fed88f10285e61b12bdf00848315fbdfcc341",
+    "chainId": "eip155:42161",
+    "name": "THORWallet DEX on Arbitrum One",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/21843/thumb/tgt_logo.png?1696521198",
+    "symbol": "TGT",
+    "explorer": "https://arbiscan.io",
+    "explorerAddressLink": "https://arbiscan.io/address/",
+    "explorerTxLink": "https://arbiscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x108a850856db3f85d0269a2693d896b394c80325"
   },
   "eip155:42161/erc20:0x431402e8b9de9aa016c743880e04e517074d8cec": {
     "assetId": "eip155:42161/erc20:0x431402e8b9de9aa016c743880e04e517074d8cec",
@@ -83359,7 +83023,7 @@
     "chainId": "eip155:42161",
     "name": "Brightpool",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#246CDC",
     "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAADAFBMVEUtN0gmadj///8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABoAqzAAABAHRSTlP/////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf6K/dgAAQItJREFUeNoBgEB/vwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAQEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAQEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMAAAAAAAAAAAACAgICAgICAwMDAwMDAwMDAwMDAwMDAwMDAwMDAgICAgICAgEBAQEBAQECAgICAgICAwMDAwMDAwMDAwMDAwMDAwMDAwMDAgICAgICAgEBAQEBAQEBAwMDAwMDAwMDAwMDAwICAgICAgIDAwMDAwMDAwMDAwMDAwMAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAgICAgMAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAAMDAwMDAwMAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAAMDAwMDAwMAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwMDAwMDAwMDAwMDAwMDAwMDAwMDAgICAgICAgAAAAAAAAACAgICAgICAwMDAwMDAwICAgICAgIDAwMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAICAgICAgIDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAICAgICAgIDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAICAgICAgIDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAICAgICAgIDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQAAAgICAgICAgMAAAAAAAACAgICAgICAwAAAAAAAAICAgICAgIDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAICAgICAgIDAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAADAwMDAwMCAgICAgICAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAACAgICAgICAwEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQICAgICAgIDAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAQMDAwMDAwMBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAwMDAwMDAgICAgICAgEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgAAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMAAAAAAAAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAwEBAQEBAQEBAQEBAQECAgICAgICAwAAAAAAAAAAAAAAAAAAAAAAAAEBAgICAgICAgMBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgMAAAAAAAAAAAAAAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwEBAQEBAQEBAQEBAQEBAwMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAEBAQMDAwMDAwMBAQEBAQEBAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFmwMVUqAubEAAAAAElFTkSuQmCC",
     "symbol": "BRI",
     "explorer": "https://arbiscan.io",
@@ -84005,6 +83669,18 @@
     "explorerAddressLink": "https://arbiscan.io/address/",
     "explorerTxLink": "https://arbiscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xaf5191b0de278c7286d6c7cc6ab6bb8a73ba2cd6"
+  },
+  "eip155:42161/erc20:0x66e535e8d2ebf13f49f3d49e5c50395a97c137b1": {
+    "assetId": "eip155:42161/erc20:0x66e535e8d2ebf13f49f3d49e5c50395a97c137b1",
+    "chainId": "eip155:42161",
+    "name": "Molten on Arbitrum One",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36726/thumb/moltenmesh.png?1712147407",
+    "symbol": "MOLTEN",
+    "explorer": "https://arbiscan.io",
+    "explorerAddressLink": "https://arbiscan.io/address/",
+    "explorerTxLink": "https://arbiscan.io/tx/"
   },
   "eip155:42161/erc20:0x6740acb82ac5c63a7ad2397ee1faed7c788f5f8c": {
     "assetId": "eip155:42161/erc20:0x6740acb82ac5c63a7ad2397ee1faed7c788f5f8c",
@@ -85403,7 +85079,7 @@
   "eip155:42161/erc20:0x95146881b86b3ee99e63705ec87afe29fcc044d9": {
     "assetId": "eip155:42161/erc20:0x95146881b86b3ee99e63705ec87afe29fcc044d9",
     "chainId": "eip155:42161",
-    "name": "Vertex Protocol",
+    "name": "Vertex",
     "precision": 18,
     "color": "#C0A0E2",
     "icon": "https://assets.coingecko.com/coins/images/27927/thumb/vrtx.png?1696526947",
@@ -85466,7 +85142,7 @@
     "chainId": "eip155:42161",
     "name": "Pingu Exchange",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#0454F4",
     "icon": "https://assets.coingecko.com/coins/images/34790/thumb/icon_primary.png?1706030846",
     "symbol": "PINGU",
     "explorer": "https://arbiscan.io",
@@ -85936,7 +85612,7 @@
     "chainId": "eip155:42161",
     "name": "LumiTerra Totem 404",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#5D514F",
     "icon": "https://assets.coingecko.com/coins/images/36209/thumb/Totem_Token_ICON.png?1710835365",
     "symbol": "LTM04",
     "explorer": "https://arbiscan.io",
@@ -87567,7 +87243,7 @@
     "chainId": "eip155:42161",
     "name": "Parifi USDC",
     "precision": 6,
-    "color": "#FFFFFF",
+    "color": "#AAAAB0",
     "icon": "https://assets.coingecko.com/coins/images/36645/thumb/pfusdc.691a32ec_1.png?1712035948",
     "symbol": "PFUSDC",
     "explorer": "https://arbiscan.io",
@@ -88094,7 +87770,7 @@
     "chainId": "eip155:42161",
     "name": "Space Catch",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#9EAAF4",
     "icon": "https://assets.coingecko.com/coins/images/36638/thumb/SpaceCatch_-_First_AR___Move-to-Earn_game_on_ARB.png?1712030395",
     "symbol": "CATCH",
     "explorer": "https://arbiscan.io",
@@ -88298,6 +87974,19 @@
     "explorerTxLink": "https://arbiscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xff56cc6b1e6ded347aa0b7676c85ab0b3d08b0fa"
   },
+  "eip155:42161/erc20:0xf42e2b8bc2af8b110b65be98db1321b1ab8d44f5": {
+    "assetId": "eip155:42161/erc20:0xf42e2b8bc2af8b110b65be98db1321b1ab8d44f5",
+    "chainId": "eip155:42161",
+    "name": "Donut on Arbitrum One",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/7538/thumb/Donut.png?1696507804",
+    "symbol": "DONUT",
+    "explorer": "https://arbiscan.io",
+    "explorerAddressLink": "https://arbiscan.io/address/",
+    "explorerTxLink": "https://arbiscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xc0f9bd5fa5698b6505f643900ffa515ea5df54a9"
+  },
   "eip155:42161/erc20:0xf4bd09b048248876e39fcf2e0cdf1aee1240a9d2": {
     "assetId": "eip155:42161/erc20:0xf4bd09b048248876e39fcf2e0cdf1aee1240a9d2",
     "chainId": "eip155:42161",
@@ -88334,6 +88023,19 @@
     "explorer": "https://arbiscan.io",
     "explorerAddressLink": "https://arbiscan.io/address/",
     "explorerTxLink": "https://arbiscan.io/tx/"
+  },
+  "eip155:42161/erc20:0xf525e73bdeb4ac1b0e741af3ed8a8cbb43ab0756": {
+    "assetId": "eip155:42161/erc20:0xf525e73bdeb4ac1b0e741af3ed8a8cbb43ab0756",
+    "chainId": "eip155:42161",
+    "name": "KiboShib on Arbitrum One",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/29335/thumb/foto_no_exif_%2811%29%282%29_%281%29.png?1696528285",
+    "symbol": "KIBSHI",
+    "explorer": "https://arbiscan.io",
+    "explorerAddressLink": "https://arbiscan.io/address/",
+    "explorerTxLink": "https://arbiscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x02e7f808990638e9e67e1f00313037ede2362361"
   },
   "eip155:42161/erc20:0xf5a27e55c748bcddbfea5477cb9ae924f0f7fd2e": {
     "assetId": "eip155:42161/erc20:0xf5a27e55c748bcddbfea5477cb9ae924f0f7fd2e",
@@ -88623,7 +88325,7 @@
     "chainId": "eip155:42161",
     "name": "escrowed PRF",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#D3E1F1",
     "icon": "https://assets.coingecko.com/coins/images/36646/thumb/esprf_200x200.png?1712037087",
     "symbol": "ESPRF",
     "explorer": "https://arbiscan.io",
@@ -90600,7 +90302,7 @@
     "chainId": "eip155:43114",
     "name": "Chimera",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#2D2B24",
     "icon": "https://assets.coingecko.com/coins/images/36499/thumb/CULT.png?1711617137",
     "symbol": "CULT",
     "explorer": "https://snowtrace.dev",
@@ -91123,18 +90825,6 @@
     "explorerTxLink": "https://snowtrace.dev/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x47b9f01b16e9c9cb99191dca68c9cc5bf6403957"
   },
-  "eip155:43114/erc20:0x72cb10c6bfa5624dd07ef608027e366bd690048f": {
-    "assetId": "eip155:43114/erc20:0x72cb10c6bfa5624dd07ef608027e366bd690048f",
-    "chainId": "eip155:43114",
-    "name": "DeFi Kingdoms",
-    "precision": 18,
-    "color": "#D4E47C",
-    "icon": "https://assets.coingecko.com/coins/images/18570/thumb/jewel_token_x2.png?1702076846",
-    "symbol": "JEWEL",
-    "explorer": "https://snowtrace.dev",
-    "explorerAddressLink": "https://snowtrace.dev/address/",
-    "explorerTxLink": "https://snowtrace.dev/tx/"
-  },
   "eip155:43114/erc20:0x73178fceb736a9d6c1a9ef1fe413f09cba2d4a68": {
     "assetId": "eip155:43114/erc20:0x73178fceb736a9d6c1a9ef1fe413f09cba2d4a68",
     "chainId": "eip155:43114",
@@ -91264,6 +90954,18 @@
     "color": "#371C2D",
     "icon": "https://assets.coingecko.com/coins/images/24296/thumb/FLY.png?1696523478",
     "symbol": "FLY",
+    "explorer": "https://snowtrace.dev",
+    "explorerAddressLink": "https://snowtrace.dev/address/",
+    "explorerTxLink": "https://snowtrace.dev/tx/"
+  },
+  "eip155:43114/erc20:0x7979871595b80433183950ab6c6457752b585805": {
+    "assetId": "eip155:43114/erc20:0x7979871595b80433183950ab6c6457752b585805",
+    "chainId": "eip155:43114",
+    "name": "MetaDOS",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/34326/thumb/Transparent_200x200.png?1705088272",
+    "symbol": "SECOND",
     "explorer": "https://snowtrace.dev",
     "explorerAddressLink": "https://snowtrace.dev/address/",
     "explorerTxLink": "https://snowtrace.dev/tx/"
@@ -92257,11 +91959,11 @@
   "eip155:43114/erc20:0xa7d7079b0fead91f3e65f86e8915cb59c1a4c664": {
     "assetId": "eip155:43114/erc20:0xa7d7079b0fead91f3e65f86e8915cb59c1a4c664",
     "chainId": "eip155:43114",
-    "name": "Aave v2 USDC on Avalanche",
+    "name": "Avalanche Bridged USDC  Avalanche ",
     "precision": 6,
     "color": "#2C78CD",
-    "icon": "https://assets.coingecko.com/coins/images/14318/thumb/aUSDC.e260d492.png?1696514006",
-    "symbol": "AUSDC",
+    "icon": "https://assets.coingecko.com/coins/images/23263/thumb/3408.png?1696522483",
+    "symbol": "USDCE",
     "explorer": "https://snowtrace.dev",
     "explorerAddressLink": "https://snowtrace.dev/address/",
     "explorerTxLink": "https://snowtrace.dev/tx/",
@@ -95193,7 +94895,7 @@
     "chainId": "eip155:56",
     "name": "Nami Frame Futures",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#1C6CD4",
     "icon": "https://assets.coingecko.com/coins/images/36536/thumb/NAO_200x200.png?1711706267",
     "symbol": "NAO",
     "explorer": "https://bscscan.com",
@@ -96011,7 +95713,7 @@
     "chainId": "eip155:56",
     "name": "ZIY N SAS",
     "precision": 8,
-    "color": "#FFFFFF",
+    "color": "#050505",
     "icon": "https://assets.coingecko.com/coins/images/36616/thumb/icon.png?1711976537",
     "symbol": "ION",
     "explorer": "https://bscscan.com",
@@ -100039,7 +99741,7 @@
     "chainId": "eip155:56",
     "name": "Metaverse VR",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#153B7C",
     "icon": "https://assets.coingecko.com/coins/images/23437/thumb/cmc3.png?1696522650",
     "symbol": "MEVR",
     "explorer": "https://bscscan.com",
@@ -100116,6 +99818,18 @@
     "color": "#CACACA",
     "icon": "https://assets.coingecko.com/coins/images/29651/thumb/Nero_Black_200x200.png?1696528587",
     "symbol": "NPT",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0x2416092f143378750bb29b79ed961ab195cceea5": {
+    "assetId": "eip155:56/bep20:0x2416092f143378750bb29b79ed961ab195cceea5",
+    "chainId": "eip155:56",
+    "name": "Renzo Restaked ETH on BNB Smart Chain",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/34753/thumb/eth_renzo_logo_%281%29.png?1705956747",
+    "symbol": "EZETH",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -100480,6 +100194,18 @@
     "color": "#E0EAF3",
     "icon": "https://assets.coingecko.com/coins/images/19739/thumb/13702.png?1696519163",
     "symbol": "STEMX",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0x267e0c7456df5254492127ea7b2e14e556b492b8": {
+    "assetId": "eip155:56/bep20:0x267e0c7456df5254492127ea7b2e14e556b492b8",
+    "chainId": "eip155:56",
+    "name": "RocketX Exchange on BNB Smart Chain",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/14728/thumb/avatar-correct-size-official.png?1696514397",
+    "symbol": "RVF",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -100867,6 +100593,18 @@
     "color": "#2C2C34",
     "icon": "https://assets.coingecko.com/coins/images/27604/thumb/22000.png?1696526635",
     "symbol": "PALM",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0x29838b8c8b7cd6f0698c2fd6feaf0363d2cb6da1": {
+    "assetId": "eip155:56/bep20:0x29838b8c8b7cd6f0698c2fd6feaf0363d2cb6da1",
+    "chainId": "eip155:56",
+    "name": "Trex20",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36613/thumb/Trex20_Logo_token.png?1712105764",
+    "symbol": "TX20",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -101452,6 +101190,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0x2d3b329aed5d62945f35104cb73514f507929841": {
+    "assetId": "eip155:56/bep20:0x2d3b329aed5d62945f35104cb73514f507929841",
+    "chainId": "eip155:56",
+    "name": "TreasureTV",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36320/thumb/IMG_20240321_082936_435.jpg?1711093111",
+    "symbol": "USDTV",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0x2d5c9167fdd5c068c8fcb8992e6af639b42fbf70": {
     "assetId": "eip155:56/bep20:0x2d5c9167fdd5c068c8fcb8992e6af639b42fbf70",
     "chainId": "eip155:56",
@@ -101653,7 +101403,7 @@
     "chainId": "eip155:56",
     "name": "UPUP TOKEN",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#C9DC4C",
     "icon": "https://assets.coingecko.com/coins/images/36525/thumb/IMG_20240327_074319_906.jpg?1711700412",
     "symbol": "UPUP",
     "explorer": "https://bscscan.com",
@@ -102022,7 +101772,7 @@
     "chainId": "eip155:56",
     "name": "QnA3 AI",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#8070ED",
     "icon": "https://assets.coingecko.com/coins/images/36021/thumb/K2_1024.png?1710345392",
     "symbol": "GPT",
     "explorer": "https://bscscan.com",
@@ -103342,6 +103092,18 @@
     "color": "#111111",
     "icon": "https://assets.coingecko.com/coins/images/28030/thumb/bbc.png?1696527045",
     "symbol": "BBC",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0x37fe635d1e25b2f7276c1b9dbbcc7b087f80c050": {
+    "assetId": "eip155:56/bep20:0x37fe635d1e25b2f7276c1b9dbbcc7b087f80c050",
+    "chainId": "eip155:56",
+    "name": "OciCat Token",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36556/thumb/OCICAT.jpg?1711899902",
+    "symbol": "OCICAT",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -105852,6 +105614,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0x48f8cf80dbe25d132e0877c8caff1d605a46f4e5": {
+    "assetId": "eip155:56/bep20:0x48f8cf80dbe25d132e0877c8caff1d605a46f4e5",
+    "chainId": "eip155:56",
+    "name": "OSSChain on BNB Smart Chain",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/34301/thumb/OSS.png?1712105500",
+    "symbol": "OSS",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0x49074051ad996828504d7f719fc5769ac942220d": {
     "assetId": "eip155:56/bep20:0x49074051ad996828504d7f719fc5769ac942220d",
     "chainId": "eip155:56",
@@ -107713,7 +107487,7 @@
     "chainId": "eip155:56",
     "name": "Ankr Staked BNB",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#FBEA1C",
     "icon": "https://assets.coingecko.com/coins/images/28451/thumb/ankrBNB.png?1696527446",
     "symbol": "ANKRBNB",
     "explorer": "https://bscscan.com",
@@ -111555,9 +111329,9 @@
     "chainId": "eip155:56",
     "name": "ALITA",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#6268C0",
     "icon": "https://assets.coingecko.com/coins/images/36641/thumb/photo_2024-03-26_10-18-51.png?1712033931",
-    "symbol": "ALITA",
+    "symbol": "ALME",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -112490,18 +112264,6 @@
     "explorerTxLink": "https://bscscan.com/tx/",
     "relatedAssetKey": "eip155:56/bep20:0x6e9730ecffbed43fd876a264c982e254ef05a0de"
   },
-  "eip155:56/bep20:0x6e9a1428798ff011e2cf369b129630f686232784": {
-    "assetId": "eip155:56/bep20:0x6e9a1428798ff011e2cf369b129630f686232784",
-    "chainId": "eip155:56",
-    "name": "Koubek",
-    "precision": 15,
-    "color": "#4CE47C",
-    "icon": "https://assets.coingecko.com/coins/images/32039/thumb/koubek_logo_coingecko_2023.png?1696530836",
-    "symbol": "KBK",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0x6ea4c4698697b1827bb14be72cd986487c73fe8f": {
     "assetId": "eip155:56/bep20:0x6ea4c4698697b1827bb14be72cd986487c73fe8f",
     "chainId": "eip155:56",
@@ -112749,7 +112511,7 @@
     "chainId": "eip155:56",
     "name": "Motorcoin",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#151821",
     "icon": "https://assets.coingecko.com/coins/images/35672/thumb/icon.png?1709488535",
     "symbol": "MTRC",
     "explorer": "https://bscscan.com",
@@ -114055,18 +113817,6 @@
     "color": "#F9ECD2",
     "icon": "https://assets.coingecko.com/coins/images/18881/thumb/CURE-v2-square.png?1696518340",
     "symbol": "CURE",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0x76d99ef970711d5e25a940c2b80933911425757a": {
-    "assetId": "eip155:56/bep20:0x76d99ef970711d5e25a940c2b80933911425757a",
-    "chainId": "eip155:56",
-    "name": "Calcium  BSC ",
-    "precision": 18,
-    "color": "#A08D58",
-    "icon": "https://assets.coingecko.com/coins/images/32059/thumb/photo_2023-09-29_15.49.49.jpeg?1696530856",
-    "symbol": "CAL",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -115975,7 +115725,7 @@
     "chainId": "eip155:56",
     "name": "DecentraCloud",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#EEF3F5",
     "icon": "https://assets.coingecko.com/coins/images/36582/thumb/dcp.jpeg?1711945447",
     "symbol": "DCLOUD",
     "explorer": "https://bscscan.com",
@@ -116110,7 +115860,7 @@
     "chainId": "eip155:56",
     "name": "Kylacoin",
     "precision": 12,
-    "color": "#FFFFFF",
+    "color": "#C613BC",
     "icon": "https://assets.coingecko.com/coins/images/30654/thumb/bitcoin.png?1696529524",
     "symbol": "KCN",
     "explorer": "https://bscscan.com",
@@ -116628,19 +116378,6 @@
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0x872a34ebb2d54af86827810eebc7b9dc6b2144aa": {
-    "assetId": "eip155:56/bep20:0x872a34ebb2d54af86827810eebc7b9dc6b2144aa",
-    "chainId": "eip155:56",
-    "name": "RocketX Exchange on BNB Smart Chain",
-    "precision": 18,
-    "color": "#861FDD",
-    "icon": "https://assets.coingecko.com/coins/images/14728/thumb/avatar-correct-size-official.png?1696514397",
-    "symbol": "RVF",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xdc8af07a7861bedd104b8093ae3e9376fc8596d2"
   },
   "eip155:56/bep20:0x872d068c25511be88c1f5990c53eeffcdf46c9b4": {
     "assetId": "eip155:56/bep20:0x872d068c25511be88c1f5990c53eeffcdf46c9b4",
@@ -119597,18 +119334,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0x9906dbded3dbf64a1f69b6e89a5c9f2e94d12a79": {
-    "assetId": "eip155:56/bep20:0x9906dbded3dbf64a1f69b6e89a5c9f2e94d12a79",
-    "chainId": "eip155:56",
-    "name": "TreasureTV",
-    "precision": 18,
-    "color": "#3D7463",
-    "icon": "https://assets.coingecko.com/coins/images/36320/thumb/IMG_20240321_082936_435.jpg?1711093111",
-    "symbol": "TTV",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0x991bb6093fa735d27cd1444b2ad8fdd95876fed5": {
     "assetId": "eip155:56/bep20:0x991bb6093fa735d27cd1444b2ad8fdd95876fed5",
     "chainId": "eip155:56",
@@ -120176,7 +119901,7 @@
     "chainId": "eip155:56",
     "name": "Playbux",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#0C080A",
     "icon": "https://assets.coingecko.com/coins/images/36656/thumb/playbux.jpeg?1712042088",
     "symbol": "PBUX",
     "explorer": "https://bscscan.com",
@@ -120715,6 +120440,18 @@
     "explorerTxLink": "https://bscscan.com/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xee06a81a695750e71a662b51066f2c74cf4478a0"
   },
+  "eip155:56/bep20:0xa00e5306902c3fddace62bdf391907753c941050": {
+    "assetId": "eip155:56/bep20:0xa00e5306902c3fddace62bdf391907753c941050",
+    "chainId": "eip155:56",
+    "name": "Flork BNB",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36697/thumb/flork.jpg?1712117274",
+    "symbol": "FLORK",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0xa01000c52b234a92563ba61e5649b7c76e1ba0f3": {
     "assetId": "eip155:56/bep20:0xa01000c52b234a92563ba61e5649b7c76e1ba0f3",
     "chainId": "eip155:56",
@@ -120733,7 +120470,7 @@
     "chainId": "eip155:56",
     "name": "BOOK OF DOGE MEMES",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#4D5433",
     "icon": "https://assets.coingecko.com/coins/images/36496/thumb/rsz_1711014790052-1bb87d41d15fe27b500a4bfcde01bb0e.png?1711616412",
     "symbol": "BOMEDOGE",
     "explorer": "https://bscscan.com",
@@ -124230,7 +123967,7 @@
     "chainId": "eip155:56",
     "name": "Senspark",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#DE441C",
     "icon": "https://assets.coingecko.com/coins/images/25033/thumb/Senspark_logo_200_x_200.png?1696524185",
     "symbol": "SEN",
     "explorer": "https://bscscan.com",
@@ -124255,7 +123992,7 @@
     "chainId": "eip155:56",
     "name": "Shibaqua",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#2391D5",
     "icon": "https://assets.coingecko.com/coins/images/36661/thumb/cmc.png?1712042983",
     "symbol": "SHIB",
     "explorer": "https://bscscan.com",
@@ -124880,6 +124617,18 @@
     "color": "#348D95",
     "icon": "https://assets.coingecko.com/coins/images/2687/thumb/Zilliqa-logo.png?1696503475",
     "symbol": "ZIL",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0xb88af3f097e12e6509bc47ff3654ba7cc0716ac0": {
+    "assetId": "eip155:56/bep20:0xb88af3f097e12e6509bc47ff3654ba7cc0716ac0",
+    "chainId": "eip155:56",
+    "name": "Howcat",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36722/thumb/1000009942.png?1712131452",
+    "symbol": "HCAT",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -126892,7 +126641,7 @@
     "chainId": "eip155:56",
     "name": "Dogemob",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#C6A480",
     "icon": "https://assets.coingecko.com/coins/images/36571/thumb/photo_2024-03-14_12-31-16-removebg-preview_-_Fixed_Marco_%281%29.png?1711937001",
     "symbol": "DOGEMOB",
     "explorer": "https://bscscan.com",
@@ -127701,6 +127450,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0xc9ac219c6a3eb0e0acbb5911099c6a79d29f585d": {
+    "assetId": "eip155:56/bep20:0xc9ac219c6a3eb0e0acbb5911099c6a79d29f585d",
+    "chainId": "eip155:56",
+    "name": "CATEX",
+    "precision": 9,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36727/thumb/catex200-200.png?1712149802",
+    "symbol": "CATEX",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0xc9ad37e9baf41377540df5a77831db98c1915128": {
     "assetId": "eip155:56/bep20:0xc9ad37e9baf41377540df5a77831db98c1915128",
     "chainId": "eip155:56",
@@ -128083,7 +127844,7 @@
     "chainId": "eip155:56",
     "name": "R Games",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#090A0A",
     "icon": "https://assets.coingecko.com/coins/images/36501/thumb/2023-04-20_11.42.52.jpg?1711618565",
     "symbol": "RGAME",
     "explorer": "https://bscscan.com",
@@ -129512,6 +129273,18 @@
     "color": "#206110",
     "icon": "https://assets.coingecko.com/coins/images/34560/thumb/DeChat_Logo_200_x_200.png?1705382843",
     "symbol": "DECHAT",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0xd6a540543327b5a4f2223f123640932ee3c6c583": {
+    "assetId": "eip155:56/bep20:0xd6a540543327b5a4f2223f123640932ee3c6c583",
+    "chainId": "eip155:56",
+    "name": "Lyncoin",
+    "precision": 8,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/33090/thumb/bitcoin.png?1700603002",
+    "symbol": "LCN",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -132955,18 +132728,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0xec1270d291c6c0448660bde2f74a674a5c303e3b": {
-    "assetId": "eip155:56/bep20:0xec1270d291c6c0448660bde2f74a674a5c303e3b",
-    "chainId": "eip155:56",
-    "name": "Noahswap",
-    "precision": 8,
-    "color": "#66DE46",
-    "icon": "https://assets.coingecko.com/coins/images/32043/thumb/Noahswap_Token.png?1696530840",
-    "symbol": "NOAH",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0xec15a508a187e8ddfe572a5423faa82bbdd65120": {
     "assetId": "eip155:56/bep20:0xec15a508a187e8ddfe572a5423faa82bbdd65120",
     "chainId": "eip155:56",
@@ -133439,7 +133200,7 @@
     "chainId": "eip155:56",
     "name": "BullcoinBSC",
     "precision": 18,
-    "color": "#FFFFFF",
+    "color": "#F3F7F4",
     "icon": "https://assets.coingecko.com/coins/images/36521/thumb/20240321-162557.jpg?1711696036",
     "symbol": "BULL",
     "explorer": "https://bscscan.com",
@@ -134470,7 +134231,7 @@
     "chainId": "eip155:56",
     "name": "Affinity",
     "precision": 9,
-    "color": "#FFFFFF",
+    "color": "#1C1917",
     "icon": "https://assets.coingecko.com/coins/images/27345/thumb/YPtUpB2I_400x400.jpeg?1696526392",
     "symbol": "AFNTY",
     "explorer": "https://bscscan.com",
@@ -135073,6 +134834,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0xf8aefcd2d5b21b3ab4739f190e46a773fb623900": {
+    "assetId": "eip155:56/bep20:0xf8aefcd2d5b21b3ab4739f190e46a773fb623900",
+    "chainId": "eip155:56",
+    "name": "Ancient World",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36716/thumb/TAI.png?1712128361",
+    "symbol": "TAI",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0xf8bacadc39f2bfe86df4c48a1e87c9aa89d7d018": {
     "assetId": "eip155:56/bep20:0xf8bacadc39f2bfe86df4c48a1e87c9aa89d7d018",
     "chainId": "eip155:56",
@@ -135129,18 +134902,6 @@
     "color": "#C2B07A",
     "icon": "https://assets.coingecko.com/coins/images/29705/thumb/200x200.jpg?1696528637",
     "symbol": "RABBIT",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0xf9114498b7f38f3337d6295a3a0f3edf8da71326": {
-    "assetId": "eip155:56/bep20:0xf9114498b7f38f3337d6295a3a0f3edf8da71326",
-    "chainId": "eip155:56",
-    "name": "DEXO",
-    "precision": 18,
-    "color": "#3554D3",
-    "icon": "https://assets.coingecko.com/coins/images/28506/thumb/DEXO.png?1696527499",
-    "symbol": "DEXO",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -136111,6 +135872,18 @@
     "color": "#1E8980",
     "icon": "https://assets.coingecko.com/coins/images/16471/thumb/horizontal-standard-black.png?1696516066",
     "symbol": "BLP",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0xfe1d8816a1c4431f14cdf1d20e3e0c3812dce3e0": {
+    "assetId": "eip155:56/bep20:0xfe1d8816a1c4431f14cdf1d20e3e0c3812dce3e0",
+    "chainId": "eip155:56",
+    "name": "PEPEBNBS",
+    "precision": 18,
+    "color": "#FFFFFF",
+    "icon": "https://assets.coingecko.com/coins/images/36738/thumb/sGJ2vvXp_400x400.jpeg?1712210137",
+    "symbol": "PEPEBNBS",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
