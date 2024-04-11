@@ -28368,8 +28368,7 @@
     "symbol": "WPC",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/",
-    "relatedAssetKey": "eip155:56/bep20:0x6f620ec89b8479e97a6985792d0c64f237566746"
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x6f80310ca7f2c654691d1383149fa1a57d8ab1f8": {
     "assetId": "eip155:1/erc20:0x6f80310ca7f2c654691d1383149fa1a57d8ab1f8",
@@ -63974,8 +63973,7 @@
     "symbol": "WPC",
     "explorer": "https://optimistic.etherscan.io",
     "explorerAddressLink": "https://optimistic.etherscan.io/address/",
-    "explorerTxLink": "https://optimistic.etherscan.io/tx/",
-    "relatedAssetKey": "eip155:56/bep20:0x6f620ec89b8479e97a6985792d0c64f237566746"
+    "explorerTxLink": "https://optimistic.etherscan.io/tx/"
   },
   "eip155:10/erc20:0x6f748fd65d7c71949ba6641b3248c4c191f3b322": {
     "assetId": "eip155:10/erc20:0x6f748fd65d7c71949ba6641b3248c4c191f3b322",
@@ -112483,8 +112481,7 @@
     "symbol": "WPC",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/",
-    "relatedAssetKey": "eip155:56/bep20:0x6f620ec89b8479e97a6985792d0c64f237566746"
+    "explorerTxLink": "https://bscscan.com/tx/"
   },
   "eip155:56/bep20:0x6f64cc61d0d5542e40e6f2828cbdda84507d214d": {
     "assetId": "eip155:56/bep20:0x6f64cc61d0d5542e40e6f2828cbdda84507d214d",
