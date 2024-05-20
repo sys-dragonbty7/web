@@ -22226,8 +22226,7 @@
     "symbol": "WUSDM",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0x57f5e098cad7a3d1eed53991d4d66c45c9af7812"
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x58002a6b6e659a16de9f02f529b10536e307b0d9": {
     "assetId": "eip155:1/erc20:0x58002a6b6e659a16de9f02f529b10536e307b0d9",
@@ -71432,8 +71431,7 @@
     "symbol": "WUSDM",
     "explorer": "https://polygonscan.com/",
     "explorerAddressLink": "https://polygonscan.com/address/",
-    "explorerTxLink": "https://polygonscan.com/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0x57f5e098cad7a3d1eed53991d4d66c45c9af7812"
+    "explorerTxLink": "https://polygonscan.com/tx/"
   },
   "eip155:137/erc20:0x57fcbd6503c8be3b1abad191bc7799ef414a5b31": {
     "assetId": "eip155:137/erc20:0x57fcbd6503c8be3b1abad191bc7799ef414a5b31",
