@@ -132008,8 +132008,7 @@
     "symbol": "SWAP",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xcc4304a31d09258b0029ea7fe63d032f52e44efe"
+    "explorerTxLink": "https://bscscan.com/tx/"
   },
   "eip155:56/bep20:0x824a50df33ac1b41afc52f4194e2e8356c17c3ac": {
     "assetId": "eip155:56/bep20:0x824a50df33ac1b41afc52f4194e2e8356c17c3ac",
