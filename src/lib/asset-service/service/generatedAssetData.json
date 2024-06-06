@@ -1005,7 +1005,8 @@
     "symbol": "USDEBT",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x00c5ca160a968f47e7272a0cfcda36428f386cb6"
   },
   "eip155:1/erc20:0x00c83aecc790e8a4453e5dd3b0b4b3680501a7a7": {
     "assetId": "eip155:1/erc20:0x00c83aecc790e8a4453e5dd3b0b4b3680501a7a7",
@@ -8112,7 +8113,8 @@
     "symbol": "ISK",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x17d2628d30f8e9e966c9ba831c9b9b01ea8ea75c"
   },
   "eip155:1/erc20:0x17ea59ff0cb6e84238af8506d4a29172a990a601": {
     "assetId": "eip155:1/erc20:0x17ea59ff0cb6e84238af8506d4a29172a990a601",
@@ -8885,7 +8887,8 @@
     "symbol": "PUBLX",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x1a6658f40e51b372e593b7d2144c1402d5cf33e8"
   },
   "eip155:1/erc20:0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db": {
     "assetId": "eip155:1/erc20:0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db",
@@ -9653,7 +9656,8 @@
     "symbol": "KOMPETE",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x1e0b2992079b620aa13a7c2e7c88d2e1e18e46e9"
   },
   "eip155:1/erc20:0x1e18821e69b9faa8e6e75dffe54e7e25754beda0": {
     "assetId": "eip155:1/erc20:0x1e18821e69b9faa8e6e75dffe54e7e25754beda0",
@@ -11013,7 +11017,8 @@
     "symbol": "PRO",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x226bb599a12c826476e3a771454697ea52e9e220"
   },
   "eip155:1/erc20:0x226d6d842d49b4d757bef1632053a198d5d9c8aa": {
     "assetId": "eip155:1/erc20:0x226d6d842d49b4d757bef1632053a198d5d9c8aa",
@@ -14140,7 +14145,8 @@
     "symbol": "WASSIE",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x2c95d751da37a5c1d9c5a7fd465c1d50f3d96160"
   },
   "eip155:1/erc20:0x2c974b2d0ba1716e644c1fc59982a89ddd2ff724": {
     "assetId": "eip155:1/erc20:0x2c974b2d0ba1716e644c1fc59982a89ddd2ff724",
@@ -15658,7 +15664,8 @@
     "symbol": "RSR",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x320623b8e4ff03373931769a31fc52a4e78b5d70"
   },
   "eip155:1/erc20:0x3209d14ff61766359e64aceff91877cec2ad968e": {
     "assetId": "eip155:1/erc20:0x3209d14ff61766359e64aceff91877cec2ad968e",
@@ -31055,7 +31062,8 @@
     "symbol": "GNUS",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:8453/erc20:0x614577036f0a024dbc1c88ba616b394dd65d105a"
   },
   "eip155:1/erc20:0x614d7f40701132e25fe6fc17801fbd34212d2eda": {
     "assetId": "eip155:1/erc20:0x614d7f40701132e25fe6fc17801fbd34212d2eda",
@@ -39644,7 +39652,8 @@
     "symbol": "IYKYK",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x7cb683151a83c2b10a30cbb003cda9996228a2ba"
   },
   "eip155:1/erc20:0x7cc97bf17c5adabe25f9d19d15a1ec8a1ad65f14": {
     "assetId": "eip155:1/erc20:0x7cc97bf17c5adabe25f9d19d15a1ec8a1ad65f14",
@@ -40431,7 +40440,8 @@
     "symbol": "WMC",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x7fd4d7737597e7b4ee22acbf8d94362343ae0a79"
   },
   "eip155:1/erc20:0x7fdeb46b3a0916630f36e886d675602b1007fcbb": {
     "assetId": "eip155:1/erc20:0x7fdeb46b3a0916630f36e886d675602b1007fcbb",
@@ -44870,7 +44880,8 @@
     "symbol": "NPC",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x8ed97a637a790be1feff5e888d43629dc05408f6"
   },
   "eip155:1/erc20:0x8edc62648236c20e528adb675ad3f3047697186f": {
     "assetId": "eip155:1/erc20:0x8edc62648236c20e528adb675ad3f3047697186f",
@@ -47561,7 +47572,8 @@
     "symbol": "ACBETH",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x977b6fc5de62598b08c85ac8cf2b745874e8b78c"
   },
   "eip155:1/erc20:0x977c5fcf7a552d38adcde4f41025956855497c6d": {
     "assetId": "eip155:1/erc20:0x977c5fcf7a552d38adcde4f41025956855497c6d",
@@ -48473,7 +48485,8 @@
     "symbol": "EVERY",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x9afa9999e45484adf5d8eed8d9dfe0693bacd838"
   },
   "eip155:1/erc20:0x9afb950948c2370975fb91a441f36fdc02737cd4": {
     "assetId": "eip155:1/erc20:0x9afb950948c2370975fb91a441f36fdc02737cd4",
@@ -50565,7 +50578,8 @@
     "symbol": "EUSD",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xa0d69e286b938e21cbf7e51d71f6a4c8918f482f"
   },
   "eip155:1/erc20:0xa0dd6dd7775e93eb842db0aa142c9c581031ed3b": {
     "assetId": "eip155:1/erc20:0xa0dd6dd7775e93eb842db0aa142c9c581031ed3b",
@@ -53764,7 +53778,8 @@
     "symbol": "MOG",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xaaee1a9723aadb7afa2810263653a34ba2c21c7a"
   },
   "eip155:1/erc20:0xaaef88cea01475125522e117bfe45cf32044e238": {
     "assetId": "eip155:1/erc20:0xaaef88cea01475125522e117bfe45cf32044e238",
@@ -53812,7 +53827,8 @@
     "symbol": "QUAD",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xab2a7b5876d707e0126b3a75ef7781c77c8877ee"
   },
   "eip155:1/erc20:0xab2d2f5bc36620a57ec4bb60d6a7df2a847deab5": {
     "assetId": "eip155:1/erc20:0xab2d2f5bc36620a57ec4bb60d6a7df2a847deab5",
@@ -54244,7 +54260,8 @@
     "symbol": "HYUSD",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xacdf0dba4b9839b96221a8487e9ca660a48212be"
   },
   "eip155:1/erc20:0xacf8d5e515ed005655dfefa09c22673a37a7cdee": {
     "assetId": "eip155:1/erc20:0xacf8d5e515ed005655dfefa09c22673a37a7cdee",
@@ -60835,7 +60852,8 @@
     "symbol": "SPOT",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xc1f33e0cf7e40a67375007104b929e49a581bafe"
   },
   "eip155:1/erc20:0xc1f82fb0233aef6eba3890aade50eed4f4b4234c": {
     "assetId": "eip155:1/erc20:0xc1f82fb0233aef6eba3890aade50eed4f4b4234c",
@@ -61466,7 +61484,8 @@
     "symbol": "HOKK",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xc40af1e4fecfa05ce6bab79dcd8b373d2e436c4e"
   },
   "eip155:1/erc20:0xc40f23a3e9613e012944f7957edce97899fa920d": {
     "assetId": "eip155:1/erc20:0xc40f23a3e9613e012944f7957edce97899fa920d",
@@ -63916,7 +63935,8 @@
     "symbol": "SATOSHI",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xcbf4d5efa82e32a9187385480a7c74cb062b956c"
   },
   "eip155:1/erc20:0xcbfef8fdd706cde6f208460f2bf39aa9c785f05d": {
     "assetId": "eip155:1/erc20:0xcbfef8fdd706cde6f208460f2bf39aa9c785f05d",
@@ -65362,7 +65382,8 @@
     "symbol": "RSC",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xd101dcc414f310268c37eeb4cd376ccfa507f571"
   },
   "eip155:1/erc20:0xd109b2a304587569c84308c55465cd9ff0317bfb": {
     "assetId": "eip155:1/erc20:0xd109b2a304587569c84308c55465cd9ff0317bfb",
@@ -70367,7 +70388,8 @@
     "symbol": "SPX",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c"
   },
   "eip155:1/erc20:0xe0fe0440a7121a8815a49de4f15508123c4102e7": {
     "assetId": "eip155:1/erc20:0xe0fe0440a7121a8815a49de4f15508123c4102e7",
@@ -71009,7 +71031,8 @@
     "symbol": "RAIN",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xe3944ab788a60ca266f1eec3c26925b95f6370ad"
   },
   "eip155:1/erc20:0xe3b9cfb8ea8a4f1279fbc28d3e15b4d2d86f18a0": {
     "assetId": "eip155:1/erc20:0xe3b9cfb8ea8a4f1279fbc28d3e15b4d2d86f18a0",
@@ -73135,7 +73158,8 @@
     "symbol": "ELS",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xeb575c45004bd7b61c6a8d3446a62a05a6ce18d8"
   },
   "eip155:1/erc20:0xeb7b5294c79b0369315ed7fe76b52d3108b0a62d": {
     "assetId": "eip155:1/erc20:0xeb7b5294c79b0369315ed7fe76b52d3108b0a62d",
@@ -73373,7 +73397,8 @@
     "symbol": "PRE",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xec213f83defb583af3a000b1c0ada660b1902a0f"
   },
   "eip155:1/erc20:0xec21890967a8ceb3e55a3f79dac4e90673ba3c2e": {
     "assetId": "eip155:1/erc20:0xec21890967a8ceb3e55a3f79dac4e90673ba3c2e",
@@ -73754,7 +73779,8 @@
     "symbol": "OMI",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xed35af169af46a02ee13b9d79eb57d6d68c1749e"
   },
   "eip155:1/erc20:0xed3d4e446a96dc3b181b64b75c3c70da41dc3cbe": {
     "assetId": "eip155:1/erc20:0xed3d4e446a96dc3b181b64b75c3c70da41dc3cbe",
@@ -73863,7 +73889,8 @@
     "symbol": "WAMPL",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xedb171c18ce90b633db442f2a6f72874093b49ef"
   },
   "eip155:1/erc20:0xedb73d4ed90be7a49d06d0d940055e6d181d22fa": {
     "assetId": "eip155:1/erc20:0xedb73d4ed90be7a49d06d0d940055e6d181d22fa",
@@ -77791,7 +77818,8 @@
     "symbol": "DOGEGF",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xfb130d93e49dca13264344966a611dc79a456bc5"
   },
   "eip155:1/erc20:0xfb19075d77a0f111796fb259819830f4780f1429": {
     "assetId": "eip155:1/erc20:0xfb19075d77a0f111796fb259819830f4780f1429",
@@ -83922,7 +83950,8 @@
     "symbol": "GNUS",
     "explorer": "https://polygonscan.com/",
     "explorerAddressLink": "https://polygonscan.com/address/",
-    "explorerTxLink": "https://polygonscan.com/tx/"
+    "explorerTxLink": "https://polygonscan.com/tx/",
+    "relatedAssetKey": "eip155:8453/erc20:0x614577036f0a024dbc1c88ba616b394dd65d105a"
   },
   "eip155:137/erc20:0x1280830f690d0e65195b3c61b028244c3a49f26d": {
     "assetId": "eip155:137/erc20:0x1280830f690d0e65195b3c61b028244c3a49f26d",
@@ -114169,7 +114198,8 @@
     "symbol": "GMR",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
+    "explorerTxLink": "https://bscscan.com/tx/",
+    "relatedAssetKey": "eip155:56/bep20:0x168e3b1746aa249a9b3603b70605924fe255ee1a"
   },
   "eip155:56/bep20:0x16b3e050e9e2f0ac4f1bea1b3e4fdc43d7f062dd": {
     "assetId": "eip155:56/bep20:0x16b3e050e9e2f0ac4f1bea1b3e4fdc43d7f062dd",
@@ -126229,7 +126259,8 @@
     "symbol": "GNUS",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
+    "explorerTxLink": "https://bscscan.com/tx/",
+    "relatedAssetKey": "eip155:8453/erc20:0x614577036f0a024dbc1c88ba616b394dd65d105a"
   },
   "eip155:56/bep20:0x61632b49df5ca20846b3220bfc42bda5e32c81ad": {
     "assetId": "eip155:56/bep20:0x61632b49df5ca20846b3220bfc42bda5e32c81ad",
@@ -152517,7 +152548,8 @@
     "symbol": "YUP",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x69bbc3f8787d573f1bbdd0a5f40c7ba0aee9bcc9"
   },
   "eip155:8453/erc20:0x041fdf3f472d2c8a7ecc458fc3b7f543e6c57ef7": {
     "assetId": "eip155:8453/erc20:0x041fdf3f472d2c8a7ecc458fc3b7f543e6c57ef7",
@@ -152589,7 +152621,8 @@
     "symbol": "GRG",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x4fbb350052bca5417566f188eb2ebce5b19bc964"
   },
   "eip155:8453/erc20:0x09579452bc3872727a5d105f342645792bb8a82b": {
     "assetId": "eip155:8453/erc20:0x09579452bc3872727a5d105f342645792bb8a82b",
@@ -152637,7 +152670,8 @@
     "symbol": "AUSDC",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c"
   },
   "eip155:8453/erc20:0x0a953dd9fc813fefaf6015b804c9dfa0624690c0": {
     "assetId": "eip155:8453/erc20:0x0a953dd9fc813fefaf6015b804c9dfa0624690c0",
@@ -152673,7 +152707,8 @@
     "symbol": "WALLET",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x88800092ff476844f74dc2fc427974bbee2794ae"
   },
   "eip155:8453/erc20:0x0bd4887f7d41b35cd75dff9ffee2856106f86670": {
     "assetId": "eip155:8453/erc20:0x0bd4887f7d41b35cd75dff9ffee2856106f86670",
@@ -152937,7 +152972,8 @@
     "symbol": "PRO",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x226bb599a12c826476e3a771454697ea52e9e220"
   },
   "eip155:8453/erc20:0x19706c142d33376240e418d6385f05691a5fa8e2": {
     "assetId": "eip155:8453/erc20:0x19706c142d33376240e418d6385f05691a5fa8e2",
@@ -153117,7 +153153,8 @@
     "symbol": "RAIN",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xe3944ab788a60ca266f1eec3c26925b95f6370ad"
   },
   "eip155:8453/erc20:0x1f23b787053802108fed5b67cf703f0778aebad8": {
     "assetId": "eip155:8453/erc20:0x1f23b787053802108fed5b67cf703f0778aebad8",
@@ -153201,7 +153238,8 @@
     "symbol": "TBTC",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x18084fba666a33d37592fa2633fd49a74dd93a88"
   },
   "eip155:8453/erc20:0x23e1a3bcdcee4c59209d8871140eb7dd2bd9d1ce": {
     "assetId": "eip155:8453/erc20:0x23e1a3bcdcee4c59209d8871140eb7dd2bd9d1ce",
@@ -153225,7 +153263,8 @@
     "symbol": "AXL",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x467719ad09025fcc6cf6f8311755809d45a5e5f3"
   },
   "eip155:8453/erc20:0x2416092f143378750bb29b79ed961ab195cceea5": {
     "assetId": "eip155:8453/erc20:0x2416092f143378750bb29b79ed961ab195cceea5",
@@ -153297,7 +153336,8 @@
     "symbol": "CTSI",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x491604c0fdf08347dd1fa4ee062a822a5dd06b5d"
   },
   "eip155:8453/erc20:0x27d2decb4bfc9c76f0309b8e88dec3a601fe25a8": {
     "assetId": "eip155:8453/erc20:0x27d2decb4bfc9c76f0309b8e88dec3a601fe25a8",
@@ -153405,7 +153445,8 @@
     "symbol": "SMT",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xb17548c7b510427baac4e267bea62e800b247173"
   },
   "eip155:8453/erc20:0x298d411511a05dc1b559ed8f79c56bee06687b14": {
     "assetId": "eip155:8453/erc20:0x298d411511a05dc1b559ed8f79c56bee06687b14",
@@ -153429,7 +153470,8 @@
     "symbol": "CBETH",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xbe9895146f7af43049ca1c1ae358b0541ea49704"
   },
   "eip155:8453/erc20:0x2af864fb54b55900cd58d19c7102d9e4fa8d84a3": {
     "assetId": "eip155:8453/erc20:0x2af864fb54b55900cd58d19c7102d9e4fa8d84a3",
@@ -153465,7 +153507,8 @@
     "symbol": "MOG",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xaaee1a9723aadb7afa2810263653a34ba2c21c7a"
   },
   "eip155:8453/erc20:0x2dad3a13ef0c6366220f989157009e501e7938f8": {
     "assetId": "eip155:8453/erc20:0x2dad3a13ef0c6366220f989157009e501e7938f8",
@@ -153705,7 +153748,8 @@
     "symbol": "OMI",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xed35af169af46a02ee13b9d79eb57d6d68c1749e"
   },
   "eip155:8453/erc20:0x37defbc399e5737d53dfb5533d9954572f5b19bf": {
     "assetId": "eip155:8453/erc20:0x37defbc399e5737d53dfb5533d9954572f5b19bf",
@@ -153729,7 +153773,8 @@
     "symbol": "PRE",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xec213f83defb583af3a000b1c0ada660b1902a0f"
   },
   "eip155:8453/erc20:0x38815a4455921667d673b4cb3d48f0383ee93400": {
     "assetId": "eip155:8453/erc20:0x38815a4455921667d673b4cb3d48f0383ee93400",
@@ -153741,7 +153786,8 @@
     "symbol": "PSTAKE",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xfb5c6815ca3ac72ce9f5006869ae67f18bf77006"
   },
   "eip155:8453/erc20:0x388e543a5a491e7b42e3fbcd127dd6812ea02d0d": {
     "assetId": "eip155:8453/erc20:0x388e543a5a491e7b42e3fbcd127dd6812ea02d0d",
@@ -153813,7 +153859,8 @@
     "symbol": "WMC",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x7fd4d7737597e7b4ee22acbf8d94362343ae0a79"
   },
   "eip155:8453/erc20:0x3e05d37cfbd8caaad9e3322d35cc727afaff63e3": {
     "assetId": "eip155:8453/erc20:0x3e05d37cfbd8caaad9e3322d35cc727afaff63e3",
@@ -153897,7 +153944,8 @@
     "symbol": "BAL",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xba100000625a3754423978a60c9317c58a424e3d"
   },
   "eip155:8453/erc20:0x417ac0e078398c154edfadd9ef675d30be60af93": {
     "assetId": "eip155:8453/erc20:0x417ac0e078398c154edfadd9ef675d30be60af93",
@@ -153909,7 +153957,8 @@
     "symbol": "CRVUSD",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xf939e0a03fb07f59a73314e73794be0e57ac1b4e"
   },
   "eip155:8453/erc20:0x4200000000000000000000000000000000000006": {
     "assetId": "eip155:8453/erc20:0x4200000000000000000000000000000000000006",
@@ -153921,7 +153970,8 @@
     "symbol": "WETH",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
   },
   "eip155:8453/erc20:0x420697291f6ce9fbb34e9feddd61868ca2f81f5c": {
     "assetId": "eip155:8453/erc20:0x420697291f6ce9fbb34e9feddd61868ca2f81f5c",
@@ -154029,7 +154079,8 @@
     "symbol": "DOSE",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xb31ef9e52d94d4120eb44fe1ddfde5b4654a6515"
   },
   "eip155:8453/erc20:0x45e7eaedb8e3360f850c963c5419a5236e451217": {
     "assetId": "eip155:8453/erc20:0x45e7eaedb8e3360f850c963c5419a5236e451217",
@@ -154041,7 +154092,8 @@
     "symbol": "SATOSHI",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xcbf4d5efa82e32a9187385480a7c74cb062b956c"
   },
   "eip155:8453/erc20:0x4621b7a9c75199271f773ebd9a499dbd165c3191": {
     "assetId": "eip155:8453/erc20:0x4621b7a9c75199271f773ebd9a499dbd165c3191",
@@ -154053,7 +154105,8 @@
     "symbol": "DOLA",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x865377367054516e17014ccded1e7d814edc9ce4"
   },
   "eip155:8453/erc20:0x469fda1fb46fcb4befc0d8b994b516bd28c87003": {
     "assetId": "eip155:8453/erc20:0x469fda1fb46fcb4befc0d8b994b516bd28c87003",
@@ -154089,7 +154142,8 @@
     "symbol": "WAMPL",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xedb171c18ce90b633db442f2a6f72874093b49ef"
   },
   "eip155:8453/erc20:0x4995498969f8f1053d356d05f768618472e0d9e7": {
     "assetId": "eip155:8453/erc20:0x4995498969f8f1053d356d05f768618472e0d9e7",
@@ -154137,7 +154191,8 @@
     "symbol": "MIM",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x99d8a9c45b2eca8864373a26d1459e3dff1e17f3"
   },
   "eip155:8453/erc20:0x4a4200947ad71ba4eb5ffeff10cc603a17af2f95": {
     "assetId": "eip155:8453/erc20:0x4a4200947ad71ba4eb5ffeff10cc603a17af2f95",
@@ -154161,7 +154216,8 @@
     "symbol": "DYL",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x7a8946eda77817126ffe301249f6dc4c7df293c3"
   },
   "eip155:8453/erc20:0x4acc81dc9c03e5329a2c19763a1d10ba9308339f": {
     "assetId": "eip155:8453/erc20:0x4acc81dc9c03e5329a2c19763a1d10ba9308339f",
@@ -154317,7 +154373,8 @@
     "symbol": "DAI",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x6b175474e89094c44da98b954eedeac495271d0f"
   },
   "eip155:8453/erc20:0x50da645f148798f68ef2d7db7c1cb22a6819bb2c": {
     "assetId": "eip155:8453/erc20:0x50da645f148798f68ef2d7db7c1cb22a6819bb2c",
@@ -154329,7 +154386,8 @@
     "symbol": "SPX",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c"
   },
   "eip155:8453/erc20:0x524d524b4c9366be706d3a90dcf70076ca037ae3": {
     "assetId": "eip155:8453/erc20:0x524d524b4c9366be706d3a90dcf70076ca037ae3",
@@ -154461,7 +154519,8 @@
     "symbol": "DHT",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xca1207647ff814039530d7d35df0e1dd2e91fa84"
   },
   "eip155:8453/erc20:0x55a6f6cb50db03259f6ab17979a4891313be2f45": {
     "assetId": "eip155:8453/erc20:0x55a6f6cb50db03259f6ab17979a4891313be2f45",
@@ -154533,7 +154592,8 @@
     "symbol": "MVP",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x766d2fcece1e3eef32aae8711ab886ee95fd5b2a"
   },
   "eip155:8453/erc20:0x58dd173f30ecffdfebcd242c71241fb2f179e9b9": {
     "assetId": "eip155:8453/erc20:0x58dd173f30ecffdfebcd242c71241fb2f179e9b9",
@@ -154725,7 +154785,8 @@
     "symbol": "IZI",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x9ad37205d608b8b219e6a2573f922094cec5c200"
   },
   "eip155:8453/erc20:0x614577036f0a024dbc1c88ba616b394dd65d105a": {
     "assetId": "eip155:8453/erc20:0x614577036f0a024dbc1c88ba616b394dd65d105a",
@@ -154737,7 +154798,8 @@
     "symbol": "GNUS",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:8453/erc20:0x614577036f0a024dbc1c88ba616b394dd65d105a"
   },
   "eip155:8453/erc20:0x614747c53cb1636b4b962e15e1d66d3214621100": {
     "assetId": "eip155:8453/erc20:0x614747c53cb1636b4b962e15e1d66d3214621100",
@@ -155085,7 +155147,8 @@
     "symbol": "SOFI",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xb49fa25978abf9a248b8212ab4b87277682301c0"
   },
   "eip155:8453/erc20:0x70737489dfdf1a29b7584d40500d3561bd4fe196": {
     "assetId": "eip155:8453/erc20:0x70737489dfdf1a29b7584d40500d3561bd4fe196",
@@ -155121,7 +155184,8 @@
     "symbol": "EVERY",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x9afa9999e45484adf5d8eed8d9dfe0693bacd838"
   },
   "eip155:8453/erc20:0x7233062d88133b5402d39d62bfa23a1b6c8d0898": {
     "assetId": "eip155:8453/erc20:0x7233062d88133b5402d39d62bfa23a1b6c8d0898",
@@ -155169,7 +155233,8 @@
     "symbol": "VINU",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:56/bep20:0xfebe8c1ed424dbf688551d4e2267e7a53698f0aa"
   },
   "eip155:8453/erc20:0x7466de7bb8b5e41ee572f4167de6be782a7fa75d": {
     "assetId": "eip155:8453/erc20:0x7466de7bb8b5e41ee572f4167de6be782a7fa75d",
@@ -155481,7 +155546,8 @@
     "symbol": "ELS",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xeb575c45004bd7b61c6a8d3446a62a05a6ce18d8"
   },
   "eip155:8453/erc20:0x7f6f6720a73c0f54f95ab343d7efeb1fa991f4f7": {
     "assetId": "eip155:8453/erc20:0x7f6f6720a73c0f54f95ab343d7efeb1fa991f4f7",
@@ -155517,7 +155583,8 @@
     "symbol": "EARN",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x0b61c4f33bcdef83359ab97673cb5961c6435f4e"
   },
   "eip155:8453/erc20:0x80f45eacf6537498ecc660e4e4a2d2f99e195cf4": {
     "assetId": "eip155:8453/erc20:0x80f45eacf6537498ecc660e4e4a2d2f99e195cf4",
@@ -155601,7 +155668,8 @@
     "symbol": "USDC",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
   },
   "eip155:8453/erc20:0x84f074917fb9d464c1264c47296be53424bbc93f": {
     "assetId": "eip155:8453/erc20:0x84f074917fb9d464c1264c47296be53424bbc93f",
@@ -155661,7 +155729,8 @@
     "symbol": "DOGEGF",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xfb130d93e49dca13264344966a611dc79a456bc5"
   },
   "eip155:8453/erc20:0x8853f0c059c27527d33d02378e5e4f6d5afb574a": {
     "assetId": "eip155:8453/erc20:0x8853f0c059c27527d33d02378e5e4f6d5afb574a",
@@ -155841,7 +155910,8 @@
     "symbol": "KOMPETE",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x1e0b2992079b620aa13a7c2e7c88d2e1e18e46e9"
   },
   "eip155:8453/erc20:0x8f0f56472c3e5730b1ea2f444e7829288da261e6": {
     "assetId": "eip155:8453/erc20:0x8f0f56472c3e5730b1ea2f444e7829288da261e6",
@@ -155865,7 +155935,8 @@
     "symbol": "SPOT",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xc1f33e0cf7e40a67375007104b929e49a581bafe"
   },
   "eip155:8453/erc20:0x8fbd0648971d56f1f2c35fa075ff5bc75fb0e39d": {
     "assetId": "eip155:8453/erc20:0x8fbd0648971d56f1f2c35fa075ff5bc75fb0e39d",
@@ -156021,7 +156092,8 @@
     "symbol": "ALI",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x6b0b3a982b4634ac68dd83a4dbf02311ce324181"
   },
   "eip155:8453/erc20:0x981d41c115a2d48cb1215d13bda8f989d407c9c5": {
     "assetId": "eip155:8453/erc20:0x981d41c115a2d48cb1215d13bda8f989d407c9c5",
@@ -156105,7 +156177,8 @@
     "symbol": "QUAD",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xab2a7b5876d707e0126b3a75ef7781c77c8877ee"
   },
   "eip155:8453/erc20:0x9a66dff46f5d0d761186936ced6fa4597753a7ad": {
     "assetId": "eip155:8453/erc20:0x9a66dff46f5d0d761186936ced6fa4597753a7ad",
@@ -156225,7 +156298,8 @@
     "symbol": "YFI",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e"
   },
   "eip155:8453/erc20:0x9edb1571f99ea88e0f8b8409648516a4c32d8541": {
     "assetId": "eip155:8453/erc20:0x9edb1571f99ea88e0f8b8409648516a4c32d8541",
@@ -156261,7 +156335,8 @@
     "symbol": "WASSIE",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x2c95d751da37a5c1d9c5a7fd465c1d50f3d96160"
   },
   "eip155:8453/erc20:0xa19328fb05ce6fd204d16c2a2a98f7cf434c12f4": {
     "assetId": "eip155:8453/erc20:0xa19328fb05ce6fd204d16c2a2a98f7cf434c12f4",
@@ -156309,7 +156384,8 @@
     "symbol": "USDEBT",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x00c5ca160a968f47e7272a0cfcda36428f386cb6"
   },
   "eip155:8453/erc20:0xa334884bf6b0a066d553d19e507315e839409e62": {
     "assetId": "eip155:8453/erc20:0xa334884bf6b0a066d553d19e507315e839409e62",
@@ -156369,7 +156445,8 @@
     "symbol": "GMR",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:56/bep20:0x168e3b1746aa249a9b3603b70605924fe255ee1a"
   },
   "eip155:8453/erc20:0xa68482c74367ff7e7d8aed23553e4c7c2af231f1": {
     "assetId": "eip155:8453/erc20:0xa68482c74367ff7e7d8aed23553e4c7c2af231f1",
@@ -156477,7 +156554,8 @@
     "symbol": "RSR",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x320623b8e4ff03373931769a31fc52a4e78b5d70"
   },
   "eip155:8453/erc20:0xac17ee2bee7e06d3e98f7f99818572ed9ea5774d": {
     "assetId": "eip155:8453/erc20:0xac17ee2bee7e06d3e98f7f99818572ed9ea5774d",
@@ -156513,7 +156591,8 @@
     "symbol": "DIP",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xc719d010b63e5bbf2c0551872cd5316ed26acd83"
   },
   "eip155:8453/erc20:0xacd1caef47e4c47bafe8a51b3f4305fc38203b7a": {
     "assetId": "eip155:8453/erc20:0xacd1caef47e4c47bafe8a51b3f4305fc38203b7a",
@@ -156585,7 +156664,8 @@
     "symbol": "DOG",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xbaac2b4491727d78d2b78815144570b9f2fe8899"
   },
   "eip155:8453/erc20:0xafe5451185513925f5e757f001425338ff93412d": {
     "assetId": "eip155:8453/erc20:0xafe5451185513925f5e757f001425338ff93412d",
@@ -156609,7 +156689,8 @@
     "symbol": "IYKYK",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x7cb683151a83c2b10a30cbb003cda9996228a2ba"
   },
   "eip155:8453/erc20:0xb166e8b140d35d9d8226e40c09f757bac5a4d87d": {
     "assetId": "eip155:8453/erc20:0xb166e8b140d35d9d8226e40c09f757bac5a4d87d",
@@ -156621,7 +156702,8 @@
     "symbol": "NPC",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x8ed97a637a790be1feff5e888d43629dc05408f6"
   },
   "eip155:8453/erc20:0xb4e1b230dd0476238fc64c99ff9d6ccdfdb2258d": {
     "assetId": "eip155:8453/erc20:0xb4e1b230dd0476238fc64c99ff9d6ccdfdb2258d",
@@ -156669,7 +156751,8 @@
     "symbol": "RETH",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xae78736cd615f374d3085123a210448e74fc6393"
   },
   "eip155:8453/erc20:0xb79dd08ea68a908a97220c76d19a6aa9cbde4376": {
     "assetId": "eip155:8453/erc20:0xb79dd08ea68a908a97220c76d19a6aa9cbde4376",
@@ -156969,7 +157052,8 @@
     "symbol": "MIMATIC",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:137/erc20:0xa3fa99a148fa48d14ed51d610c367c61876997f1"
   },
   "eip155:8453/erc20:0xbf4db8b7a679f89ef38125d5f84dd1446af2ea3b": {
     "assetId": "eip155:8453/erc20:0xbf4db8b7a679f89ef38125d5f84dd1446af2ea3b",
@@ -156993,7 +157077,8 @@
     "symbol": "OSAK",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xa21af1050f7b26e0cff45ee51548254c41ed6b5c"
   },
   "eip155:8453/erc20:0xc19669a405067927865b40ea045a2baabbbe57f5": {
     "assetId": "eip155:8453/erc20:0xc19669a405067927865b40ea045a2baabbbe57f5",
@@ -157101,7 +157186,8 @@
     "symbol": "HOP",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:42161/erc20:0xc5102fe9359fd9a28f877a67e36b0f050d81a3cc"
   },
   "eip155:8453/erc20:0xc52fafdc900cb92ae01e6e4f8979af7f436e2eb2": {
     "assetId": "eip155:8453/erc20:0xc52fafdc900cb92ae01e6e4f8979af7f436e2eb2",
@@ -157137,7 +157223,8 @@
     "symbol": "KIBSHI",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x02e7f808990638e9e67e1f00313037ede2362361"
   },
   "eip155:8453/erc20:0xc9e0dc5b3a89c1d55760cbee2b5973957fb9ca11": {
     "assetId": "eip155:8453/erc20:0xc9e0dc5b3a89c1d55760cbee2b5973957fb9ca11",
@@ -157197,7 +157284,8 @@
     "symbol": "HYUSD",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xacdf0dba4b9839b96221a8487e9ca660a48212be"
   },
   "eip155:8453/erc20:0xcd1cffa8ebc66f1a2cf7675b48ba955ffcb82d8e": {
     "assetId": "eip155:8453/erc20:0xcd1cffa8ebc66f1a2cf7675b48ba955ffcb82d8e",
@@ -157221,7 +157309,8 @@
     "symbol": "GHST",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x3f382dbd960e3a9bbceae22651e88158d2791550"
   },
   "eip155:8453/erc20:0xcde172dc5ffc46d228838446c57c1227e0b82049": {
     "assetId": "eip155:8453/erc20:0xcde172dc5ffc46d228838446c57c1227e0b82049",
@@ -157257,7 +157346,8 @@
     "symbol": "ACBETH",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x977b6fc5de62598b08c85ac8cf2b745874e8b78c"
   },
   "eip155:8453/erc20:0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4": {
     "assetId": "eip155:8453/erc20:0xcfa3ef56d303ae4faaba0592388f19d7c3399fb4",
@@ -157269,7 +157359,8 @@
     "symbol": "EUSD",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xa0d69e286b938e21cbf7e51d71f6a4c8918f482f"
   },
   "eip155:8453/erc20:0xcfb038913d2f93409019e4258244564ad4357be9": {
     "assetId": "eip155:8453/erc20:0xcfb038913d2f93409019e4258244564ad4357be9",
@@ -157365,7 +157456,8 @@
     "symbol": "ZOOMER",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x0d505c03d30e65f6e9b4ef88855a47a89e4b7676"
   },
   "eip155:8453/erc20:0xd1f398d6b3e5e2387e413831e206cfeb5fc1dcee": {
     "assetId": "eip155:8453/erc20:0xd1f398d6b3e5e2387e413831e206cfeb5fc1dcee",
@@ -157377,7 +157469,8 @@
     "symbol": "PUBLX",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x1a6658f40e51b372e593b7d2144c1402d5cf33e8"
   },
   "eip155:8453/erc20:0xd20ab1015f6a2de4a6fddebab270113f689c2f7c": {
     "assetId": "eip155:8453/erc20:0xd20ab1015f6a2de4a6fddebab270113f689c2f7c",
@@ -157497,7 +157590,8 @@
     "symbol": "AWETH",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x4d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8"
   },
   "eip155:8453/erc20:0xd5046b976188eb40f6de40fb527f89c05b323385": {
     "assetId": "eip155:8453/erc20:0xd5046b976188eb40f6de40fb527f89c05b323385",
@@ -157533,7 +157627,8 @@
     "symbol": "POOL",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x0cec1a9154ff802e7934fc916ed7ca50bde6844e"
   },
   "eip155:8453/erc20:0xd6bbac6486d93cb576cacf085d307c8ee69bbfe9": {
     "assetId": "eip155:8453/erc20:0xd6bbac6486d93cb576cacf085d307c8ee69bbfe9",
@@ -157581,7 +157676,8 @@
     "symbol": "HOKK",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xc40af1e4fecfa05ce6bab79dcd8b373d2e436c4e"
   },
   "eip155:8453/erc20:0xd85eff20288ca72ea9eecffb428f89ee5066ca5c": {
     "assetId": "eip155:8453/erc20:0xd85eff20288ca72ea9eecffb428f89ee5066ca5c",
@@ -157593,7 +157689,8 @@
     "symbol": "ISK",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x17d2628d30f8e9e966c9ba831c9b9b01ea8ea75c"
   },
   "eip155:8453/erc20:0xd88611a629265c9af294ffdd2e7fa4546612273e": {
     "assetId": "eip155:8453/erc20:0xd88611a629265c9af294ffdd2e7fa4546612273e",
@@ -157737,7 +157834,8 @@
     "symbol": "DEUS",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:42161/erc20:0xde5ed76e7c05ec5e4572cfc88d1acea165109e44"
   },
   "eip155:8453/erc20:0xde7a416ac821c77478340eebaa21b68297025ef3": {
     "assetId": "eip155:8453/erc20:0xde7a416ac821c77478340eebaa21b68297025ef3",
@@ -157785,7 +157883,8 @@
     "symbol": "BYTE",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xde342a3e269056fc3305f9e315f4c40d917ba521"
   },
   "eip155:8453/erc20:0xe2dca969624795985f2f083bcd0b674337ba130a": {
     "assetId": "eip155:8453/erc20:0xe2dca969624795985f2f083bcd0b674337ba130a",
@@ -158097,7 +158196,8 @@
     "symbol": "THALES",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x8947da500eb47f82df21143d0c01a29862a8c3c5"
   },
   "eip155:8453/erc20:0xf395680803b269b62702554723e05b373171b07b": {
     "assetId": "eip155:8453/erc20:0xf395680803b269b62702554723e05b373171b07b",
@@ -158181,7 +158281,8 @@
     "symbol": "VPP",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x5eeaa2dcb23056f4e8654a349e57ebe5e76b5e6e"
   },
   "eip155:8453/erc20:0xf6e932ca12afa26665dc4dde7e27be02a7c02e50": {
     "assetId": "eip155:8453/erc20:0xf6e932ca12afa26665dc4dde7e27be02a7c02e50",
@@ -158229,7 +158330,8 @@
     "symbol": "TOWER",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x1c9922314ed1415c95b9fd453c3818fd41867d0b"
   },
   "eip155:8453/erc20:0xfa7f2e933c09cd113ef6e72b76d61fb4b27496a1": {
     "assetId": "eip155:8453/erc20:0xfa7f2e933c09cd113ef6e72b76d61fb4b27496a1",
@@ -158325,7 +158427,8 @@
     "symbol": "RSC",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xd101dcc414f310268c37eeb4cd376ccfa507f571"
   },
   "eip155:8453/erc20:0xfc60aa1ffca50ce08b3cdec9626c0bb9e9b09bec": {
     "assetId": "eip155:8453/erc20:0xfc60aa1ffca50ce08b3cdec9626c0bb9e9b09bec",
@@ -158361,7 +158464,8 @@
     "symbol": "SDEX",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
-    "explorerTxLink": "https://basescan.org/tx/"
+    "explorerTxLink": "https://basescan.org/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0x5de8ab7e27f6e7a1fff3e5b337584aa43961beef"
   },
   "eip155:8453/erc20:0xfd9fa4f785331ce88b5af8994a047ba087c705d8": {
     "assetId": "eip155:8453/erc20:0xfd9fa4f785331ce88b5af8994a047ba087c705d8",
