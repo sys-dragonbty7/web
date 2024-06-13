@@ -60249,7 +60249,7 @@
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+    "relatedAssetKey": "eip155:1/slip44:60"
   },
   "eip155:1/erc20:0xc03b43d492d904406db2d7d57e67c7e8234ba752": {
     "assetId": "eip155:1/erc20:0xc03b43d492d904406db2d7d57e67c7e8234ba752",
@@ -79945,7 +79945,7 @@
     "explorer": "https://optimistic.etherscan.io",
     "explorerAddressLink": "https://optimistic.etherscan.io/address/",
     "explorerTxLink": "https://optimistic.etherscan.io/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+    "relatedAssetKey": "eip155:1/slip44:60"
   },
   "eip155:10/erc20:0x4200000000000000000000000000000000000042": {
     "assetId": "eip155:10/erc20:0x4200000000000000000000000000000000000042",
@@ -82266,7 +82266,7 @@
     "explorer": "https://gnosis.blockscout.com/",
     "explorerAddressLink": "https://gnosis.blockscout.com/address/",
     "explorerTxLink": "https://gnosis.blockscout.com/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+    "relatedAssetKey": "eip155:1/slip44:60"
   },
   "eip155:100/erc20:0x6a8cb6714b1ee5b471a7d2ec4302cb4f5ff25ec2": {
     "assetId": "eip155:100/erc20:0x6a8cb6714b1ee5b471a7d2ec4302cb4f5ff25ec2",
@@ -89940,7 +89940,7 @@
     "explorer": "https://polygonscan.com/",
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+    "relatedAssetKey": "eip155:1/slip44:60"
   },
   "eip155:137/erc20:0x7d24903b4c4c81456cf9bf66b73ce95dc6914950": {
     "assetId": "eip155:137/erc20:0x7d24903b4c4c81456cf9bf66b73ce95dc6914950",
@@ -101059,7 +101059,7 @@
     "explorer": "https://arbiscan.io",
     "explorerAddressLink": "https://arbiscan.io/address/",
     "explorerTxLink": "https://arbiscan.io/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+    "relatedAssetKey": "eip155:1/slip44:60"
   },
   "eip155:42161/erc20:0x82e3a8f066a6989666b031d916c43672085b1582": {
     "assetId": "eip155:42161/erc20:0x82e3a8f066a6989666b031d916c43672085b1582",
@@ -106618,7 +106618,7 @@
     "explorer": "https://snowtrace.dev",
     "explorerAddressLink": "https://snowtrace.dev/address/",
     "explorerTxLink": "https://snowtrace.dev/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+    "relatedAssetKey": "eip155:1/slip44:60"
   },
   "eip155:43114/erc20:0x49f519002eeced6902f24c0be72b6d898e4d27fc": {
     "assetId": "eip155:43114/erc20:0x49f519002eeced6902f24c0be72b6d898e4d27fc",
@@ -115916,7 +115916,7 @@
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+    "relatedAssetKey": "eip155:1/slip44:60"
   },
   "eip155:56/bep20:0x2189455051a1c1e6190276f84f73ec6fb2fe62df": {
     "assetId": "eip155:56/bep20:0x2189455051a1c1e6190276f84f73ec6fb2fe62df",
@@ -153971,7 +153971,7 @@
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
     "explorerTxLink": "https://basescan.org/tx/",
-    "relatedAssetKey": "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+    "relatedAssetKey": "eip155:1/slip44:60"
   },
   "eip155:8453/erc20:0x420697291f6ce9fbb34e9feddd61868ca2f81f5c": {
     "assetId": "eip155:8453/erc20:0x420697291f6ce9fbb34e9feddd61868ca2f81f5c",
@@ -158589,6 +158589,7 @@
     "symbol": "FOX",
     "explorer": "https://arbiscan.io",
     "explorerAddressLink": "https://arbiscan.io/address/",
-    "explorerTxLink": "https://arbiscan.io/tx/"
+    "explorerTxLink": "https://arbiscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xc770eefad204b5180df6a14ee197d99d808ee52d"
   }
 }
