@@ -1817,10 +1817,10 @@
   "eip155:1/erc20:0x036b5c9d41647de0f7dddf9ab706736673a77851": {
     "assetId": "eip155:1/erc20:0x036b5c9d41647de0f7dddf9ab706736673a77851",
     "symbol": "UNI-V2",
-    "name": "LCR / ETH",
+    "name": "LCR/ETH Pool",
     "precision": 18,
     "icons": [
-      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xba00357fd9348da1adbae9b2867b6b596eba4f24.png",
+      "https://assets.coingecko.com/coins/images/39129/large/LaunchR_coin_gecko.jpg?1720669555",
       "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
@@ -2079,18 +2079,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x044d078f1c86508e13328842cc75ac021b272958"
-  },
-  "eip155:1/erc20:0x04506dddbf689714487f91ae1397047169afcf34": {
-    "assetId": "eip155:1/erc20:0x04506dddbf689714487f91ae1397047169afcf34",
-    "chainId": "eip155:1",
-    "name": "Unlock Maverick on Ethereum",
-    "precision": 18,
-    "color": "#E4DDD7",
-    "icon": "https://assets.coingecko.com/coins/images/31264/large/clean.jpg?1696530088",
-    "symbol": "UNKMAV",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x045109cf1be9edec048aa0b3d7a323154a1aea65": {
     "assetId": "eip155:1/erc20:0x045109cf1be9edec048aa0b3d7a323154a1aea65",
@@ -2720,10 +2708,10 @@
   "eip155:1/erc20:0x063e913f23d2314d75962871b10eecf48c539046": {
     "assetId": "eip155:1/erc20:0x063e913f23d2314d75962871b10eecf48c539046",
     "symbol": "UNI-V2",
-    "name": "DUBBZ/ETH Pool",
+    "name": "Dubbz / ETH",
     "precision": 18,
     "icons": [
-      "https://assets.coingecko.com/coins/images/28665/large/D8EACA06-18ED-4999-8B3A-6339F9E021CE.jpeg?1696527650",
+      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x38029c62dfa30d9fd3cadf4c64e9b2ab21dbda17.png",
       "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
@@ -3012,6 +3000,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x06f3c323f0238c72bf35011071f2b5b7f43a054c"
+  },
+  "eip155:1/erc20:0x07040971246a73ebda9cf29ea1306bb47c7c4e76": {
+    "assetId": "eip155:1/erc20:0x07040971246a73ebda9cf29ea1306bb47c7c4e76",
+    "chainId": "eip155:1",
+    "name": "American Pepe",
+    "precision": 9,
+    "color": "#0E274C",
+    "icon": "https://assets.coingecko.com/coins/images/39158/large/GR2g3RBWYAAXbCh.jpeg?1720775910",
+    "symbol": "USPEPE",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x070e984fda37dd942f5c953f6b2375339adac308": {
     "assetId": "eip155:1/erc20:0x070e984fda37dd942f5c953f6b2375339adac308",
@@ -3504,6 +3504,22 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x08ba718f288c3b12b01146816bef9fa03cc635bc"
+  },
+  "eip155:1/erc20:0x08c181a583dd5e0be2eea021747f3a663eabb976": {
+    "assetId": "eip155:1/erc20:0x08c181a583dd5e0be2eea021747f3a663eabb976",
+    "symbol": "UNI-V2",
+    "name": "BARRON / ETH",
+    "precision": 18,
+    "icons": [
+      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x1f70300bce8c2302780bd0a153ebb75b8ca7efcb.png",
+      "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
+    "explorer": "https://etherscan.io",
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "chainId": "eip155:1",
+    "color": "#cb7842"
   },
   "eip155:1/erc20:0x08c32b0726c5684024ea6e141c50ade9690bbdcc": {
     "assetId": "eip155:1/erc20:0x08c32b0726c5684024ea6e141c50ade9690bbdcc",
@@ -4109,11 +4125,11 @@
   "eip155:1/erc20:0x0a8e808f25c8dafa338aec17c3736f5b4505a0ed": {
     "assetId": "eip155:1/erc20:0x0a8e808f25c8dafa338aec17c3736f5b4505a0ed",
     "symbol": "UNI-V2",
-    "name": "WBTC / SAITABIT",
+    "name": "WBTC/SAITABIT Pool",
     "precision": 18,
     "icons": [
       "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599/logo.png",
-      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x927402ab67c0cda3c187e9dfe34554ac581441f2.png"
+      "https://assets.coingecko.com/coins/images/39115/large/SaitaBitLogo200.png?1720589114"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
     "explorer": "https://etherscan.io",
@@ -4363,6 +4379,22 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "chainId": "eip155:1",
     "color": "#b7eb55"
+  },
+  "eip155:1/erc20:0x0b07188b12e3bba6a680e553e23c4079e98a034b": {
+    "assetId": "eip155:1/erc20:0x0b07188b12e3bba6a680e553e23c4079e98a034b",
+    "symbol": "UNI-V2",
+    "name": "USDT/MOCA Pool",
+    "precision": 18,
+    "icons": [
+      "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xdAC17F958D2ee523a2206206994597C13D831ec7/logo.png",
+      "https://assets.coingecko.com/coins/images/39017/large/MOCA_Token_Image.png?1719935812"
+    ],
+    "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
+    "explorer": "https://etherscan.io",
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "chainId": "eip155:1",
+    "color": "#0cec81"
   },
   "eip155:1/erc20:0x0b0a8c7c34374c1d0c649917a97eee6c6c929b1b": {
     "assetId": "eip155:1/erc20:0x0b0a8c7c34374c1d0c649917a97eee6c6c929b1b",
@@ -8234,6 +8266,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x1776c8ba4883b7e8f710e8f7b68646788340c177": {
+    "assetId": "eip155:1/erc20:0x1776c8ba4883b7e8f710e8f7b68646788340c177",
+    "chainId": "eip155:1",
+    "name": "Patriots Coin",
+    "precision": 18,
+    "color": "#C7C6C7",
+    "icon": "https://assets.coingecko.com/coins/images/39188/large/1000059715.png?1720855615",
+    "symbol": "PTC",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x1776e1f26f98b1a5df9cd347953a26dd3cb46671": {
     "assetId": "eip155:1/erc20:0x1776e1f26f98b1a5df9cd347953a26dd3cb46671",
     "chainId": "eip155:1",
@@ -8650,18 +8694,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x18c1074845c389907762a71242bfe271c9da2d9c": {
-    "assetId": "eip155:1/erc20:0x18c1074845c389907762a71242bfe271c9da2d9c",
-    "chainId": "eip155:1",
-    "name": "BULL Token",
-    "precision": 18,
-    "color": "#101210",
-    "icon": "https://assets.coingecko.com/coins/images/30785/large/BULL200x200.jpg?1696529652",
-    "symbol": "BULL",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x18cc2ba8995c6307e355726244adb023cf00522f": {
     "assetId": "eip155:1/erc20:0x18cc2ba8995c6307e355726244adb023cf00522f",
     "chainId": "eip155:1",
@@ -9069,10 +9101,10 @@
   "eip155:1/erc20:0x1a28bf19538c3797adf8f0e9b8c6a4b0d65a8a83": {
     "assetId": "eip155:1/erc20:0x1a28bf19538c3797adf8f0e9b8c6a4b0d65a8a83",
     "symbol": "UNI-V2",
-    "name": "SKULL / ETH",
+    "name": "SKULL/ETH Pool",
     "precision": 18,
     "icons": [
-      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x7022fe5fedbd54b40fdc52be30c1c578fb55c2bf.png",
+      "https://assets.coingecko.com/coins/images/39125/large/photo_2024-07-07_00-24-35.jpg?1720636276",
       "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
@@ -10493,6 +10525,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "chainId": "eip155:1",
     "color": "#2603aa"
+  },
+  "eip155:1/erc20:0x1f70300bce8c2302780bd0a153ebb75b8ca7efcb": {
+    "assetId": "eip155:1/erc20:0x1f70300bce8c2302780bd0a153ebb75b8ca7efcb",
+    "chainId": "eip155:1",
+    "name": "Mini Donald",
+    "precision": 9,
+    "color": "#BB9280",
+    "icon": "https://assets.coingecko.com/coins/images/39157/large/BARRON200.jpg?1720775302",
+    "symbol": "BARRON",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x1f7505f486c22f4338ac2bde67a3e93a547644b9": {
     "assetId": "eip155:1/erc20:0x1f7505f486c22f4338ac2bde67a3e93a547644b9",
@@ -13000,10 +13044,10 @@
   "eip155:1/erc20:0x26be65d3b79acbcc1bf5a82f8b631ada2dc860c8": {
     "assetId": "eip155:1/erc20:0x26be65d3b79acbcc1bf5a82f8b631ada2dc860c8",
     "symbol": "UNI-V2",
-    "name": "JOTCHUA / ETH",
+    "name": "JOTCHUA/ETH Pool",
     "precision": 18,
     "icons": [
-      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x808c16ace7404777fe24a6777a9cb2335aa82451.png",
+      "https://assets.coingecko.com/coins/images/35704/large/jotchua_pfp_cg.png?1709575242",
       "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
@@ -13758,11 +13802,11 @@
   "eip155:1/erc20:0x29c699485f9f45bf164960927f8136b6a8720ad5": {
     "assetId": "eip155:1/erc20:0x29c699485f9f45bf164960927f8136b6a8720ad5",
     "symbol": "UNI-V2",
-    "name": "ETH / GIGACHAD",
+    "name": "ETH/GIGACHAD Pool",
     "precision": 18,
     "icons": [
       "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png",
-      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xf43f21384d03b5cbbddd58d2de64071e4ce76ab0.png"
+      "https://assets.coingecko.com/coins/images/39095/large/gigachad_logo_200x200.png?1720505458"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
     "explorer": "https://etherscan.io",
@@ -14452,18 +14496,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x2b9a49417f9c9c8dd18ef5bb37c20637441ad67a": {
-    "assetId": "eip155:1/erc20:0x2b9a49417f9c9c8dd18ef5bb37c20637441ad67a",
-    "chainId": "eip155:1",
-    "name": "greg",
-    "precision": 9,
-    "color": "#2E2F2F",
-    "icon": "https://assets.coingecko.com/coins/images/30415/large/photo_2023-05-16_14-37-01.jpg?1696529303",
-    "symbol": "GREG",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x2ba592f78db6436527729929aaf6c908497cb200": {
     "assetId": "eip155:1/erc20:0x2ba592f78db6436527729929aaf6c908497cb200",
     "chainId": "eip155:1",
@@ -14947,6 +14979,22 @@
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x2d37b3ea787e883652edfda6c283bd3941467f7e": {
+    "assetId": "eip155:1/erc20:0x2d37b3ea787e883652edfda6c283bd3941467f7e",
+    "symbol": "UNI-V2",
+    "name": "MATT / ETH",
+    "precision": 18,
+    "icons": [
+      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x7087c92ec764e75e7be7701eba15cd95d90f501f.png",
+      "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
+    "explorer": "https://etherscan.io",
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "chainId": "eip155:1",
+    "color": "#2f16d3"
   },
   "eip155:1/erc20:0x2d4d1cf6210fee225632c9bc3a9015e039539220": {
     "assetId": "eip155:1/erc20:0x2d4d1cf6210fee225632c9bc3a9015e039539220",
@@ -18001,6 +18049,18 @@
     "chainId": "eip155:1",
     "color": "#5b6cb6"
   },
+  "eip155:1/erc20:0x35d8949372d46b7a3d5a56006ae77b215fc69bc0": {
+    "assetId": "eip155:1/erc20:0x35d8949372d46b7a3d5a56006ae77b215fc69bc0",
+    "chainId": "eip155:1",
+    "name": "USD0 Liquid Bond",
+    "precision": 18,
+    "color": "#3A9E41",
+    "icon": "https://assets.coingecko.com/coins/images/39169/large/0x35d8949372d46b7a3d5a56006ae77b215fc69bc0.png?1720798057",
+    "symbol": "USD0++",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x35e78b3982e87ecfd5b3f3265b601c046cdbe232": {
     "assetId": "eip155:1/erc20:0x35e78b3982e87ecfd5b3f3265b601c046cdbe232",
     "chainId": "eip155:1",
@@ -20255,6 +20315,22 @@
     "chainId": "eip155:1",
     "color": "#577cae"
   },
+  "eip155:1/erc20:0x3bf0c6ef79334727a6652e90818649645e4ae5e8": {
+    "assetId": "eip155:1/erc20:0x3bf0c6ef79334727a6652e90818649645e4ae5e8",
+    "symbol": "UNI-V2",
+    "name": "MATT / ETH",
+    "precision": 18,
+    "icons": [
+      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x790814cd782983fab4d7b92cf155187a865d9f18.png",
+      "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
+    "explorer": "https://etherscan.io",
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "chainId": "eip155:1",
+    "color": "#da7e79"
+  },
   "eip155:1/erc20:0x3bf862093cbb6412b6ee498f4d652bba005aa7f3": {
     "assetId": "eip155:1/erc20:0x3bf862093cbb6412b6ee498f4d652bba005aa7f3",
     "symbol": "UNI-V2",
@@ -20825,6 +20901,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "chainId": "eip155:1",
     "color": "#ba0fe5"
+  },
+  "eip155:1/erc20:0x3e5a19c91266ad8ce2477b91585d1856b84062df": {
+    "assetId": "eip155:1/erc20:0x3e5a19c91266ad8ce2477b91585d1856b84062df",
+    "chainId": "eip155:1",
+    "name": "Ancient8",
+    "precision": 18,
+    "color": "#081906",
+    "icon": "https://assets.coingecko.com/coins/images/39170/large/A8_Token-04_200x200.png?1720798300",
+    "symbol": "A8",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x3e5d4ed373596f00a5fc78ceb49994d9dc665aa9": {
     "assetId": "eip155:1/erc20:0x3e5d4ed373596f00a5fc78ceb49994d9dc665aa9",
@@ -22760,6 +22848,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x4346139e71ba7b4b6abd405782703006cc180988": {
+    "assetId": "eip155:1/erc20:0x4346139e71ba7b4b6abd405782703006cc180988",
+    "chainId": "eip155:1",
+    "name": "TonGPU",
+    "precision": 18,
+    "color": "#1C1C1C",
+    "icon": "https://assets.coingecko.com/coins/images/39193/large/logo.jpeg?1720991504",
+    "symbol": "TGPU",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x435998003ccb7abeaa392494c89f7799fe241db5": {
     "assetId": "eip155:1/erc20:0x435998003ccb7abeaa392494c89f7799fe241db5",
     "chainId": "eip155:1",
@@ -24169,11 +24269,11 @@
   "eip155:1/erc20:0x4748e134638a0a37f254a00b2c8013a495d1b354": {
     "assetId": "eip155:1/erc20:0x4748e134638a0a37f254a00b2c8013a495d1b354",
     "symbol": "UNI-V2",
-    "name": "ETH / DOGE-1",
+    "name": "ETH/DOGE-1 Pool",
     "precision": 18,
     "icons": [
       "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png",
-      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xc7af7dc0a7a7e47e21eb50433a903d742370fffb.png"
+      "https://assets.coingecko.com/coins/images/39093/large/DOGE-1.jpg?1720504138"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
     "explorer": "https://etherscan.io",
@@ -27086,22 +27186,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x50d1e7f2acfb7f3e0aafba2b1e63666b80eb08ea": {
-    "assetId": "eip155:1/erc20:0x50d1e7f2acfb7f3e0aafba2b1e63666b80eb08ea",
-    "symbol": "UNI-V2",
-    "name": "ETH/RAPTOR Pool",
-    "precision": 18,
-    "icons": [
-      "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png",
-      "https://assets.coingecko.com/coins/images/30745/large/Favicon_%281%29.png?1696529615"
-    ],
-    "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
-    "explorer": "https://etherscan.io",
-    "explorerTxLink": "https://etherscan.io/tx/",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "chainId": "eip155:1",
-    "color": "#c71f45"
-  },
   "eip155:1/erc20:0x50d5118fb90d572b9d42ba65e0addc4900867809": {
     "assetId": "eip155:1/erc20:0x50d5118fb90d572b9d42ba65e0addc4900867809",
     "chainId": "eip155:1",
@@ -27194,7 +27278,7 @@
     "name": "Kernel Staked ETH",
     "precision": 18,
     "color": "#D55393",
-    "icon": "https://assets.coingecko.com/coins/images/39085/large/Kernel_Staked_ETH.png?1720456966",
+    "icon": "https://assets.coingecko.com/coins/images/39085/large/ksETH.png?1720993025",
     "symbol": "KSETH",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -28144,18 +28228,6 @@
     "color": "#66A2F6",
     "icon": "https://assets.coingecko.com/coins/images/32907/large/ens.png?1699816992",
     "symbol": "AENS",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x547213367cfb08ab418e7b54d7883b2c2aa27fd7": {
-    "assetId": "eip155:1/erc20:0x547213367cfb08ab418e7b54d7883b2c2aa27fd7",
-    "chainId": "eip155:1",
-    "name": "Anzen Staked USDz on Ethereum",
-    "precision": 18,
-    "color": "#262626",
-    "icon": "https://assets.coingecko.com/coins/images/38040/large/susdz-symbol-200x200.png?1716334492",
-    "symbol": "SUSDZ",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -32145,7 +32217,7 @@
     "chainId": "eip155:1",
     "name": "LNDRY",
     "precision": 18,
-    "color": "#1F9ADF",
+    "color": "#FFFFFF",
     "icon": "https://assets.coingecko.com/coins/images/33357/large/lndry.jpeg?1701602475",
     "symbol": "LNDRY",
     "explorer": "https://etherscan.io",
@@ -32531,18 +32603,6 @@
     "color": "#645CF4",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x624d520BAB2E4aD83935Fa503fB130614374E850/logo.png",
     "symbol": "SSP",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x6251e725cd45fb1af99354035a414a2c0890b929": {
-    "assetId": "eip155:1/erc20:0x6251e725cd45fb1af99354035a414a2c0890b929",
-    "chainId": "eip155:1",
-    "name": "MixTrust",
-    "precision": 18,
-    "color": "#04C3EA",
-    "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0x6251E725CD45Fb1AF99354035a414A2C0890B929/logo.png",
-    "symbol": "MXT",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -33038,6 +33098,18 @@
     "color": "#E1DADD",
     "icon": "https://assets.coingecko.com/coins/images/33107/large/xperp-logo.png?1700663572",
     "symbol": "XPERP",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x6439221d2b06a4cdf38f52a55294ddc28e1bed08": {
+    "assetId": "eip155:1/erc20:0x6439221d2b06a4cdf38f52a55294ddc28e1bed08",
+    "chainId": "eip155:1",
+    "name": "Gnomy",
+    "precision": 18,
+    "color": "#E5B05A",
+    "icon": "https://assets.coingecko.com/coins/images/39145/large/Gnomy.png?1720766134",
+    "symbol": "GNOMY",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -34151,18 +34223,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x674c6ad92fd080e4004b2312b45f796a192d27a0"
-  },
-  "eip155:1/erc20:0x674c964ac0e89d847d6b0abd144b797bf78ba56b": {
-    "assetId": "eip155:1/erc20:0x674c964ac0e89d847d6b0abd144b797bf78ba56b",
-    "chainId": "eip155:1",
-    "name": "GreenWorld",
-    "precision": 6,
-    "color": "#1C341C",
-    "icon": "https://assets.coingecko.com/coins/images/27771/large/200x200logo.png?1696526792",
-    "symbol": "GWD",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x675bbc7514013e2073db7a919f6e4cbef576de37": {
     "assetId": "eip155:1/erc20:0x675bbc7514013e2073db7a919f6e4cbef576de37",
@@ -35706,7 +35766,7 @@
   "eip155:1/erc20:0x6b5204b0be36771253cc38e88012e02b752f0f36": {
     "assetId": "eip155:1/erc20:0x6b5204b0be36771253cc38e88012e02b752f0f36",
     "chainId": "eip155:1",
-    "name": "Zunami Governance Token",
+    "name": "Zunami Governance Token on Ethereum",
     "precision": 18,
     "color": "#34DC24",
     "icon": "https://assets.coingecko.com/coins/images/38298/large/ZUN_200x200.png?1717194404",
@@ -36430,6 +36490,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x6d68015171eaa7af9a5a0a103664cf1e506ff699": {
+    "assetId": "eip155:1/erc20:0x6d68015171eaa7af9a5a0a103664cf1e506ff699",
+    "chainId": "eip155:1",
+    "name": "Tuzki",
+    "precision": 9,
+    "color": "#D1D3D1",
+    "icon": "https://assets.coingecko.com/coins/images/38943/large/IMG_0707.png?1719571881",
+    "symbol": "TUZKI",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x6d7497751656618fc38cfb5478994a20f7e235df": {
     "assetId": "eip155:1/erc20:0x6d7497751656618fc38cfb5478994a20f7e235df",
     "chainId": "eip155:1",
@@ -36720,7 +36792,7 @@
     "precision": 18,
     "icons": [
       "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png",
-      "https://assets.coingecko.com/coins/images/38851/large/IMG_1657.jpeg?1720010150"
+      "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xd12A99dbC40036CEc6f1b776dccd2d36f5953B94/logo.png"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
     "explorer": "https://etherscan.io",
@@ -37510,6 +37582,18 @@
     "color": "#06161E",
     "icon": "https://assets.coingecko.com/coins/images/35965/large/2024-03-10_22.19.52.png?1710260969",
     "symbol": "QUANTUM",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x7087c92ec764e75e7be7701eba15cd95d90f501f": {
+    "assetId": "eip155:1/erc20:0x7087c92ec764e75e7be7701eba15cd95d90f501f",
+    "chainId": "eip155:1",
+    "name": "MATT",
+    "precision": 18,
+    "color": "#351E50",
+    "icon": "https://assets.coingecko.com/coins/images/39199/large/MATT.jpg?1721020032",
+    "symbol": "MATT",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -39593,7 +39677,7 @@
   "eip155:1/erc20:0x77163c968c2506077dbe74838dea72314a2d5760": {
     "assetId": "eip155:1/erc20:0x77163c968c2506077dbe74838dea72314a2d5760",
     "chainId": "eip155:1",
-    "name": "SOMA",
+    "name": "SOMA finance",
     "precision": 18,
     "color": "#040506",
     "icon": "https://assets.coingecko.com/coins/images/38833/large/somatoken-soma.png?1719197680",
@@ -40092,18 +40176,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0x78d448a1d1fedaa3e916f467568e86081e0f4df5": {
-    "assetId": "eip155:1/erc20:0x78d448a1d1fedaa3e916f467568e86081e0f4df5",
-    "chainId": "eip155:1",
-    "name": "MetaBET",
-    "precision": 18,
-    "color": "#9A5A58",
-    "icon": "https://assets.coingecko.com/coins/images/22778/large/y5TphxL.jpeg?1696522080",
-    "symbol": "MBET",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0x78da5799cf427fee11e9996982f4150ece7a99a7": {
     "assetId": "eip155:1/erc20:0x78da5799cf427fee11e9996982f4150ece7a99a7",
     "chainId": "eip155:1",
@@ -40143,6 +40215,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "chainId": "eip155:1",
     "color": "#c44387"
+  },
+  "eip155:1/erc20:0x790814cd782983fab4d7b92cf155187a865d9f18": {
+    "assetId": "eip155:1/erc20:0x790814cd782983fab4d7b92cf155187a865d9f18",
+    "chainId": "eip155:1",
+    "name": "Matt 0x79",
+    "precision": 9,
+    "color": "#86B9D6",
+    "icon": "https://assets.coingecko.com/coins/images/39195/large/Matt_Furie.jpg?1721017162",
+    "symbol": "MATT",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x79126d32a86e6663f3aaac4527732d0701c1ae6c": {
     "assetId": "eip155:1/erc20:0x79126d32a86e6663f3aaac4527732d0701c1ae6c",
@@ -40781,6 +40865,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x7abc8a5768e6be61a6c693a6e4eacb5b60602c4d": {
+    "assetId": "eip155:1/erc20:0x7abc8a5768e6be61a6c693a6e4eacb5b60602c4d",
+    "chainId": "eip155:1",
+    "name": "Covalent X Token",
+    "precision": 18,
+    "color": "#53FB6B",
+    "icon": "https://assets.coingecko.com/coins/images/39177/large/CXT_Ticker.png?1720829918",
+    "symbol": "CXT",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x7acc3f723419fa0c1f789618f798e75c5189c24f": {
     "assetId": "eip155:1/erc20:0x7acc3f723419fa0c1f789618f798e75c5189c24f",
     "chainId": "eip155:1",
@@ -41230,11 +41326,11 @@
   "eip155:1/erc20:0x7c7ca79e0cdc2dbdedd8bd1f527414a0ff1d15c9": {
     "assetId": "eip155:1/erc20:0x7c7ca79e0cdc2dbdedd8bd1f527414a0ff1d15c9",
     "symbol": "UNI-V2",
-    "name": "ETH / GONDOLA",
+    "name": "ETH/GONDOLA Pool",
     "precision": 18,
     "icons": [
       "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png",
-      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xd43fba1f38d9b306aeef9d78ad177d51ef802b46.png"
+      "https://assets.coingecko.com/coins/images/39090/large/Gondola_Logo_CG.png?1720484225"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
     "explorer": "https://etherscan.io",
@@ -41546,6 +41642,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "chainId": "eip155:1",
     "color": "#2ede24"
+  },
+  "eip155:1/erc20:0x7d64bde04e64be1c4cae808719c1127f2ccc252b": {
+    "assetId": "eip155:1/erc20:0x7d64bde04e64be1c4cae808719c1127f2ccc252b",
+    "chainId": "eip155:1",
+    "name": "Bully Ze Bull",
+    "precision": 9,
+    "color": "#31C731",
+    "icon": "https://assets.coingecko.com/coins/images/39196/large/1000000143.png?1721018763",
+    "symbol": "BULLY",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x7d680b985f8c3a250e5390d1bf9051923d0680c3": {
     "assetId": "eip155:1/erc20:0x7d680b985f8c3a250e5390d1bf9051923d0680c3",
@@ -41941,6 +42049,22 @@
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x7f21eb7e31b1bd496f30324226746ab9df81be5b": {
+    "assetId": "eip155:1/erc20:0x7f21eb7e31b1bd496f30324226746ab9df81be5b",
+    "symbol": "UNI-V2",
+    "name": "GNOMY / ETH",
+    "precision": 18,
+    "icons": [
+      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6439221d2b06a4cdf38f52a55294ddc28e1bed08.png",
+      "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
+    "explorer": "https://etherscan.io",
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "chainId": "eip155:1",
+    "color": "#fb11e3"
   },
   "eip155:1/erc20:0x7f280dac515121dcda3eac69eb4c13a52392cace": {
     "assetId": "eip155:1/erc20:0x7f280dac515121dcda3eac69eb4c13a52392cace",
@@ -44080,18 +44204,6 @@
     "color": "#F438FC",
     "icon": "https://assets.coingecko.com/coins/images/27018/large/Okidoki_Logo.png?1696526070",
     "symbol": "DOKI",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0x86b4dbe5d203e634a12364c0e428fa242a3fba98": {
-    "assetId": "eip155:1/erc20:0x86b4dbe5d203e634a12364c0e428fa242a3fba98",
-    "chainId": "eip155:1",
-    "name": "poundtoken",
-    "precision": 18,
-    "color": "#77E9B1",
-    "icon": "https://assets.coingecko.com/coins/images/26591/large/1GBP_logo_black_%281%29.png?1712869127",
-    "symbol": "GBPT",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -49572,6 +49684,18 @@
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x97872eafd79940c7b24f7bcc1eadb1457347adc9"
   },
+  "eip155:1/erc20:0x97a9a15168c22b3c137e6381037e1499c8ad0978": {
+    "assetId": "eip155:1/erc20:0x97a9a15168c22b3c137e6381037e1499c8ad0978",
+    "chainId": "eip155:1",
+    "name": "Data Ownership Protocol",
+    "precision": 18,
+    "color": "#040404",
+    "icon": "https://assets.coingecko.com/coins/images/36706/large/DOP-Round-200x200.png?1720836160",
+    "symbol": "DOP",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x97a9bac06f90940bce9caec2b880ff17707519e4": {
     "assetId": "eip155:1/erc20:0x97a9bac06f90940bce9caec2b880ff17707519e4",
     "chainId": "eip155:1",
@@ -49593,6 +49717,18 @@
     "color": "#9EEF8F",
     "icon": "https://assets.coingecko.com/coins/images/16388/large/94SwpUOP_400x400.jpg?1696515986",
     "symbol": "SENT",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0x97aee01ed2aabad9f54692f94461ae761d225f17": {
+    "assetId": "eip155:1/erc20:0x97aee01ed2aabad9f54692f94461ae761d225f17",
+    "chainId": "eip155:1",
+    "name": "DEGA",
+    "precision": 18,
+    "color": "#0C0525",
+    "icon": "https://assets.coingecko.com/coins/images/39153/large/DEGA_Coin.png?1720774074",
+    "symbol": "DEGA",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -50036,6 +50172,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0x99999999999997fceb5549c58ab66df52385ca4d": {
+    "assetId": "eip155:1/erc20:0x99999999999997fceb5549c58ab66df52385ca4d",
+    "chainId": "eip155:1",
+    "name": "Genesis",
+    "precision": 18,
+    "color": "#BDC4D6",
+    "icon": "https://assets.coingecko.com/coins/images/39147/large/ZX.jpg?1720767239",
+    "symbol": "GEN",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0x99a01a4d6a4d621094983050d9a2f10b2912e53d": {
     "assetId": "eip155:1/erc20:0x99a01a4d6a4d621094983050d9a2f10b2912e53d",
     "chainId": "eip155:1",
@@ -50242,10 +50390,10 @@
   "eip155:1/erc20:0x9a741cc15028b32b159f173f3ae6f88ac2b6921b": {
     "assetId": "eip155:1/erc20:0x9a741cc15028b32b159f173f3ae6f88ac2b6921b",
     "symbol": "UNI-V2",
-    "name": "MOJO / ETH",
+    "name": "MOJO/ETH Pool",
     "precision": 18,
     "icons": [
-      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x07ddacf367f0d40bd68b4b80b4709a37bdc9f847.png",
+      "https://assets.coingecko.com/coins/images/39107/large/Mojo.png?1720571015",
       "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
@@ -51089,6 +51237,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x9c78ee466d6cb57a4d01fd887d2b5dfb2d46288f"
+  },
+  "eip155:1/erc20:0x9c7beba8f6ef6643abd725e45a4e8387ef260649": {
+    "assetId": "eip155:1/erc20:0x9c7beba8f6ef6643abd725e45a4e8387ef260649",
+    "chainId": "eip155:1",
+    "name": "G Token on Ethereum",
+    "precision": 18,
+    "color": "#C68159",
+    "icon": "https://assets.coingecko.com/coins/images/39200/large/gravity.jpg?1721020647",
+    "symbol": "G",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0x9c7d4fb43919def524c1a9d92fe836169eaf0615": {
     "assetId": "eip155:1/erc20:0x9c7d4fb43919def524c1a9d92fe836169eaf0615",
@@ -52530,10 +52690,10 @@
   "eip155:1/erc20:0xa09b5e12eda158d8a89ddf42fb813ed05aeb66e3": {
     "assetId": "eip155:1/erc20:0xa09b5e12eda158d8a89ddf42fb813ed05aeb66e3",
     "symbol": "UNI-V2",
-    "name": "XROOTAI / ETH",
+    "name": "XROOTAI/ETH Pool",
     "precision": 18,
     "icons": [
-      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x15a7edbbd8909358ae91a278b42d8ebf0ce9452e.png",
+      "https://assets.coingecko.com/coins/images/37003/large/200x200.png?1713071061",
       "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
@@ -54105,7 +54265,7 @@
     "name": "Kennedy Memecoin",
     "precision": 18,
     "color": "#89454F",
-    "icon": "https://assets.coingecko.com/coins/images/37105/large/bobby.jpeg?1717750141",
+    "icon": "https://assets.coingecko.com/coins/images/37105/large/Token_Image.png?1721025878",
     "symbol": "BOBBY",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -55549,6 +55709,22 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0xa93e7cd5dd6d228e67cbfdcb5523d4346c312b87": {
+    "assetId": "eip155:1/erc20:0xa93e7cd5dd6d228e67cbfdcb5523d4346c312b87",
+    "symbol": "UNI-V2",
+    "name": "GEN / ETH",
+    "precision": 18,
+    "icons": [
+      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x99999999999997fceb5549c58ab66df52385ca4d.png",
+      "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
+    "explorer": "https://etherscan.io",
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "chainId": "eip155:1",
+    "color": "#40b002"
+  },
   "eip155:1/erc20:0xa95c5ebb86e0de73b4fb8c47a45b792cfea28c23": {
     "assetId": "eip155:1/erc20:0xa95c5ebb86e0de73b4fb8c47a45b792cfea28c23",
     "chainId": "eip155:1",
@@ -55632,11 +55808,11 @@
   "eip155:1/erc20:0xa9b69403554f3dd70acbc6daf6ec68e8d2f481cd": {
     "assetId": "eip155:1/erc20:0xa9b69403554f3dd70acbc6daf6ec68e8d2f481cd",
     "symbol": "UNI-V2",
-    "name": "ETH/BORPA Pool",
+    "name": "ETH/GORPLES Pool",
     "precision": 18,
     "icons": [
       "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png",
-      "https://assets.coingecko.com/coins/images/38681/large/borpa.jpeg?1718333210"
+      "https://assets.coingecko.com/coins/images/38681/large/Round_Avatar.png?1720520435"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
     "explorer": "https://etherscan.io",
@@ -56324,7 +56500,7 @@
   "eip155:1/erc20:0xac28c9178acc8ba4a11a29e013a3a2627086e422": {
     "assetId": "eip155:1/erc20:0xac28c9178acc8ba4a11a29e013a3a2627086e422",
     "chainId": "eip155:1",
-    "name": "Backed MicroStrategy",
+    "name": "Backed MicroStrategy on Ethereum",
     "precision": 18,
     "color": "#D03039",
     "icon": "https://assets.coingecko.com/coins/images/38914/large/b-MSTR-200x200.png?1719474793",
@@ -61255,6 +61431,22 @@
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:43114/erc20:0xbbcb0356bb9e6b3faa5cbf9e5f36185d53403ac9"
   },
+  "eip155:1/erc20:0xbbd2ca33ff2988c028447de1c5c668db1ed94cfa": {
+    "assetId": "eip155:1/erc20:0xbbd2ca33ff2988c028447de1c5c668db1ed94cfa",
+    "symbol": "UNI-V2",
+    "name": "ANDWU/ETH Pool",
+    "precision": 18,
+    "icons": [
+      "https://assets.coingecko.com/coins/images/39122/large/AndWu_Logo_Tsp_200x200.png?1720627160",
+      "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
+    "explorer": "https://etherscan.io",
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "chainId": "eip155:1",
+    "color": "#df9962"
+  },
   "eip155:1/erc20:0xbbd8ec45ee8707cb39faa05aed50f450a06fa2bb": {
     "assetId": "eip155:1/erc20:0xbbd8ec45ee8707cb39faa05aed50f450a06fa2bb",
     "symbol": "UNI-V2",
@@ -62879,6 +63071,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xc08512927d12348f6620a698105e1baac6ecd911"
+  },
+  "eip155:1/erc20:0xc08e7e23c235073c6807c2efe7021304cb7c2815": {
+    "assetId": "eip155:1/erc20:0xc08e7e23c235073c6807c2efe7021304cb7c2815",
+    "chainId": "eip155:1",
+    "name": "StraitsX XUSD",
+    "precision": 6,
+    "color": "#3C8464",
+    "icon": "https://assets.coingecko.com/coins/images/39180/large/XUSD_Logo_200px.png?1720850024",
+    "symbol": "XUSD",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0xc092a137df3cf2b9e5971ba1874d26487c12626d": {
     "assetId": "eip155:1/erc20:0xc092a137df3cf2b9e5971ba1874d26487c12626d",
@@ -65183,6 +65387,22 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0xc783d210c483d76d158fd502af6b48439ffed9c5": {
+    "assetId": "eip155:1/erc20:0xc783d210c483d76d158fd502af6b48439ffed9c5",
+    "symbol": "UNI-V2",
+    "name": "CXT / ETH",
+    "precision": 18,
+    "icons": [
+      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x7abc8a5768e6be61a6c693a6e4eacb5b60602c4d.png",
+      "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
+    "explorer": "https://etherscan.io",
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "chainId": "eip155:1",
+    "color": "#204c01"
+  },
   "eip155:1/erc20:0xc78a697ca2eec28682d6784ce588ab774c101cd2": {
     "assetId": "eip155:1/erc20:0xc78a697ca2eec28682d6784ce588ab774c101cd2",
     "chainId": "eip155:1",
@@ -65688,6 +65908,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0xc96de26018a54d51c097160568752c4e3bd6c364": {
+    "assetId": "eip155:1/erc20:0xc96de26018a54d51c097160568752c4e3bd6c364",
+    "chainId": "eip155:1",
+    "name": "Ignition FBTC",
+    "precision": 8,
+    "color": "#891DFC",
+    "icon": "https://assets.coingecko.com/coins/images/39182/large/FBTC_LOGO.png?1720850455",
+    "symbol": "FBTC",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0xc96df921009b790dffca412375251ed1a2b75c60": {
     "assetId": "eip155:1/erc20:0xc96df921009b790dffca412375251ed1a2b75c60",
     "chainId": "eip155:1",
@@ -66056,18 +66288,6 @@
     "color": "#5F533E",
     "icon": "https://assets.coingecko.com/coins/images/37710/large/0obdVc3N_400x400.jpg?1715275337",
     "symbol": "NODED",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
-  "eip155:1/erc20:0xca9d8ef4ba15ae66347b3d22afe2970b89980f88": {
-    "assetId": "eip155:1/erc20:0xca9d8ef4ba15ae66347b3d22afe2970b89980f88",
-    "chainId": "eip155:1",
-    "name": "Innova DeFi",
-    "precision": 18,
-    "color": "#29232B",
-    "icon": "https://assets.coingecko.com/coins/images/34023/large/Innova.png?1703672390",
-    "symbol": "INNOVA",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -68310,18 +68530,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xd1d92f1c5524d93ced7bf6f418c8bf8abf68ac66": {
-    "assetId": "eip155:1/erc20:0xd1d92f1c5524d93ced7bf6f418c8bf8abf68ac66",
-    "chainId": "eip155:1",
-    "name": "Bull Frog",
-    "precision": 18,
-    "color": "#049CFC",
-    "icon": "https://assets.coingecko.com/coins/images/31612/large/Bull200.png?1696530428",
-    "symbol": "BULL",
-    "explorer": "https://etherscan.io",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
-  },
   "eip155:1/erc20:0xd1e3e495a2346943012faba8dd3b47fee76f8ee1": {
     "assetId": "eip155:1/erc20:0xd1e3e495a2346943012faba8dd3b47fee76f8ee1",
     "symbol": "UNI-V2",
@@ -68740,22 +68948,6 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
-  "eip155:1/erc20:0xd30567f1d084f411572f202ebb13261ce9f46325": {
-    "assetId": "eip155:1/erc20:0xd30567f1d084f411572f202ebb13261ce9f46325",
-    "symbol": "UNI-V2",
-    "name": "MBET/ETH Pool",
-    "precision": 18,
-    "icons": [
-      "https://assets.coingecko.com/coins/images/22778/large/y5TphxL.jpeg?1696522080",
-      "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
-    ],
-    "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
-    "explorer": "https://etherscan.io",
-    "explorerTxLink": "https://etherscan.io/tx/",
-    "explorerAddressLink": "https://etherscan.io/address/",
-    "chainId": "eip155:1",
-    "color": "#b3c27c"
-  },
   "eip155:1/erc20:0xd31695a1d35e489252ce57b129fd4b1b05e6acac": {
     "assetId": "eip155:1/erc20:0xd31695a1d35e489252ce57b129fd4b1b05e6acac",
     "chainId": "eip155:1",
@@ -69113,7 +69305,7 @@
   "eip155:1/erc20:0xd417144312dbf50465b1c641d016962017ef6240": {
     "assetId": "eip155:1/erc20:0xd417144312dbf50465b1c641d016962017ef6240",
     "chainId": "eip155:1",
-    "name": "Covalent",
+    "name": "Covalent Query Token",
     "precision": 18,
     "color": "#040424",
     "icon": "https://rawcdn.githack.com/trustwallet/assets/master/blockchains/ethereum/assets/0xD417144312DbF50465b1C641d016962017Ef6240/logo.png",
@@ -69826,14 +70018,15 @@
   "eip155:1/erc20:0xd6c7bb8531295e88d364ea67d5d1acc7d3f87454": {
     "assetId": "eip155:1/erc20:0xd6c7bb8531295e88d364ea67d5d1acc7d3f87454",
     "chainId": "eip155:1",
-    "name": "Fautor",
+    "name": "Fautor on Ethereum",
     "precision": 18,
     "color": "#04F464",
     "icon": "https://assets.coingecko.com/coins/images/38727/large/main_green.png?1718478384",
     "symbol": "FTR",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
-    "explorerTxLink": "https://etherscan.io/tx/"
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xd6c7bb8531295e88d364ea67d5d1acc7d3f87454"
   },
   "eip155:1/erc20:0xd6caf5bd23cf057f5fccce295dcc50c01c198707": {
     "assetId": "eip155:1/erc20:0xd6caf5bd23cf057f5fccce295dcc50c01c198707",
@@ -70472,7 +70665,7 @@
   "eip155:1/erc20:0xd8b95b1987741849ca7e71e976aeb535fd2e55a2": {
     "assetId": "eip155:1/erc20:0xd8b95b1987741849ca7e71e976aeb535fd2e55a2",
     "chainId": "eip155:1",
-    "name": "Backed Swiss Domestic Government Bond 0",
+    "name": "Backed Swiss Domestic Government Bond 0 on Ethereum",
     "precision": 18,
     "color": "#444B57",
     "icon": "https://assets.coingecko.com/coins/images/38920/large/b-CSBGC3-200x200.png?1719513620",
@@ -72949,6 +73142,22 @@
     "chainId": "eip155:1",
     "color": "#b8c054"
   },
+  "eip155:1/erc20:0xe05e33249310a13e9bafac1f3886b7a08d351ea7": {
+    "assetId": "eip155:1/erc20:0xe05e33249310a13e9bafac1f3886b7a08d351ea7",
+    "symbol": "UNI-V2",
+    "name": "USPEPE / ETH",
+    "precision": 18,
+    "icons": [
+      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x07040971246a73ebda9cf29ea1306bb47c7c4e76.png",
+      "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
+    "explorer": "https://etherscan.io",
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "chainId": "eip155:1",
+    "color": "#9bc1d0"
+  },
   "eip155:1/erc20:0xe063f04f280c60aeca68b38341c2eecbec703ae2": {
     "assetId": "eip155:1/erc20:0xe063f04f280c60aeca68b38341c2eecbec703ae2",
     "chainId": "eip155:1",
@@ -72976,6 +73185,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "chainId": "eip155:1",
     "color": "#1c7c7f"
+  },
+  "eip155:1/erc20:0xe0797ec1d0bb0bec541a82c5262c3b0f93f68bfe": {
+    "assetId": "eip155:1/erc20:0xe0797ec1d0bb0bec541a82c5262c3b0f93f68bfe",
+    "chainId": "eip155:1",
+    "name": "Joker on Ethereum",
+    "precision": 15,
+    "color": "#3F76EB",
+    "icon": "https://assets.coingecko.com/coins/images/39154/large/photo_2024-07-10_10-21-01.jpg?1720774237",
+    "symbol": "JOKER",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
   },
   "eip155:1/erc20:0xe07c41e9cdf7e0a7800e4bbf90d414654fd6413d": {
     "assetId": "eip155:1/erc20:0xe07c41e9cdf7e0a7800e4bbf90d414654fd6413d",
@@ -74069,6 +74290,22 @@
     "explorerTxLink": "https://etherscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xe41d2489571d322189246dafa5ebde1f4699f498"
   },
+  "eip155:1/erc20:0xe43459ce58e22ad7d33169cf0279f11f549f1892": {
+    "assetId": "eip155:1/erc20:0xe43459ce58e22ad7d33169cf0279f11f549f1892",
+    "symbol": "UNI-V2",
+    "name": "TUZKI / ETH",
+    "precision": 18,
+    "icons": [
+      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0x6d68015171eaa7af9a5a0a103664cf1e506ff699.png",
+      "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
+    "explorer": "https://etherscan.io",
+    "explorerTxLink": "https://etherscan.io/tx/",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "chainId": "eip155:1",
+    "color": "#1bea94"
+  },
   "eip155:1/erc20:0xe453c3409f8ad2b1fe1ed08e189634d359705a5b": {
     "assetId": "eip155:1/erc20:0xe453c3409f8ad2b1fe1ed08e189634d359705a5b",
     "chainId": "eip155:1",
@@ -74601,11 +74838,11 @@
   "eip155:1/erc20:0xe5ea0e1114ca43d919630ab2026b392d35a0ac2f": {
     "assetId": "eip155:1/erc20:0xe5ea0e1114ca43d919630ab2026b392d35a0ac2f",
     "symbol": "UNI-V2",
-    "name": "ETH/ZINU Pool",
+    "name": "ETH / ZINU",
     "precision": 18,
     "icons": [
       "https://rawcdn.githack.com/trustwallet/assets/32e51d582a890b3dd3135fe3ee7c20c2fd699a6d/blockchains/ethereum/info/logo.png",
-      "https://assets.coingecko.com/coins/images/28562/large/zinu_new.png?1696527552"
+      "https://storage.googleapis.com/zapper-fi-assets/tokens/ethereum/0xc5fdf3569af74f3b3e97e46a187a626352d2d508.png"
     ],
     "icon": "https://raw.githubusercontent.com/trustwallet/assets/b7a5f12d893fcf58e0eb1dd64478f076857b720b/blockchains/ethereum/assets/0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984/logo.png",
     "explorer": "https://etherscan.io",
@@ -79636,6 +79873,18 @@
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
   },
+  "eip155:1/erc20:0xf6801c3e4108ead0deb216a3295338a582734c24": {
+    "assetId": "eip155:1/erc20:0xf6801c3e4108ead0deb216a3295338a582734c24",
+    "chainId": "eip155:1",
+    "name": "LifeBankChain",
+    "precision": 18,
+    "color": "#EAF7F9",
+    "icon": "https://assets.coingecko.com/coins/images/39183/large/LBC_LOGO.jpg?1720850935",
+    "symbol": "LBC",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
   "eip155:1/erc20:0xf680429328caaacabee69b7a9fdb21a71419c063": {
     "assetId": "eip155:1/erc20:0xf680429328caaacabee69b7a9fdb21a71419c063",
     "chainId": "eip155:1",
@@ -80445,10 +80694,10 @@
   "eip155:1/erc20:0xf944e35f95e819e752f3ccb5faf40957d311e8c5": {
     "assetId": "eip155:1/erc20:0xf944e35f95e819e752f3ccb5faf40957d311e8c5",
     "chainId": "eip155:1",
-    "name": "Moca",
+    "name": "Moca Coin",
     "precision": 18,
     "color": "#C35B9A",
-    "icon": "https://assets.coingecko.com/coins/images/39017/large/MOCA_Token_Image.png?1719935812",
+    "icon": "https://assets.coingecko.com/coins/images/37812/large/moca.jpg?1720693068",
     "symbol": "MOCA",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
@@ -81615,6 +81864,18 @@
     "color": "#C86A6D",
     "icon": "https://assets.coingecko.com/coins/images/28714/large/timeless-logo_3x.png?1696527695",
     "symbol": "LIT",
+    "explorer": "https://etherscan.io",
+    "explorerAddressLink": "https://etherscan.io/address/",
+    "explorerTxLink": "https://etherscan.io/tx/"
+  },
+  "eip155:1/erc20:0xfd03723a9a3abe0562451496a9a394d2c4bad4ab": {
+    "assetId": "eip155:1/erc20:0xfd03723a9a3abe0562451496a9a394d2c4bad4ab",
+    "chainId": "eip155:1",
+    "name": "Dyad",
+    "precision": 18,
+    "color": "#DFDFDF",
+    "icon": "https://assets.coingecko.com/coins/images/39184/large/dyadtemplogo.png?1720851453",
+    "symbol": "DYAD",
     "explorer": "https://etherscan.io",
     "explorerAddressLink": "https://etherscan.io/address/",
     "explorerTxLink": "https://etherscan.io/tx/"
@@ -82961,6 +83222,18 @@
     "explorerAddressLink": "https://optimistic.etherscan.io/address/",
     "explorerTxLink": "https://optimistic.etherscan.io/tx/"
   },
+  "eip155:10/erc20:0x25193034153afb4251a8e02a8db0deaef4c876f6": {
+    "assetId": "eip155:10/erc20:0x25193034153afb4251a8e02a8db0deaef4c876f6",
+    "chainId": "eip155:10",
+    "name": "Zunami Governance Token on Optimism",
+    "precision": 18,
+    "color": "#040404",
+    "icon": "https://assets.coingecko.com/coins/images/38298/large/ZUN_200x200.png?1717194404",
+    "symbol": "ZUN",
+    "explorer": "https://optimistic.etherscan.io",
+    "explorerAddressLink": "https://optimistic.etherscan.io/address/",
+    "explorerTxLink": "https://optimistic.etherscan.io/tx/"
+  },
   "eip155:10/erc20:0x2561aa2bb1d2eb6629edd7b0938d7679b8b49f9e": {
     "assetId": "eip155:10/erc20:0x2561aa2bb1d2eb6629edd7b0938d7679b8b49f9e",
     "chainId": "eip155:10",
@@ -83782,7 +84055,7 @@
   "eip155:10/erc20:0x7f5c764cbc14f9669b88837ca1490cca17c31607": {
     "assetId": "eip155:10/erc20:0x7f5c764cbc14f9669b88837ca1490cca17c31607",
     "chainId": "eip155:10",
-    "name": "Bridged USDC  Optimism ",
+    "name": "Standard Bridged USDC e  Optimism ",
     "precision": 6,
     "color": "#2E7ACD",
     "icon": "https://assets.coingecko.com/coins/images/31580/large/USDC-icon.png?1696530397",
@@ -88189,18 +88462,6 @@
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/"
   },
-  "eip155:137/erc20:0x1e553688199d99d063c0300a12395f7cfedb03e1": {
-    "assetId": "eip155:137/erc20:0x1e553688199d99d063c0300a12395f7cfedb03e1",
-    "chainId": "eip155:137",
-    "name": "REDANCOIN on Polygon",
-    "precision": 8,
-    "color": "#245C94",
-    "icon": "https://assets.coingecko.com/coins/images/8292/large/REDAN.png?1696508493",
-    "symbol": "REDAN",
-    "explorer": "https://polygonscan.com/",
-    "explorerAddressLink": "https://polygonscan.com/address/",
-    "explorerTxLink": "https://polygonscan.com/tx/"
-  },
   "eip155:137/erc20:0x1ed02954d60ba14e26c230eec40cbac55fa3aeea": {
     "assetId": "eip155:137/erc20:0x1ed02954d60ba14e26c230eec40cbac55fa3aeea",
     "chainId": "eip155:137",
@@ -88322,18 +88583,6 @@
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xc8d3dcb63c38607cb0c9d3f55e8ecce628a01c36"
-  },
-  "eip155:137/erc20:0x218645f85ff27fc456ef46c3cdacbf5c40b2f9e8": {
-    "assetId": "eip155:137/erc20:0x218645f85ff27fc456ef46c3cdacbf5c40b2f9e8",
-    "chainId": "eip155:137",
-    "name": "Joystick club",
-    "precision": 18,
-    "color": "#8344FB",
-    "icon": "https://assets.coingecko.com/coins/images/21473/large/android-chrome-192x192.png?1696520834",
-    "symbol": "JOY",
-    "explorer": "https://polygonscan.com/",
-    "explorerAddressLink": "https://polygonscan.com/address/",
-    "explorerTxLink": "https://polygonscan.com/tx/"
   },
   "eip155:137/erc20:0x21a00838e6b2d4aa3ac4bbc11111be011e1ca111": {
     "assetId": "eip155:137/erc20:0x21a00838e6b2d4aa3ac4bbc11111be011e1ca111",
@@ -88601,18 +88850,6 @@
     "color": "#19131C",
     "icon": "https://assets.coingecko.com/coins/images/34887/large/_W3G_Token.png?1706539140",
     "symbol": "W3G",
-    "explorer": "https://polygonscan.com/",
-    "explorerAddressLink": "https://polygonscan.com/address/",
-    "explorerTxLink": "https://polygonscan.com/tx/"
-  },
-  "eip155:137/erc20:0x2627c26b33f5193da4adfb26df60202479ccd2d3": {
-    "assetId": "eip155:137/erc20:0x2627c26b33f5193da4adfb26df60202479ccd2d3",
-    "chainId": "eip155:137",
-    "name": "Crypto Gladiator League",
-    "precision": 18,
-    "color": "#96A9B3",
-    "icon": "https://assets.coingecko.com/coins/images/18291/large/Scalable.png?1696517783",
-    "symbol": "CGL",
     "explorer": "https://polygonscan.com/",
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/"
@@ -95188,18 +95425,6 @@
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/"
   },
-  "eip155:137/erc20:0xa288e965e86ac4e5c03352f199cc7a66022e15a8": {
-    "assetId": "eip155:137/erc20:0xa288e965e86ac4e5c03352f199cc7a66022e15a8",
-    "chainId": "eip155:137",
-    "name": "Black Whale on Polygon",
-    "precision": 18,
-    "color": "#E6872F",
-    "icon": "https://assets.coingecko.com/coins/images/32516/large/BLK_LOGO%28200x200%29.png?1698406168",
-    "symbol": "XXX",
-    "explorer": "https://polygonscan.com/",
-    "explorerAddressLink": "https://polygonscan.com/address/",
-    "explorerTxLink": "https://polygonscan.com/tx/"
-  },
   "eip155:137/erc20:0xa2c638b78783e9afe26a16ec8b11de54eb169360": {
     "assetId": "eip155:137/erc20:0xa2c638b78783e9afe26a16ec8b11de54eb169360",
     "chainId": "eip155:137",
@@ -98366,6 +98591,18 @@
     "explorerAddressLink": "https://polygonscan.com/address/",
     "explorerTxLink": "https://polygonscan.com/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x44709a920fccf795fbc57baa433cc3dd53c44dbe"
+  },
+  "eip155:137/erc20:0xdd14c9059a5eba25a41997efc106ce0a9664b53a": {
+    "assetId": "eip155:137/erc20:0xdd14c9059a5eba25a41997efc106ce0a9664b53a",
+    "chainId": "eip155:137",
+    "name": "Healthmedi",
+    "precision": 18,
+    "color": "#A78F5B",
+    "icon": "https://assets.coingecko.com/coins/images/39168/large/200_x_200_HEALTHMEDI_LOGO.jpg?1720786508",
+    "symbol": "HMD",
+    "explorer": "https://polygonscan.com/",
+    "explorerAddressLink": "https://polygonscan.com/address/",
+    "explorerTxLink": "https://polygonscan.com/tx/"
   },
   "eip155:137/erc20:0xdd75542611d57c4b6e68168b14c3591c539022ed": {
     "assetId": "eip155:137/erc20:0xdd75542611d57c4b6e68168b14c3591c539022ed",
@@ -102302,6 +102539,18 @@
     "explorerAddressLink": "https://arbiscan.io/address/",
     "explorerTxLink": "https://arbiscan.io/tx/"
   },
+  "eip155:42161/erc20:0x346e74dc9935a9b02eb34fb84658a66010fa056d": {
+    "assetId": "eip155:42161/erc20:0x346e74dc9935a9b02eb34fb84658a66010fa056d",
+    "chainId": "eip155:42161",
+    "name": "Zunami Governance Token on Arbitrum One",
+    "precision": 18,
+    "color": "#040404",
+    "icon": "https://assets.coingecko.com/coins/images/38298/large/ZUN_200x200.png?1717194404",
+    "symbol": "ZUN",
+    "explorer": "https://arbiscan.io",
+    "explorerAddressLink": "https://arbiscan.io/address/",
+    "explorerTxLink": "https://arbiscan.io/tx/"
+  },
   "eip155:42161/erc20:0x34772c4d12f288368aa35ae7bc527a6b2b3e8906": {
     "assetId": "eip155:42161/erc20:0x34772c4d12f288368aa35ae7bc527a6b2b3e8906",
     "chainId": "eip155:42161",
@@ -106116,6 +106365,18 @@
     "explorerTxLink": "https://arbiscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x57ab1ec28d129707052df4df418d58a2d46d5f51"
   },
+  "eip155:42161/erc20:0xa992b7dde2ed1632d0b66c56744e914ed673a37f": {
+    "assetId": "eip155:42161/erc20:0xa992b7dde2ed1632d0b66c56744e914ed673a37f",
+    "chainId": "eip155:42161",
+    "name": "Agio",
+    "precision": 18,
+    "color": "#FAB526",
+    "icon": "https://assets.coingecko.com/coins/images/39146/large/rsz_64036a48422e3abd31bca6b2_agio-logo-a_1-p-1080.png?1720766707",
+    "symbol": "AGIO",
+    "explorer": "https://arbiscan.io",
+    "explorerAddressLink": "https://arbiscan.io/address/",
+    "explorerTxLink": "https://arbiscan.io/tx/"
+  },
   "eip155:42161/erc20:0xaaa6c1e32c55a7bfa8066a6fae9b42650f262418": {
     "assetId": "eip155:42161/erc20:0xaaa6c1e32c55a7bfa8066a6fae9b42650f262418",
     "chainId": "eip155:42161",
@@ -106164,6 +106425,18 @@
     "explorerAddressLink": "https://arbiscan.io/address/",
     "explorerTxLink": "https://arbiscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x5de8ab7e27f6e7a1fff3e5b337584aa43961beef"
+  },
+  "eip155:42161/erc20:0xac28c9178acc8ba4a11a29e013a3a2627086e422": {
+    "assetId": "eip155:42161/erc20:0xac28c9178acc8ba4a11a29e013a3a2627086e422",
+    "chainId": "eip155:42161",
+    "name": "Backed MicroStrategy on Arbitrum One",
+    "precision": 18,
+    "color": "#D03039",
+    "icon": "https://assets.coingecko.com/coins/images/38914/large/b-MSTR-200x200.png?1719474793",
+    "symbol": "BMSTR",
+    "explorer": "https://arbiscan.io",
+    "explorerAddressLink": "https://arbiscan.io/address/",
+    "explorerTxLink": "https://arbiscan.io/tx/"
   },
   "eip155:42161/erc20:0xacc51ffdef63fb0c014c882267c3a17261a5ed50": {
     "assetId": "eip155:42161/erc20:0xacc51ffdef63fb0c014c882267c3a17261a5ed50",
@@ -107670,6 +107943,18 @@
     "explorerTxLink": "https://arbiscan.io/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xdcee70654261af21c44c093c300ed3bb97b78192"
   },
+  "eip155:42161/erc20:0xd8b95b1987741849ca7e71e976aeb535fd2e55a2": {
+    "assetId": "eip155:42161/erc20:0xd8b95b1987741849ca7e71e976aeb535fd2e55a2",
+    "chainId": "eip155:42161",
+    "name": "Backed Swiss Domestic Government Bond 0 on Arbitrum One",
+    "precision": 18,
+    "color": "#444B57",
+    "icon": "https://assets.coingecko.com/coins/images/38920/large/b-CSBGC3-200x200.png?1719513620",
+    "symbol": "BCSBGC3",
+    "explorer": "https://arbiscan.io",
+    "explorerAddressLink": "https://arbiscan.io/address/",
+    "explorerTxLink": "https://arbiscan.io/tx/"
+  },
   "eip155:42161/erc20:0xd8f728adb72a46ae2c92234ae8870d04907786c5": {
     "assetId": "eip155:42161/erc20:0xd8f728adb72a46ae2c92234ae8870d04907786c5",
     "chainId": "eip155:42161",
@@ -108082,18 +108367,6 @@
     "color": "#C9AF8D",
     "icon": "https://assets.coingecko.com/coins/images/28893/large/jUSDC.png?1696527869",
     "symbol": "JUSDC",
-    "explorer": "https://arbiscan.io",
-    "explorerAddressLink": "https://arbiscan.io/address/",
-    "explorerTxLink": "https://arbiscan.io/tx/"
-  },
-  "eip155:42161/erc20:0xe6be2f5ab2ad4b8b146e3008f81832cf7b279f43": {
-    "assetId": "eip155:42161/erc20:0xe6be2f5ab2ad4b8b146e3008f81832cf7b279f43",
-    "chainId": "eip155:42161",
-    "name": "ToxicGarden finance SEED",
-    "precision": 18,
-    "color": "#0A3423",
-    "icon": "https://assets.coingecko.com/coins/images/30736/large/SEED200x200.png?1696529606",
-    "symbol": "SEED",
     "explorer": "https://arbiscan.io",
     "explorerAddressLink": "https://arbiscan.io/address/",
     "explorerTxLink": "https://arbiscan.io/tx/"
@@ -110554,18 +110827,6 @@
     "explorerTxLink": "https://snowtrace.dev/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x04fa0d235c4abf4bcf4787af4cf447de572ef828"
   },
-  "eip155:43114/erc20:0x3ce2fcec09879af073b53bef5f4d04327a1bc032": {
-    "assetId": "eip155:43114/erc20:0x3ce2fcec09879af073b53bef5f4d04327a1bc032",
-    "chainId": "eip155:43114",
-    "name": "Hurricane NFT",
-    "precision": 18,
-    "color": "#2777BC",
-    "icon": "https://assets.coingecko.com/coins/images/24974/large/624fd8f9e5546b00017c915d_NHCT_icon_3x.png?1696524127",
-    "symbol": "NHCT",
-    "explorer": "https://snowtrace.dev",
-    "explorerAddressLink": "https://snowtrace.dev/address/",
-    "explorerTxLink": "https://snowtrace.dev/tx/"
-  },
   "eip155:43114/erc20:0x3d8f74620857dd8ed6d0da02ceb13fd0ed8ba678": {
     "assetId": "eip155:43114/erc20:0x3d8f74620857dd8ed6d0da02ceb13fd0ed8ba678",
     "chainId": "eip155:43114",
@@ -111378,6 +111639,19 @@
     "explorerAddressLink": "https://snowtrace.dev/address/",
     "explorerTxLink": "https://snowtrace.dev/tx/"
   },
+  "eip155:43114/erc20:0x61f23250451305f6c4426e81c50ae535edf94a02": {
+    "assetId": "eip155:43114/erc20:0x61f23250451305f6c4426e81c50ae535edf94a02",
+    "chainId": "eip155:43114",
+    "name": "Fautor on Avalanche",
+    "precision": 18,
+    "color": "#04F464",
+    "icon": "https://assets.coingecko.com/coins/images/38727/large/main_green.png?1718478384",
+    "symbol": "FTR",
+    "explorer": "https://snowtrace.dev",
+    "explorerAddressLink": "https://snowtrace.dev/address/",
+    "explorerTxLink": "https://snowtrace.dev/tx/",
+    "relatedAssetKey": "eip155:1/erc20:0xd6c7bb8531295e88d364ea67d5d1acc7d3f87454"
+  },
   "eip155:43114/erc20:0x625e7708f30ca75bfd92586e17077590c60eb4cd": {
     "assetId": "eip155:43114/erc20:0x625e7708f30ca75bfd92586e17077590c60eb4cd",
     "chainId": "eip155:43114",
@@ -111410,18 +111684,6 @@
     "color": "#491EEC",
     "icon": "https://assets.coingecko.com/coins/images/18323/large/arbit.png?1696517814",
     "symbol": "GMX",
-    "explorer": "https://snowtrace.dev",
-    "explorerAddressLink": "https://snowtrace.dev/address/",
-    "explorerTxLink": "https://snowtrace.dev/tx/"
-  },
-  "eip155:43114/erc20:0x636e5a965c7b1917663aa4b879b294401ec90d48": {
-    "assetId": "eip155:43114/erc20:0x636e5a965c7b1917663aa4b879b294401ec90d48",
-    "chainId": "eip155:43114",
-    "name": "Swift Bot",
-    "precision": 10,
-    "color": "#CDB5B5",
-    "icon": "https://assets.coingecko.com/coins/images/33701/large/bot_00000.jpg?1702826141",
-    "symbol": "SWIFT",
     "explorer": "https://snowtrace.dev",
     "explorerAddressLink": "https://snowtrace.dev/address/",
     "explorerTxLink": "https://snowtrace.dev/tx/"
@@ -113597,18 +113859,6 @@
     "explorerAddressLink": "https://snowtrace.dev/address/",
     "explorerTxLink": "https://snowtrace.dev/tx/"
   },
-  "eip155:43114/erc20:0xc09304620876777d0958ce568257e46f8445ba4f": {
-    "assetId": "eip155:43114/erc20:0xc09304620876777d0958ce568257e46f8445ba4f",
-    "chainId": "eip155:43114",
-    "name": "Snowball",
-    "precision": 9,
-    "color": "#8DBEC6",
-    "icon": "https://assets.coingecko.com/coins/images/34455/large/IMG_20240110_173333_371.jpg?1704932715",
-    "symbol": "SNOX",
-    "explorer": "https://snowtrace.dev",
-    "explorerAddressLink": "https://snowtrace.dev/address/",
-    "explorerTxLink": "https://snowtrace.dev/tx/"
-  },
   "eip155:43114/erc20:0xc0c5aa69dbe4d6dddfbc89c0957686ec60f24389": {
     "assetId": "eip155:43114/erc20:0xc0c5aa69dbe4d6dddfbc89c0957686ec60f24389",
     "chainId": "eip155:43114",
@@ -113894,18 +114144,6 @@
     "explorerAddressLink": "https://snowtrace.dev/address/",
     "explorerTxLink": "https://snowtrace.dev/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x090185f2135308bad17527004364ebcc2d37e5f6"
-  },
-  "eip155:43114/erc20:0xceee63ff114f8e8debf5e78a14e770e5b905ea91": {
-    "assetId": "eip155:43114/erc20:0xceee63ff114f8e8debf5e78a14e770e5b905ea91",
-    "chainId": "eip155:43114",
-    "name": "Meta Oasis",
-    "precision": 18,
-    "color": "#B0BBC7",
-    "icon": "https://assets.coingecko.com/coins/images/34479/large/meta.jpg?1704999595",
-    "symbol": "AIM",
-    "explorer": "https://snowtrace.dev",
-    "explorerAddressLink": "https://snowtrace.dev/address/",
-    "explorerTxLink": "https://snowtrace.dev/tx/"
   },
   "eip155:43114/erc20:0xcf8419a615c57511807236751c0af38db4ba3351": {
     "assetId": "eip155:43114/erc20:0xcf8419a615c57511807236751c0af38db4ba3351",
@@ -119089,18 +119327,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0x1a57d349aa36e54e5a36fd99d93d27fd42f71491": {
-    "assetId": "eip155:56/bep20:0x1a57d349aa36e54e5a36fd99d93d27fd42f71491",
-    "chainId": "eip155:56",
-    "name": "Unlock Maverick on BNB Smart Chain",
-    "precision": 18,
-    "color": "#E4DDD7",
-    "icon": "https://assets.coingecko.com/coins/images/31264/large/clean.jpg?1696530088",
-    "symbol": "UNKMAV",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0x1a8e64b7d6c34d46671f817c0ffa041cd9cee87d": {
     "assetId": "eip155:56/bep20:0x1a8e64b7d6c34d46671f817c0ffa041cd9cee87d",
     "chainId": "eip155:56",
@@ -119747,18 +119973,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0x1e553688199d99d063c0300a12395f7cfedb03e1": {
-    "assetId": "eip155:56/bep20:0x1e553688199d99d063c0300a12395f7cfedb03e1",
-    "chainId": "eip155:56",
-    "name": "REDANCOIN on BNB Smart Chain",
-    "precision": 8,
-    "color": "#245C94",
-    "icon": "https://assets.coingecko.com/coins/images/8292/large/REDAN.png?1696508493",
-    "symbol": "REDAN",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0x1e7be347d718b768c4736c13ea217c53885be151": {
     "assetId": "eip155:56/bep20:0x1e7be347d718b768c4736c13ea217c53885be151",
     "chainId": "eip155:56",
@@ -120254,6 +120468,18 @@
     "color": "#EFF9F2",
     "icon": "https://assets.coingecko.com/coins/images/18342/large/bcpay.jpg?1696517832",
     "symbol": "BCPAY",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0x21fd16cd0ef24a49d28429921e335bb0c1bfadb3": {
+    "assetId": "eip155:56/bep20:0x21fd16cd0ef24a49d28429921e335bb0c1bfadb3",
+    "chainId": "eip155:56",
+    "name": "4",
+    "precision": 18,
+    "color": "#E4B117",
+    "icon": "https://assets.coingecko.com/coins/images/39198/large/photo_2024-07-11_05.22.54_%281%29.jpeg?1721019842",
+    "symbol": "FOUR",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -121396,6 +121622,18 @@
     "color": "#FCEE0A",
     "icon": "https://assets.coingecko.com/coins/images/34088/large/logo.png?1703911612",
     "symbol": "FOMO",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0x297c6470cc7a3fe5cf8e5d977c33a2d4b4d9b126": {
+    "assetId": "eip155:56/bep20:0x297c6470cc7a3fe5cf8e5d977c33a2d4b4d9b126",
+    "chainId": "eip155:56",
+    "name": "ONFA",
+    "precision": 18,
+    "color": "#24D48C",
+    "icon": "https://assets.coingecko.com/coins/images/39159/large/logo-onfa-circle-green.png?1720776070",
+    "symbol": "OFT",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -129099,7 +129337,7 @@
   "eip155:56/bep20:0x57c58c724460f10bd75ffac248c2621818c086d5": {
     "assetId": "eip155:56/bep20:0x57c58c724460f10bd75ffac248c2621818c086d5",
     "chainId": "eip155:56",
-    "name": "Joker",
+    "name": "Joker on BNB Smart Chain",
     "precision": 9,
     "color": "#181214",
     "icon": "https://assets.coingecko.com/coins/images/35036/large/joker.jpeg?1707191709",
@@ -129377,18 +129615,6 @@
     "color": "#BC934A",
     "icon": "https://assets.coingecko.com/coins/images/25279/large/cat5.png?1696524419",
     "symbol": "CAT",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0x59f6b2435cd1421f409907ad2d9f811849ca555f": {
-    "assetId": "eip155:56/bep20:0x59f6b2435cd1421f409907ad2d9f811849ca555f",
-    "chainId": "eip155:56",
-    "name": "Tank Battle",
-    "precision": 18,
-    "color": "#2268CC",
-    "icon": "https://assets.coingecko.com/coins/images/22917/large/15695.png?1696522214",
-    "symbol": "TBL",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -130171,18 +130397,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0x5eeb28b5aef44b6664b342d23b1aadce84196386": {
-    "assetId": "eip155:56/bep20:0x5eeb28b5aef44b6664b342d23b1aadce84196386",
-    "chainId": "eip155:56",
-    "name": "World of Legends",
-    "precision": 18,
-    "color": "#A236EF",
-    "icon": "https://assets.coingecko.com/coins/images/29504/large/WOL-200x200n_copy.png?1696528449",
-    "symbol": "WOL",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0x5f0388ebc2b94fa8e123f404b79ccf5f40b29176": {
     "assetId": "eip155:56/bep20:0x5f0388ebc2b94fa8e123f404b79ccf5f40b29176",
     "chainId": "eip155:56",
@@ -130318,6 +130532,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xa849eaae994fb86afa73382e9bd88c2b6b18dc71"
+  },
+  "eip155:56/bep20:0x5f78f4bfcb2b43bc174fe16a69a13945cefa2978": {
+    "assetId": "eip155:56/bep20:0x5f78f4bfcb2b43bc174fe16a69a13945cefa2978",
+    "chainId": "eip155:56",
+    "name": "Xraders",
+    "precision": 18,
+    "color": "#DAB1DB",
+    "icon": "https://assets.coingecko.com/coins/images/39190/large/photo_6095658573259458677_m.jpeg?1720976527",
+    "symbol": "XR",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
   },
   "eip155:56/bep20:0x5f84ce30dc3cf7909101c69086c50de191895883": {
     "assetId": "eip155:56/bep20:0x5f84ce30dc3cf7909101c69086c50de191895883",
@@ -133015,18 +133241,6 @@
     "explorerTxLink": "https://bscscan.com/tx/",
     "relatedAssetKey": "eip155:56/bep20:0x6e9730ecffbed43fd876a264c982e254ef05a0de"
   },
-  "eip155:56/bep20:0x6ea4c4698697b1827bb14be72cd986487c73fe8f": {
-    "assetId": "eip155:56/bep20:0x6ea4c4698697b1827bb14be72cd986487c73fe8f",
-    "chainId": "eip155:56",
-    "name": "FoolBull",
-    "precision": 18,
-    "color": "#EFEFEC",
-    "icon": "https://assets.coingecko.com/coins/images/34472/large/BSs4WAr7_400x400.jpg?1704997787",
-    "symbol": "FOOLBULL",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0x6eadc05928acd93efb3fa0dfbc644d96c6aa1df8": {
     "assetId": "eip155:56/bep20:0x6eadc05928acd93efb3fa0dfbc644d96c6aa1df8",
     "chainId": "eip155:56",
@@ -134446,6 +134660,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x3e9bc21c9b189c09df3ef1b824798658d5011937"
+  },
+  "eip155:56/bep20:0x766e09665a8128d9f7fd9d90bcd3d9cdc50b067f": {
+    "assetId": "eip155:56/bep20:0x766e09665a8128d9f7fd9d90bcd3d9cdc50b067f",
+    "chainId": "eip155:56",
+    "name": "Love Moli",
+    "precision": 18,
+    "color": "#F9D9B6",
+    "icon": "https://assets.coingecko.com/coins/images/39187/large/LOVE_MOLI.png?1720852344",
+    "symbol": "MOLI",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
   },
   "eip155:56/bep20:0x767b28a30e3a15dcece7bff7a020adfde9d19cf8": {
     "assetId": "eip155:56/bep20:0x767b28a30e3a15dcece7bff7a020adfde9d19cf8",
@@ -137415,6 +137641,18 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
+  "eip155:56/bep20:0x88e4adc30b5dd08122d55b0cef013062a94986da": {
+    "assetId": "eip155:56/bep20:0x88e4adc30b5dd08122d55b0cef013062a94986da",
+    "chainId": "eip155:56",
+    "name": "CRT AI Network",
+    "precision": 18,
+    "color": "#2A3045",
+    "icon": "https://assets.coingecko.com/coins/images/39162/large/CRT_200x200.png?1720778160",
+    "symbol": "CRTAI",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0x88fa341d1c61f6723491dceb56ee09f1fda6d972": {
     "assetId": "eip155:56/bep20:0x88fa341d1c61f6723491dceb56ee09f1fda6d972",
     "chainId": "eip155:56",
@@ -139921,18 +140159,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0x974e9f2075b8cc77a54f8b439042f242df353990": {
-    "assetId": "eip155:56/bep20:0x974e9f2075b8cc77a54f8b439042f242df353990",
-    "chainId": "eip155:56",
-    "name": "Rencom Network",
-    "precision": 18,
-    "color": "#E1E1E1",
-    "icon": "https://assets.coingecko.com/coins/images/32335/large/Safeimagekit-resized-img_%283%29.png?1697452883",
-    "symbol": "RNT",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0x9767203e89dcd34851240b3919d4900d3e5069f1": {
     "assetId": "eip155:56/bep20:0x9767203e89dcd34851240b3919d4900d3e5069f1",
     "chainId": "eip155:56",
@@ -140597,6 +140823,18 @@
     "color": "#1F1F1F",
     "icon": "https://assets.coingecko.com/coins/images/33651/large/Logo_%284%29.png?1702543965",
     "symbol": "TRIPLE",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0x9c7beba8f6ef6643abd725e45a4e8387ef260649": {
+    "assetId": "eip155:56/bep20:0x9c7beba8f6ef6643abd725e45a4e8387ef260649",
+    "chainId": "eip155:56",
+    "name": "G Token on BNB Smart Chain",
+    "precision": 18,
+    "color": "#C68159",
+    "icon": "https://assets.coingecko.com/coins/images/39200/large/gravity.jpg?1721020647",
+    "symbol": "G",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -141673,18 +141911,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0xa288e965e86ac4e5c03352f199cc7a66022e15a8": {
-    "assetId": "eip155:56/bep20:0xa288e965e86ac4e5c03352f199cc7a66022e15a8",
-    "chainId": "eip155:56",
-    "name": "Black Whale on BNB Smart Chain",
-    "precision": 18,
-    "color": "#E6872F",
-    "icon": "https://assets.coingecko.com/coins/images/32516/large/BLK_LOGO%28200x200%29.png?1698406168",
-    "symbol": "XXX",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0xa2b726b1145a4773f68593cf171187d8ebe4d495": {
     "assetId": "eip155:56/bep20:0xa2b726b1145a4773f68593cf171187d8ebe4d495",
     "chainId": "eip155:56",
@@ -142680,18 +142906,6 @@
     "color": "#1C1C1C",
     "icon": "https://assets.coingecko.com/coins/images/17881/large/tarot-200px.png?1696517403",
     "symbol": "TAROT",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0xa8d20b8fa8a611392312e91350e453777aa7f09a": {
-    "assetId": "eip155:56/bep20:0xa8d20b8fa8a611392312e91350e453777aa7f09a",
-    "chainId": "eip155:56",
-    "name": "Pumpkin Monster Token",
-    "precision": 18,
-    "color": "#8423FC",
-    "icon": "https://assets.coingecko.com/coins/images/33001/large/Logo-whit.png?1700121264",
-    "symbol": "PUM",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -146348,6 +146562,18 @@
     "explorerTxLink": "https://bscscan.com/tx/",
     "relatedAssetKey": "eip155:1/erc20:0x728f30fa2f100742c7949d1961804fa8e0b1387d"
   },
+  "eip155:56/bep20:0xbd817c2e531b1b31f211f50f59fbc87ebc50ef48": {
+    "assetId": "eip155:56/bep20:0xbd817c2e531b1b31f211f50f59fbc87ebc50ef48",
+    "chainId": "eip155:56",
+    "name": "Quick Transfer Coin Plus",
+    "precision": 18,
+    "color": "#D7C05B",
+    "icon": "https://assets.coingecko.com/coins/images/30448/large/200x200.png?1696529335",
+    "symbol": "QTCC",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
   "eip155:56/bep20:0xbd83010eb60f12112908774998f65761cf9f6f9a": {
     "assetId": "eip155:56/bep20:0xbd83010eb60f12112908774998f65761cf9f6f9a",
     "chainId": "eip155:56",
@@ -147180,18 +147406,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0xc1de02f649de83093a7fc8bd5cf5739f39636419": {
-    "assetId": "eip155:56/bep20:0xc1de02f649de83093a7fc8bd5cf5739f39636419",
-    "chainId": "eip155:56",
-    "name": "NY Blockchain",
-    "precision": 18,
-    "color": "#EDEDED",
-    "icon": "https://assets.coingecko.com/coins/images/34462/large/NYBC-200X200_%E7%94%BB%E6%9D%BF_1_%E5%89%AF%E6%9C%AC_29.jpg?1704961756",
-    "symbol": "NYBC",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0xc1fdbed7dac39cae2ccc0748f7a80dc446f6a594": {
     "assetId": "eip155:56/bep20:0xc1fdbed7dac39cae2ccc0748f7a80dc446f6a594",
     "chainId": "eip155:56",
@@ -147968,6 +148182,18 @@
     "color": "#38B0A9",
     "icon": "https://assets.coingecko.com/coins/images/35382/large/CD1kiax5_400x400.jpg?1708427950",
     "symbol": "OMP",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0xc81688968bd1e8da313b8f2936852ec4307cd17f": {
+    "assetId": "eip155:56/bep20:0xc81688968bd1e8da313b8f2936852ec4307cd17f",
+    "chainId": "eip155:56",
+    "name": "Pepe on BNB Smart Chain",
+    "precision": 18,
+    "color": "#519240",
+    "icon": "https://assets.coingecko.com/coins/images/39197/large/1000056267.jpg?1721019419",
+    "symbol": "TRUMP",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -149158,18 +149384,6 @@
     "color": "#F6F6F7",
     "icon": "https://assets.coingecko.com/coins/images/14531/large/kickpad_logo.jpg?1696514216",
     "symbol": "KPAD",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
-  "eip155:56/bep20:0xcffd4d3b517b77be32c76da768634de6c738889b": {
-    "assetId": "eip155:56/bep20:0xcffd4d3b517b77be32c76da768634de6c738889b",
-    "chainId": "eip155:56",
-    "name": "ESPL Arena",
-    "precision": 18,
-    "color": "#A83676",
-    "icon": "https://assets.coingecko.com/coins/images/28728/large/200x200_Logo.png?1696527708",
-    "symbol": "ARENA",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -152922,18 +153136,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0xe919facc09ce21f98d1693e9781af9ea61460e2a": {
-    "assetId": "eip155:56/bep20:0xe919facc09ce21f98d1693e9781af9ea61460e2a",
-    "chainId": "eip155:56",
-    "name": "Infinity Box",
-    "precision": 18,
-    "color": "#050606",
-    "icon": "https://assets.coingecko.com/coins/images/29941/large/yMaHVj13_400x400.jpg?1696528868",
-    "symbol": "IBOX",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0xe91a8d2c584ca93c7405f15c22cdfe53c29896e3": {
     "assetId": "eip155:56/bep20:0xe91a8d2c584ca93c7405f15c22cdfe53c29896e3",
     "chainId": "eip155:56",
@@ -154427,7 +154629,7 @@
   "eip155:56/bep20:0xf300e4f1a193dd047b0c6747ad4e16dedf886297": {
     "assetId": "eip155:56/bep20:0xf300e4f1a193dd047b0c6747ad4e16dedf886297",
     "chainId": "eip155:56",
-    "name": "Gaming Stars",
+    "name": "Gaming Stars  OLD ",
     "precision": 18,
     "color": "#E42C44",
     "icon": "https://assets.coingecko.com/coins/images/1729/large/logo-yt_1_1_1_200x200.png?1696502744",
@@ -155006,18 +155208,6 @@
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
   },
-  "eip155:56/bep20:0xf6256d6b129d4157bab2cd2b34c065db5b61db05": {
-    "assetId": "eip155:56/bep20:0xf6256d6b129d4157bab2cd2b34c065db5b61db05",
-    "chainId": "eip155:56",
-    "name": "Yielding Protocol",
-    "precision": 18,
-    "color": "#BCBCBC",
-    "icon": "https://assets.coingecko.com/coins/images/31555/large/Yielding_Protocol.jpg?1696530367",
-    "symbol": "YIELD",
-    "explorer": "https://bscscan.com",
-    "explorerAddressLink": "https://bscscan.com/address/",
-    "explorerTxLink": "https://bscscan.com/tx/"
-  },
   "eip155:56/bep20:0xf64ed9ad397a1ae657f31131d4b189220a7f1cc7": {
     "assetId": "eip155:56/bep20:0xf64ed9ad397a1ae657f31131d4b189220a7f1cc7",
     "chainId": "eip155:56",
@@ -155112,6 +155302,18 @@
     "color": "#27BD36",
     "icon": "https://assets.coingecko.com/coins/images/11864/large/CNS.png?1696511734",
     "symbol": "CNS",
+    "explorer": "https://bscscan.com",
+    "explorerAddressLink": "https://bscscan.com/address/",
+    "explorerTxLink": "https://bscscan.com/tx/"
+  },
+  "eip155:56/bep20:0xf6d0840e6c21180dc7831edeafaa33292c16a587": {
+    "assetId": "eip155:56/bep20:0xf6d0840e6c21180dc7831edeafaa33292c16a587",
+    "chainId": "eip155:56",
+    "name": "Ballswapper Accelerator Reflection",
+    "precision": 18,
+    "color": "#DC8056",
+    "icon": "https://assets.coingecko.com/coins/images/39201/large/bart.jpg?1721030389",
+    "symbol": "BART",
     "explorer": "https://bscscan.com",
     "explorerAddressLink": "https://bscscan.com/address/",
     "explorerTxLink": "https://bscscan.com/tx/"
@@ -158218,6 +158420,18 @@
     "explorerAddressLink": "https://basescan.org/address/",
     "explorerTxLink": "https://basescan.org/tx/"
   },
+  "eip155:8453/erc20:0x346e74dc9935a9b02eb34fb84658a66010fa056d": {
+    "assetId": "eip155:8453/erc20:0x346e74dc9935a9b02eb34fb84658a66010fa056d",
+    "chainId": "eip155:8453",
+    "name": "Zunami Governance Token on Base",
+    "precision": 18,
+    "color": "#040404",
+    "icon": "https://assets.coingecko.com/coins/images/38298/large/ZUN_200x200.png?1717194404",
+    "symbol": "ZUN",
+    "explorer": "https://basescan.org",
+    "explorerAddressLink": "https://basescan.org/address/",
+    "explorerTxLink": "https://basescan.org/tx/"
+  },
   "eip155:8453/erc20:0x347f500323d51e9350285daf299ddb529009e6ae": {
     "assetId": "eip155:8453/erc20:0x347f500323d51e9350285daf299ddb529009e6ae",
     "chainId": "eip155:8453",
@@ -158742,6 +158956,18 @@
     "explorerAddressLink": "https://basescan.org/address/",
     "explorerTxLink": "https://basescan.org/tx/"
   },
+  "eip155:8453/erc20:0x4498cd8ba045e00673402353f5a4347562707e7d": {
+    "assetId": "eip155:8453/erc20:0x4498cd8ba045e00673402353f5a4347562707e7d",
+    "chainId": "eip155:8453",
+    "name": "r DataDAO",
+    "precision": 18,
+    "color": "#F4548C",
+    "icon": "https://assets.coingecko.com/coins/images/39174/large/Q7oVa2cC_400x400.png?1720799391",
+    "symbol": "RDAT",
+    "explorer": "https://basescan.org",
+    "explorerAddressLink": "https://basescan.org/address/",
+    "explorerTxLink": "https://basescan.org/tx/"
+  },
   "eip155:8453/erc20:0x45096bd2871911ee82a3084d77a01efa3c9c6733": {
     "assetId": "eip155:8453/erc20:0x45096bd2871911ee82a3084d77a01efa3c9c6733",
     "chainId": "eip155:8453",
@@ -159175,6 +159401,18 @@
     "color": "#143C3C",
     "icon": "https://assets.coingecko.com/coins/images/29319/large/GLO_logo_pine_on_cyan_1_3.png?1716971065",
     "symbol": "USDGLO",
+    "explorer": "https://basescan.org",
+    "explorerAddressLink": "https://basescan.org/address/",
+    "explorerTxLink": "https://basescan.org/tx/"
+  },
+  "eip155:8453/erc20:0x506beb7965fc7053059006c7ab4c62c02c2d989f": {
+    "assetId": "eip155:8453/erc20:0x506beb7965fc7053059006c7ab4c62c02c2d989f",
+    "chainId": "eip155:8453",
+    "name": "Brain Worms",
+    "precision": 18,
+    "color": "#040404",
+    "icon": "https://assets.coingecko.com/coins/images/39192/large/black_square_transparent_200px.png?1720990715",
+    "symbol": "BWORM",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
     "explorerTxLink": "https://basescan.org/tx/"
@@ -159972,7 +160210,7 @@
     "name": " treeplanting",
     "precision": 18,
     "color": "#769E34",
-    "icon": "https://assets.coingecko.com/coins/images/38145/large/tree.png?1716654253",
+    "icon": "https://assets.coingecko.com/coins/images/38145/large/esdotge_phi_logo_dark.jpeg?1720993602",
     "symbol": "TREE",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
@@ -160056,7 +160294,7 @@
     "name": "Upside Down Meme",
     "precision": 18,
     "color": "#0C1414",
-    "icon": "https://assets.coingecko.com/coins/images/39135/large/WEWE_icon.png?1720685545",
+    "icon": "https://assets.coingecko.com/coins/images/39135/large/wewe_logo.png?1720857800",
     "symbol": "WEWE",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
@@ -160094,6 +160332,18 @@
     "color": "#A9BDAF",
     "icon": "https://assets.coingecko.com/coins/images/38342/large/skop.jpeg?1717141011",
     "symbol": "SKOP",
+    "explorer": "https://basescan.org",
+    "explorerAddressLink": "https://basescan.org/address/",
+    "explorerTxLink": "https://basescan.org/tx/"
+  },
+  "eip155:8453/erc20:0x6e2c81b6c2c0e02360f00a0da694e489acb0b05e": {
+    "assetId": "eip155:8453/erc20:0x6e2c81b6c2c0e02360f00a0da694e489acb0b05e",
+    "chainId": "eip155:8453",
+    "name": "Reflect",
+    "precision": 18,
+    "color": "#DFDFDF",
+    "icon": "https://assets.coingecko.com/coins/images/39189/large/Reflect.png?1720855854",
+    "symbol": "RFL",
     "explorer": "https://basescan.org",
     "explorerAddressLink": "https://basescan.org/address/",
     "explorerTxLink": "https://basescan.org/tx/"
@@ -161526,6 +161776,18 @@
     "explorerAddressLink": "https://basescan.org/address/",
     "explorerTxLink": "https://basescan.org/tx/",
     "relatedAssetKey": "eip155:1/erc20:0xa2cd3d43c775978a96bdbf12d733d5a1ed94fb18"
+  },
+  "eip155:8453/erc20:0x9c7beba8f6ef6643abd725e45a4e8387ef260649": {
+    "assetId": "eip155:8453/erc20:0x9c7beba8f6ef6643abd725e45a4e8387ef260649",
+    "chainId": "eip155:8453",
+    "name": "G Token on Base",
+    "precision": 18,
+    "color": "#C68159",
+    "icon": "https://assets.coingecko.com/coins/images/39200/large/gravity.jpg?1721020647",
+    "symbol": "G",
+    "explorer": "https://basescan.org",
+    "explorerAddressLink": "https://basescan.org/address/",
+    "explorerTxLink": "https://basescan.org/tx/"
   },
   "eip155:8453/erc20:0x9cbd543f1b1166b2df36b68eb6bb1dce24e6abdf": {
     "assetId": "eip155:8453/erc20:0x9cbd543f1b1166b2df36b68eb6bb1dce24e6abdf",
@@ -163718,7 +163980,7 @@
   "eip155:8453/erc20:0xe31ee12bdfdd0573d634124611e85338e2cbf0cf": {
     "assetId": "eip155:8453/erc20:0xe31ee12bdfdd0573d634124611e85338e2cbf0cf",
     "chainId": "eip155:8453",
-    "name": "Anzen Staked USDz on Base",
+    "name": "Anzen Staked USDz",
     "precision": 18,
     "color": "#262626",
     "icon": "https://assets.coingecko.com/coins/images/38040/large/susdz-symbol-200x200.png?1716334492",
